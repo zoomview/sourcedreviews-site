@@ -1,60 +1,50 @@
-// True "last modified" date for each review article, taken from git history
-// rather than the frontmatter `date` (which is the publish date). Google reads
-// dateModified as a freshness signal; reporting the publish date forever makes
-// every article look like it was never touched.
+// "When was this article last really edited?" — the build-time source of truth.
 //
-// Falls back to the frontmatter date when git metadata is unavailable (e.g. a
-// CI checkout without .git).
+// This used to be answered with `git log` at build time. That does not work on
+// Cloudflare Workers Builds: the checkout there has no full history (and may
+// have no git at all), so the lookup either failed or answered "the deploy
+// commit" for every article — which would make all 44 articles claim they were
+// edited on the day they shipped.
+//
+// Instead the answer is committed to src/data/article-updates.js, refreshed by
+// `npm run refresh-dates` before any content commit. The build then reads a
+// plain file: hermetic, reproducible, and correct in every environment.
+//
+// This module imports no Node built-in (see src/lib/image-dimensions.mjs for
+// why that matters to the deploy).
 
-import { execSync } from 'node:child_process';
+import UPDATES from '../data/article-updates.js';
 
-let cache = null;
-
-function gitDateMap() {
-  if (cache) return cache;
-  cache = {};
-  try {
-    const out = execSync(
-      'git log --pretty=format:%x00%cI --name-only -- src/content/reviews',
-      { cwd: process.cwd(), encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 },
-    );
-    for (const chunk of out.split('\0')) {
-      const lines = chunk.split('\n').map((s) => s.trim()).filter(Boolean);
-      if (!lines.length) continue;
-      const iso = lines[0];
-      if (!/^\d{4}-\d{2}-\d{2}T/.test(iso)) continue;
-      for (const line of lines.slice(1)) {
-        if (!line.endsWith('.md')) continue;
-        const slug = line.split('/').pop().replace(/\.md$/, '');
-        // git log lists newest first, so keep the first (newest) hit
-        if (!cache[slug]) cache[slug] = iso;
-      }
-    }
-  } catch {
-    // git unavailable -> leave cache empty, callers fall back
-  }
-  return cache;
-}
+const edits = new Map(
+  Object.entries(UPDATES).map(([slug, iso]) => {
+    const d = new Date(iso);
+    return [slug, Number.isNaN(d.getTime()) ? null : d];
+  }),
+);
 
 /**
- * ISO timestamp of the newest commit that touched an article, or null.
+ * Newest real edit for an article, or null when it is unknown.
  * @param {string} slug article slug
- * @returns {string|null}
+ * @returns {Date|null}
  */
-export function getLastCommitDate(slug) {
-  const iso = gitDateMap()[slug];
-  return iso ?? null;
+export function getLastEditDate(slug) {
+  return edits.get(slug) ?? null;
 }
 
 /**
+ * The date an article was last modified.
  * @param {string} slug article slug
  * @param {Date} published frontmatter publish date (fallback)
+ * @param {Date} [declared] frontmatter `updated` (explicit override)
  * @returns {Date}
  */
-export function getDateModified(slug, published) {
-  const iso = getLastCommitDate(slug);
-  if (!iso) return published;
-  const d = new Date(iso);
-  if (Number.isNaN(d.getTime())) return published;
-  return d.getTime() > published.getTime() ? d : published;
+export function getDateModified(slug, published, declared) {
+  let latest = published instanceof Date ? published : new Date(published);
+  for (const candidate of [declared, edits.get(slug)]) {
+    if (!candidate) continue;
+    const d = candidate instanceof Date ? candidate : new Date(candidate);
+    if (Number.isNaN(d.getTime())) continue;
+    if (d.getTime() > latest.getTime()) latest = d;
+  }
+  return latest;
 }

@@ -1,0 +1,31 @@
+{
+  // Cloudflare Workers deployment for sourcedreviews.com
+  //
+  // This file is committed on purpose. Without it, `npx wrangler deploy`
+  // falls back to Cloudflare's framework auto-detection, which mutates
+  // astro.config.mjs mid-build (switching output to "hybrid" and adding the
+  // Cloudflare adapter) and then re-runs the build. That path is what broke
+  // the deploy of commit 5511722, and it also makes the build depend on a
+  // network round-trip and on whatever wrangler version npx resolves.
+  //
+  // Topology (identical to what production serves today):
+  //   dist/_worker.js/index.js  -> the Astro Worker (entry point)
+  //   dist/**                   -> static assets, bound as "ASSETS"
+  //
+  // The Astro Cloudflare adapter reads static files through env.ASSETS.fetch(),
+  // so the ASSETS binding is required. The adapter's middleware touches
+  // process.env, so the nodejs_compat flag is required as well — without it
+  // every Worker request would fail on `process is not defined`.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sourcedreviews-site",
+  "main": "./dist/_worker.js/index.js",
+  "compatibility_date": "2026-11-27",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "./dist"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

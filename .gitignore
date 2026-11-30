@@ -24,7 +24,11 @@ pnpm-debug.log*
 
 # astro
 .astro/docs/
+.astro/integrations/
 public/images/reviews/.wrong/
+
+# cloudflare wrangler local state
+.wrangler/
 
 # local scratch / python cache
 .scratch/

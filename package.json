@@ -4,15 +4,19 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "prebuild": "node scripts/generate-sitemap.js",
-    "predev": "node scripts/generate-sitemap.js",
+    "prebuild": "node scripts/generate-sitemap.js && node scripts/generate-image-dimensions.mjs",
+    "predev": "node scripts/generate-sitemap.js && node scripts/generate-image-dimensions.mjs",
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "refresh-dates": "node scripts/refresh-article-dates.mjs",
+    "refresh-dimensions": "node scripts/generate-image-dimensions.mjs"
   },
   "dependencies": {
-    "astro": "^4.16.0"
+    "@astrojs/cloudflare": "^11.2.0",
+    "astro": "^4.16.0",
+    "wrangler": "3.114.17"
   }
 }

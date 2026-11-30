@@ -4,7 +4,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { getLastCommitDate } from '../src/lib/article-dates.mjs';
+import { getLastEditDate } from '../src/lib/article-dates.mjs';
+
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SITE = 'https://sourcedreviews.com';
@@ -64,9 +65,10 @@ const articles = articleFiles.map(f => {
     published = mtime.toISOString().split('T')[0];
   }
 
-  const committed = getLastCommitDate(slug);
-  const candidates = [published, updated, committed ? committed.slice(0, 10) : null].filter(Boolean);
-  const lastmod = candidates.sort().at(-1);
+  const lastEdit = getLastEditDate(slug);
+  const candidates = [published, updated, lastEdit ? lastEdit.toISOString().slice(0, 10) : null].filter(Boolean);
+  // .at() is avoided on purpose: the deploy toolchain may run an older Node.
+  const lastmod = candidates.sort()[candidates.length - 1];
 
   return {
     loc: `/reviews/${slug}/`,

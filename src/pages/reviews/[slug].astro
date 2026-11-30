@@ -39,10 +39,13 @@ const leadImage = bodyLead ?? getLeadImage(article.slug);
 const leadImageURL = leadImage ? new URL(leadImage, Astro.site).toString() : null;
 
 // dateModified must reflect a real edit, not the publish date repeated forever.
-// Priority: explicit frontmatter `updated` -> newest git commit -> publish date.
+// Priority: explicit frontmatter `updated` -> committed edit manifest -> publish
+// date. The manifest exists because the deploy environment has no git history,
+// so the build cannot ask git for the truth.
 const dateModified = getDateModified(
   article.slug,
-  article.data.updated ?? article.data.date,
+  article.data.date,
+  article.data.updated,
 );
 const wasUpdated = dateModified.valueOf() > article.data.date.valueOf();
 const updatedStr = dateModified.toLocaleDateString('en-US', {
