@@ -14,6 +14,10 @@ const TODAY = new Date().toISOString().split('T')[0];
 // Static pages — priority reflects editorial weight.
 const staticPages = [
   { loc: '/', priority: '1.0', changefreq: 'weekly' },
+  // The full review index. It is the only page that lists every review, so it
+  // has to be in the sitemap or Google has no sitemap-level path to most of
+  // the archive.
+  { loc: '/reviews/', priority: '0.9', changefreq: 'weekly' },
   { loc: '/about/', priority: '0.6', changefreq: 'monthly' },
   { loc: '/our-method/', priority: '0.7', changefreq: 'monthly' },
   { loc: '/editorial-policy/', priority: '0.4', changefreq: 'monthly' },

@@ -1,8 +1,10 @@
 ---
 title: "Best Drip Coffee Makers of 2026: Six Picks for Daily Brewing"
+seoTitle: "Best Drip Coffee Makers of 2026: Six Picks"
 summary: "Drip coffee makers are still the most-used brewing method in American homes. Here are the six that brewed cleanest in independent published testing."
 slug: best-drip-coffee-makers-2026
 date: 2026-09-24
+updated: 2026-11-30
 category: Kitchen
 author: Ethan Carter
 hero_image: /images/reviews/drip-coffee-makers/lead.jpg

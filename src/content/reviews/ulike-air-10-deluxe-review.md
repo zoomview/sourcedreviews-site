@@ -1,8 +1,10 @@
 ---
 title: "Ulike Air 10 Deluxe Review: The Pink Leather Case, the Safety Glasses and Auto Mode"
-summary: "The Ulike Air 10 Deluxe is the same Air 10 handset in a different box: a pink leather storage case, safety glasses, a shaving razor, a power adapter, and an Auto Mode that flashes every 0.25 seconds. We check what the Deluxe really adds over the standard device."
+seoTitle: "Ulike Air 10 Deluxe Review: Kit and Extras"
+summary: "The Ulike Air 10 Deluxe is the same handset in a different box: a pink leather case, safety glasses, a shaving razor and an Auto Mode."
 category: "Style"
 date: 2026-11-15
+updated: 2026-11-30
 author: "Ryan Mitchell"
 ---
 

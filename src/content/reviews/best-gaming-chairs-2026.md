@@ -1,8 +1,10 @@
 ---
 title: "Best Gaming Chairs of 2026: Five Picks Across Budgets"
+seoTitle: "Best Gaming Chairs of 2026: Five Picks"
 summary: "After reading Wirecutter, PCMag, RTINGS, and 28,000+ verified buyer reviews, these are the five gaming chairs worth buying in 2026."
 slug: best-gaming-chairs-2026
 date: 2026-09-24
+updated: 2026-11-30
 category: Tech
 author: Ryan Mitchell
 hero_image: /images/reviews/gaming-chairs/lead.jpg

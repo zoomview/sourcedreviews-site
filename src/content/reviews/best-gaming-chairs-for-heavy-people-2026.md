@@ -1,8 +1,10 @@
 ---
 title: "Best Gaming Chairs for Heavy People of 2026: Five Picks With 350+ lb Capacity"
+seoTitle: "Best Gaming Chairs for Heavy People 2026"
 summary: "Standard gaming chairs aren't built for larger bodies. After reviewing 6,000+ verified buyer reviews, here are the five best gaming chairs for heavy people."
 slug: best-gaming-chairs-for-heavy-people-2026
 date: 2026-09-24
+updated: 2026-11-30
 category: Tech
 author: Ryan Mitchell
 hero_image: /images/reviews/gaming-chairs-for-heavy-people/lead.jpg

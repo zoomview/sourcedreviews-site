@@ -1,8 +1,10 @@
 ---
 title: "Ulike Air 10 IPL Hair Removal Review: Dual Lights, SHR Mode and the Numbers Behind the Claims"
-summary: "The Ulike Air 10 is Ulike's mainstream home IPL device: 6.6 J/cm2 energy density, a 26 J SHR burst, a sapphire cooling window and a SkinSensor that reads your skin tone before it flashes. We checked the manufacturer claims against published home-IPL clinical research, the safety literature and aggregated buyer feedback."
+seoTitle: "Ulike Air 10 IPL Hair Removal Review"
+summary: "The Ulike Air 10 is Ulike's home IPL device: 6.6 J/cm2, a 26 J SHR burst and a sapphire cooling window. We check the claims against clinical research."
 category: "Style"
 date: 2026-11-15
+updated: 2026-11-30
 author: "Ryan Mitchell"
 ---
 

@@ -1,8 +1,10 @@
 ---
 title: "Resilia Oil of Oregano Review: Oregano Oil and Black Seed Oil Softgels with 165 mg Carvacrol per Serving"
-summary: "Resilia's oil of oregano softgels pair 300 mg of oregano oil standardized to 165 mg of carvacrol with 200 mg of cold-pressed black seed oil in a 120-softgel pack. We read the label panel by panel, check the serving math, and flag a soy-free claim that the back label contradicts."
+seoTitle: "Resilia Oil of Oregano Softgels Review"
+summary: "Resilia oil of oregano softgels pair 300 mg oregano oil with 200 mg cold-pressed black seed oil. We check the serving math and flag a soy-free claim."
 category: "Reviews"
 date: 2026-11-23
+updated: 2026-11-30
 author: "Daniel Reeves"
 ---
 

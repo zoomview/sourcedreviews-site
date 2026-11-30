@@ -1,8 +1,10 @@
 ---
 title: "Best Portable Induction Cooktops of 2026: Five Picks for Small Kitchens and Outdoor Cooking"
-summary: "Induction cooktops heat faster, run cooler, and waste less energy than any other portable cooking technology — and they're more affordable than they used to be. Here are five we'd actually recommend, based on cross-source consensus from independent published testing and aggregated verified-buyer feedback."
+seoTitle: "Best Portable Induction Cooktops 2026: Five"
+summary: "Induction cooktops heat faster and run cooler than other portable cooking tech. Here are five we would recommend, based on published testing and buyer feedback."
 category: "Kitchen"
 date: 2026-09-24
+updated: 2026-11-30
 author: "Daniel Reeves"
 ---
 

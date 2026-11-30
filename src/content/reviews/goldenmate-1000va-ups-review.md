@@ -1,8 +1,10 @@
 ---
 title: "GOLDENMATE 1000VA/800W Lithium UPS Review: 230Wh and Pure Sine Wave, With No USB Charging"
-summary: "The GOLDENMATE 1000VA/800W tower combines a 230Wh lithium iron phosphate battery, pure sine wave output and eight protected outlets. We read its listing specification rows against its own product graphics, and the two disagree on battery cycle life and unit weight."
+seoTitle: "GOLDENMATE 1000VA/800W UPS Review: 230Wh"
+summary: "The GOLDENMATE 1000VA/800W tower pairs a 230Wh lithium iron phosphate battery, pure sine wave output and eight outlets. Listing and graphics disagree on weight."
 category: "Tech"
 date: 2026-11-27
+updated: 2026-11-30
 author: "Ryan Mitchell"
 ---
 

@@ -1,8 +1,10 @@
 ---
 title: "Shark FlexStyle HD430 Review: The Air Multi-Styler That Replaces Four Hair Tools"
-summary: "The Shark FlexStyle HD430 is sold as one machine that dries, straightens, volumizes, and curls. We looked at what the published testing actually found after a month of use, how the five included attachments stack up, and whether the auto-wrap curlers justify the switch."
+seoTitle: "Shark FlexStyle HD430 Review: Multi-Styler"
+summary: "The Shark FlexStyle HD430 is sold as one machine that dries, straightens, volumizes and curls. We look at how the five included attachments stack up."
 category: "Style"
 date: 2026-11-12
+updated: 2026-11-30
 author: "Ryan Mitchell"
 ---
 

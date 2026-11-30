@@ -1,8 +1,10 @@
 ---
 title: "Grownsy Baby Food Maker Review: Steam and Blend in One 300 ml Jug for Weaning from 6 Months"
-summary: "The Grownsy BFP-5800E combines a steaming basket, a 300 ml Tritan jug and a blender base in one countertop appliance for babies from six months. We check its specification against WHO complementary-feeding guidance and the published research on homemade infant food."
+seoTitle: "Grownsy BFP-5800E Baby Food Maker Review"
+summary: "The Grownsy BFP-5800E combines a steaming basket, a 300 ml Tritan jug and a blender base for babies from six months, checked against WHO feeding guidance."
 category: "Kitchen"
 date: 2026-11-16
+updated: 2026-11-30
 author: "Ethan Carter"
 ---
 

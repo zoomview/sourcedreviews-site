@@ -1,8 +1,10 @@
 ---
 title: "Best Pour-Over Coffee Makers of 2026: Six Picks from Manual to Insulated"
-summary: "Pour-over gives you more control over extraction than drip. These are the six setups that earned top marks from Wirecutter, Perfect Daily Grind, and serious home baristas."
+seoTitle: "Best Pour-Over Coffee Makers of 2026: Six"
+summary: "Pour-over gives you more control over extraction than drip. These six setups earned top marks from Wirecutter, Perfect Daily Grind and home baristas."
 slug: best-pour-over-coffee-makers-2026
 date: 2026-09-24
+updated: 2026-11-30
 category: Kitchen
 author: Ethan Carter
 hero_image: /images/reviews/pour-over-coffee-makers/lead.jpg

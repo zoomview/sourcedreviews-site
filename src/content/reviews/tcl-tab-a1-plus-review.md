@@ -1,8 +1,10 @@
 ---
 title: "TCL TAB A1 Plus Review: The 12.2-Inch Tablet That Reads Expensive"
-summary: "The TCL TAB A1 Plus pairs a 12.2-inch 2.4K 120Hz display with an IP54 aluminum body and 8,000mAh battery. We looked at how the published reviews disagree about it, where the 2023-vintage Snapdragon shows, and whether the glossy screen and Wi-Fi 5 matter to you."
+seoTitle: "TCL TAB A1 Plus Review: 12.2-Inch Tablet"
+summary: "The TCL TAB A1 Plus pairs a 12.2-inch 2.4K 120Hz display with an IP54 aluminum body and 8,000mAh battery. We look at where the older Snapdragon shows."
 category: "Tech"
 date: 2026-11-14
+updated: 2026-11-30
 author: "Ryan Mitchell"
 ---
 

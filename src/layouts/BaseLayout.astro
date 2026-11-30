@@ -6,6 +6,10 @@ import Disclosure from '../components/Disclosure.astro';
 
 interface Props {
   title: string;
+  /** Search-result title. When present it replaces `title` inside <title> only.
+   *  `og:title` keeps the visible title so the social card and the page
+   *  heading never disagree. */
+  seoTitle?: string;
   description?: string;
   type?: 'website' | 'article';
   ogImage?: string;
@@ -15,6 +19,7 @@ interface Props {
 
 const {
   title,
+  seoTitle,
   description = 'Independent consumer product reviews from sourced research.',
   type = 'website',
   ogImage,
@@ -48,7 +53,7 @@ const siteJsonLd = {
   <meta name="partnerwhiz-verify" content="pw_85d46efc6ccc7a469e6c176513f7d039705604e14db1471a" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="canonical" href={canonicalURL} />
-  <title>{title} — Sourcedreviews</title>
+  <title>{seoTitle ?? title} — Sourcedreviews</title>
   <meta name="description" content={description} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />

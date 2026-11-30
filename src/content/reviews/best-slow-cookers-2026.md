@@ -1,8 +1,10 @@
 ---
 title: "Best Slow Cookers of 2026: Six Picks Reviewed for Busy Weeknights and Sunday Dinners"
-summary: "A slow cooker is one of the most forgiving appliances you can own — load it in the morning, eat at night. We compared the best slow cookers of 2026 across capacity, programmability, cleanability, and value. Here are six we'd actually recommend."
+seoTitle: "Best Slow Cookers of 2026: Six Picks"
+summary: "A slow cooker is one of the most forgiving appliances you can own. We compared six across capacity, programmability, cleanability and value."
 category: "Kitchen"
 date: 2026-09-24
+updated: 2026-11-30
 author: "Ethan Carter"
 ---
 

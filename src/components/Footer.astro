@@ -35,6 +35,7 @@ const year = new Date().getFullYear();
       <div class="footer-section">
         <h3>Categories</h3>
         <ul>
+          <li><a href="/reviews/">All Reviews</a></li>
           {CATEGORIES.map(cat => (
             <li><a href={`/categories/${cat.slug}/`}>{cat.name}</a></li>
           ))}

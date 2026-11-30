@@ -1,8 +1,10 @@
 ---
 title: "Ulike ReGlow Lite LED Mask Review: Red, Blue and Near-Infrared Light at Home"
-summary: "The Ulike ReGlow Lite is a 0.4 lb wearable LED mask with three modes built on 630 nm red, 415 nm blue and 830 nm near-infrared light, a sealed eye shield and a wireless controller. We check the dermatology literature for home light therapy for acne and anti-aging, and where the evidence stops."
+seoTitle: "Ulike ReGlow Lite LED Mask Review"
+summary: "The Ulike ReGlow Lite is a 0.4 lb wearable LED mask with 630 nm red, 415 nm blue and 830 nm near-infrared light. We check the dermatology literature."
 category: "Style"
 date: 2026-11-15
+updated: 2026-11-30
 author: "Ryan Mitchell"
 ---
 

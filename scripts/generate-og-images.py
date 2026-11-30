@@ -58,9 +58,13 @@ def read_frontmatter(path):
 
 
 def article_image_dirs():
-    """Parse the slug -> image directory map straight out of ArticleCard.astro."""
+    """Parse the slug -> image directory map straight out of articleImages.ts.
+
+    The map used to live inline in ArticleCard.astro, but it was moved to
+    src/data/articleImages.ts. Reading the old location silently returned an
+    empty table, which made every article fall back to the default card."""
     source = open(
-        os.path.join(ROOT, "src", "components", "ArticleCard.astro"), encoding="utf-8"
+        os.path.join(ROOT, "src", "data", "articleImages.ts"), encoding="utf-8"
     ).read()
     block = source.split("ARTICLE_TO_IMAGE_DIR", 1)[1].split("};", 1)[0]
     return dict(re.findall(r"'([^']+)'\s*:\s*'([^']+)'", block))

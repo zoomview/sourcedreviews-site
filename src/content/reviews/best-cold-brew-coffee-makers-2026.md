@@ -1,8 +1,10 @@
 ---
 title: "Best Cold Brew Coffee Makers of 2026: Six Picks for Smooth, Low-Acid Coffee"
-summary: "Cold brew is smoother and less acidic than hot-brewed coffee. After reviewing Wirecutter, Serious Eats, and Spruce Eats, plus 15,000+ verified buyer reviews, these are the six cold brew makers worth buying."
+seoTitle: "Best Cold Brew Coffee Makers of 2026: Six"
+summary: "Cold brew is smoother and less acidic than hot coffee. After Wirecutter, Serious Eats, Spruce Eats and 15,000+ buyer reviews, here are the six worth buying."
 slug: best-cold-brew-coffee-makers-2026
 date: 2026-09-24
+updated: 2026-11-30
 category: Kitchen
 author: Ethan Carter
 hero_image: /images/reviews/cold-brew-coffee-makers/lead.jpg

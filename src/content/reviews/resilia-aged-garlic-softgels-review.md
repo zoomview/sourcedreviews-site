@@ -1,8 +1,10 @@
 ---
 title: "Resilia Odorless Aged Garlic Softgels Review: Aged Garlic, CoQ10 and K2 with 180 mcg Vitamin K2 per Serving"
-summary: "Resilia's odorless aged garlic softgels pair 600 mg of aged garlic blend with 50 mg of ubiquinol CoQ10 and 180 mcg of vitamin K2 per two-softgel serving. We read the label line by line, and we explain why the vitamin K2 line is the first thing to look at if you take any blood-thinning medication."
+seoTitle: "Resilia Aged Garlic, CoQ10 & K2 Softgels"
+summary: "Resilia aged garlic softgels pair 600 mg aged garlic blend with ubiquinol CoQ10 and 180 mcg vitamin K2 per serving. K2 matters if you take blood thinners."
 category: "Reviews"
 date: 2026-11-23
+updated: 2026-11-30
 author: "Daniel Reeves"
 ---
 

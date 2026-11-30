@@ -1,8 +1,10 @@
 ---
 title: "Best Shark Vacuums of 2026: Six Picks for Pet Hair, Carpet, and Hard Floors"
-summary: "Shark's lineup splits neatly into cordless sticks and uprights, and which model suits you depends almost entirely on your floors and your pets. We compared six Shark vacuums on pet hair pickup, HEPA filtration, floor switching, and runtime — then picked a winner in every category."
+seoTitle: "Best Shark Vacuums of 2026: Six Picks"
+summary: "Shark splits into cordless sticks and uprights, and the right one depends on your floors and pets. We compared six on pet hair, HEPA filtration and runtime."
 category: "Home & Garden"
 date: 2026-11-12
+updated: 2026-11-30
 author: "Ethan Carter"
 ---
 

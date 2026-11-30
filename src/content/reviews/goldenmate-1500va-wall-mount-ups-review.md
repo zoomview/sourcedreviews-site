@@ -1,8 +1,10 @@
 ---
 title: "GOLDENMATE 1500VA/1000W Wall-Mount UPS Review: NAS Auto-Shutdown, USB-C Charging and an Emergency Light"
-summary: "The GOLDENMATE 1500VA/1000W is a compact metal UPS that mounts on a wall, talks to a NAS for automatic safe shutdown, charges a phone over USB-C and lights up in the dark during an outage. We check its specification rows against its own graphics and find they disagree on size."
+seoTitle: "GOLDENMATE 1500VA Wall-Mount UPS Review"
+summary: "The GOLDENMATE 1500VA/1000W is a wall-mount metal UPS with NAS auto-shutdown, USB-C phone charging and an outage light. Spec rows disagree on size."
 category: "Tech"
 date: 2026-11-27
+updated: 2026-11-30
 author: "Ryan Mitchell"
 ---
 

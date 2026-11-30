@@ -1,8 +1,10 @@
 ---
 title: "Resilia Ceylon Cinnamon and Berberine HCl Review: 1,000 mg Cinnamon Bark and 500 mg Berberine per Two-Capsule Serving"
-summary: "Resilia's cinnamon and berberine capsules pair 1,000 mg of Ceylon cinnamon bark extract with 500 mg of berberine HCl in a 60-vegetable-capsule pack. We read the panel line by line, check what the published research actually supports for each ingredient, and explain where a berberine label like this one sits against that evidence."
+seoTitle: "Resilia Ceylon Cinnamon & Berberine Review"
+summary: "Resilia cinnamon and berberine capsules pair 1,000 mg Ceylon cinnamon bark extract with 500 mg berberine HCl. We check what the published research supports."
 category: "Reviews"
 date: 2026-11-23
+updated: 2026-11-30
 author: "Daniel Reeves"
 ---
 

@@ -24,6 +24,7 @@ const categoriesWithArticles = CATEGORIES
 ---
 <BaseLayout
   title="Independent Product Reviews from Sourced Research"
+  seoTitle="Independent Product Reviews"
   description="Sourcedreviews curates independent product reviews from published testing, manufacturer specifications, and aggregated verified buyer feedback."
 >
   <section class="hero">
@@ -71,6 +72,9 @@ const categoriesWithArticles = CATEGORIES
   {categoriesWithArticles.length > 0 && (
     <section class="container" style="margin-top: 3.5rem;">
       <h2 class="section-heading">Browse by category</h2>
+      <p style="margin: 0 0 1rem;">
+        <a href="/reviews/">Browse all {allArticles.length} reviews →</a>
+      </p>
       <div class="category-tiles">
         {categoriesWithArticles.map(cat => (
           <a class="category-tile" href={`/categories/${cat.slug}/`}>

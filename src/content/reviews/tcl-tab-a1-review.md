@@ -1,8 +1,10 @@
 ---
 title: "TCL TAB A1 Review: The 11-Inch 90Hz Tablet That's Cheap for a Reason"
-summary: "The TCL TAB A1 is an 11-inch 2.1K 90Hz Android 16 tablet with an IP54 metal body, 8,000mAh battery, and 2TB storage expansion. We break down what a Helio G100 buys you, what the 650 nits figure really means, and where the missing stylus and missing hands-on testing leave us."
+seoTitle: "TCL TAB A1 Review: 11-Inch 90Hz Tablet"
+summary: "The TCL TAB A1 is an 11-inch 2.1K 90Hz Android 16 tablet with an IP54 metal body and 8,000mAh battery. We break down what a Helio G100 buys you."
 category: "Tech"
 date: 2026-11-14
+updated: 2026-11-30
 author: "Ryan Mitchell"
 ---
 

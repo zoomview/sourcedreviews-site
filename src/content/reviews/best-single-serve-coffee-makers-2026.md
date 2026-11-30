@@ -1,8 +1,10 @@
 ---
 title: "Best Single-Serve Coffee Makers of 2026: Six Picks for One Cup at a Time"
-summary: "Single-serve brewers are perfect for solo coffee drinkers and small households. After reviewing Wirecutter, CNET, and 20,000+ verified buyer reviews, here are the six worth buying."
+seoTitle: "Best Single-Serve Coffee Makers 2026: Six"
+summary: "Single-serve brewers suit solo coffee drinkers and small households. After Wirecutter, CNET and 20,000+ verified buyer reviews, here are the six worth buying."
 slug: best-single-serve-coffee-makers-2026
 date: 2026-09-24
+updated: 2026-11-30
 category: Kitchen
 author: Ethan Carter
 hero_image: /images/reviews/single-serve-coffee-makers/lead.jpg

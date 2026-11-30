@@ -11,6 +11,11 @@ const reviews = defineCollection({
     // article's last git commit, so dateModified always reflects a real edit
     // instead of repeating the publish date forever.
     updated: z.date().optional(),
+    // Optional SERP title. When present it replaces the visible title in the
+    // rendered <title> only — the H1, the ArticleCard heading, `og:title` and
+    // the already-drawn OG card keep using `title`, so a snippet can be
+    // shortened to fit the search result without touching the page itself.
+    seoTitle: z.string().optional(),
     author: z.string(),
   }),
 });

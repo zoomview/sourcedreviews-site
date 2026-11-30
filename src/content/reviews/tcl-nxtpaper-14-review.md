@@ -1,8 +1,10 @@
 ---
 title: "TCL NXTPAPER 14 Review: A 14.3-Inch Paper-Like Tablet for Reading, Notes, and Sheet Music"
-summary: "The TCL NXTPAPER 14 pairs a 14.3-inch 2400×1600 matte display with three paper-like viewing modes, a 10,000mAh battery, and a bundled 4096-level T-PEN stylus. We look at what the paper-like panel actually is, what the Helio G99 can and cannot do, and where the missing microSD slot and 60Hz refresh rate matter."
+seoTitle: "TCL NXTPAPER 14 Review: Reading Tablet"
+summary: "The TCL NXTPAPER 14 pairs a 14.3-inch 2400×1600 matte display, a 10,000mAh battery and a 4096-level T-PEN stylus. We look at what the Helio G99 cannot do."
 category: "Tech"
 date: 2026-11-23
+updated: 2026-11-30
 author: "Ryan Mitchell"
 ---
 

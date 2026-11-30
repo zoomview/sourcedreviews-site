@@ -1,8 +1,10 @@
 ---
 title: "TCL TAB 10 Gen 4 Review: The 10.1-Inch Android Tablet for Kids and First-Time Owners"
-summary: "The TCL TAB 10 Gen 4 is a 10.1-inch Android 15 tablet at 395g, built for reading, video, and children with Family Link and Kids Space on board. We explain what the MediaTek chip and 6,000mAh battery actually deliver, why no refresh rate is published, and what the absence of hands-on lab testing means for this assessment."
+seoTitle: "TCL TAB 10 Gen 4 Review: Kids Tablet"
+summary: "The TCL TAB 10 Gen 4 is a 10.1-inch Android 15 tablet at 395g with Family Link and Kids Space. We explain what the MediaTek chip and 6,000mAh battery deliver."
 category: "Tech"
 date: 2026-11-14
+updated: 2026-11-30
 author: "Ryan Mitchell"
 ---
 

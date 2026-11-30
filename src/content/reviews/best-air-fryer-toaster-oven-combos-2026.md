@@ -1,8 +1,10 @@
 ---
 title: "Best Air Fryer Toaster Oven Combos of 2026: Six Picks Across Budgets"
-summary: "A counter-top oven that crisps like an air fryer is one of the most useful kitchen purchases you can make this year. Here are six we'd actually recommend, based on what published testing, manufacturer documentation, and aggregated verified-buyer feedback agree on."
+seoTitle: "Best Air Fryer Toaster Oven Combos of 2026"
+summary: "A counter-top oven that crisps like an air fryer. Here are six we would recommend, based on published testing, manufacturer documentation and buyer feedback."
 category: "Kitchen"
 date: 2026-09-24
+updated: 2026-11-30
 author: "Daniel Reeves"
 ---
 

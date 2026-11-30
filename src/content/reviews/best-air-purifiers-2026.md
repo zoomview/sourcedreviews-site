@@ -1,8 +1,10 @@
 ---
 title: "Best Air Purifiers of 2026: Six Picks Reviewed for Allergies, Bedrooms, and Large Rooms"
-summary: "An air purifier makes a real difference for allergies, pets, wildfire smoke, and urban pollution — but only if it's the right size for the room. We compared the best air purifiers of 2026 across filtration, room coverage, noise, and value. Here are six we'd actually recommend."
+seoTitle: "Best Air Purifiers of 2026: Six Picks"
+summary: "An air purifier helps with allergies, pets and wildfire smoke, but only if it suits the room size. We compared six on filtration, coverage, noise and value."
 category: "Home & Garden"
 date: 2026-09-24
+updated: 2026-11-30
 author: "Ethan Carter"
 ---
 

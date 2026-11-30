@@ -1,8 +1,10 @@
 ---
 title: "Best Carving Knife and Fork Sets of 2026: Six Picks for Holiday Roasts"
-summary: "A good carving set makes slicing turkey, brisket, and roast effortless. After reviewing Wirecutter, America's Test Kitchen, and 14,000+ verified buyer reviews, here are the six carving sets worth buying."
+seoTitle: "Best Carving Knife and Fork Sets of 2026"
+summary: "After reviewing Wirecutter, America's Test Kitchen and 14,000+ verified buyer reviews, here are the six carving sets worth buying."
 slug: best-carving-knife-and-fork-2026
 date: 2026-09-24
+updated: 2026-11-30
 category: Kitchen
 author: Ethan Carter
 hero_image: /images/reviews/carving-knife-and-fork/lead.jpg
