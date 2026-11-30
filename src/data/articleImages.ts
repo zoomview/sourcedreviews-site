@@ -1,0 +1,71 @@
+// slug -> image directory under public/images/reviews/.
+// The mapping is explicit because it cannot be derived from the slug
+// ("best-air-fryer-toaster-oven-combos-2026" -> "air-fryer-toaster-oven",
+//  "best-portable-induction-cooktops-2026" -> "portable-induction", ...).
+//
+// Every directory ships lead.jpg (1600x900 lossless composite used for cards,
+// article lead image and preloads) and hero.jpg (the original OG master).
+
+export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
+  // Original 9
+  'best-air-fryer-toaster-oven-combos-2026': 'air-fryer-toaster-oven',
+  'best-portable-induction-cooktops-2026': 'portable-induction',
+  'best-slow-cookers-2026': 'slow-cookers',
+  'best-humidifiers-2026': 'humidifiers',
+  'best-electric-kettles-2026': 'electric-kettles',
+  'best-space-heaters-2026': 'space-heaters',
+  'best-air-purifiers-2026': 'air-purifiers',
+  'best-blenders-2026': 'blenders',
+  'best-robot-vacuums-2026': 'robot-vacuums',
+  'best-mechanical-keyboards-2026': 'mechanical-keyboards',
+  // Coffee makers (7)
+  'best-coffee-makers-2026': 'coffee-makers',
+  'best-drip-coffee-makers-2026': 'drip-coffee-makers',
+  'best-pour-over-coffee-makers-2026': 'pour-over-coffee-makers',
+  'best-cold-brew-coffee-makers-2026': 'cold-brew-coffee-makers',
+  'best-single-serve-coffee-makers-2026': 'single-serve-coffee-makers',
+  'best-keurig-coffee-makers-2026': 'keurig-coffee-makers',
+  'best-coffee-makers-with-grinder-2026': 'coffee-makers-with-grinder',
+  // Gaming chairs (2 — main + heavy-people variant; other 5 variants removed as duplicates)
+  'best-gaming-chairs-2026': 'gaming-chairs',
+  'best-gaming-chairs-for-heavy-people-2026': 'gaming-chairs-for-heavy-people',
+  // Other (3)
+  'best-standing-desks-2026': 'standing-desks',
+  'best-steak-knife-set-2026': 'steak-knife-set',
+  'best-carving-knife-and-fork-2026': 'carving-knife-and-fork',
+  // Shark (2)
+  'best-shark-vacuums-2026': 'shark-vacuums',
+  'shark-flexstyle-hd430-review': 'shark-flexstyle',
+  // TCL tablets (4)
+  'best-tcl-tablets-2026': 'tcl-tablets',
+  'tcl-tab-a1-plus-review': 'tcl-tab-a1-plus',
+  'tcl-tab-a1-review': 'tcl-tab-a1',
+  'tcl-tab-10-gen-4-review': 'tcl-tab-10-gen-4',
+  'tcl-nxtpaper-14-review': 'tcl-nxtpaper-14',
+  // Ulike (4)
+  'ulike-air-10-review': 'ulike-air-10',
+  'ulike-air-10-razor-bundle-review': 'ulike-air-10-razor-bundle',
+  'ulike-air-10-deluxe-review': 'ulike-air-10-deluxe',
+  'ulike-reglow-lite-led-mask-review': 'ulike-reglow-lite-led-mask',
+  // GROWNSY (3)
+  'grownsy-easeclean-bottle-washer-review': 'grownsy-easeclean-bottle-washer',
+  'grownsy-easeclean-pro-bottle-washer-review': 'grownsy-easeclean-pro-bottle-washer',
+  'grownsy-baby-food-maker-review': 'grownsy-baby-food-maker',
+  // Resilia supplements (3)
+  'resilia-oil-of-oregano-softgels-review': 'resilia-oil-of-oregano-softgels',
+  'resilia-ceylon-cinnamon-review': 'resilia-ceylon-cinnamon',
+  'resilia-aged-garlic-softgels-review': 'resilia-aged-garlic-softgels',
+  // Seed DS-01 Daily Synbiotic (3 — jar starter + two refill formats)
+  'seed-ds-01-30-day-jar-review': 'seed-ds-01-30-day-jar',
+  'seed-ds-01-60-day-refill-review': 'seed-ds-01-60-day-refill',
+  'seed-ds-01-30-day-refill-review': 'seed-ds-01-30-day-refill',
+  // GOLDENMATE UPS (2 — tower 1000VA/800W + wall-mount 1500VA/1000W)
+  'goldenmate-1000va-ups-review': 'goldenmate-1000va-ups',
+  'goldenmate-1500va-wall-mount-ups-review': 'goldenmate-1500va-wall-mount-ups',
+};
+
+/** Lead image (1600x900 composite) for an article, or null when unmapped. */
+export function getLeadImage(slug: string): string | null {
+  const dir = ARTICLE_TO_IMAGE_DIR[slug];
+  return dir ? `/images/reviews/${dir}/lead.jpg` : null;
+}

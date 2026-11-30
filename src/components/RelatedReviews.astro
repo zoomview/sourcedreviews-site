@@ -1,0 +1,43 @@
+---
+import { getCollection } from 'astro:content';
+import ArticleCard from './ArticleCard.astro';
+
+interface Props {
+  currentSlug: string;
+  currentCategory: string;
+  limit?: number;
+}
+
+const { currentSlug, currentCategory, limit = 6 } = Astro.props;
+
+const all = await getCollection('reviews');
+const others = all.filter((entry) => entry.slug !== currentSlug);
+
+const byNewest = (a: (typeof others)[number], b: (typeof others)[number]) =>
+  b.data.date.valueOf() - a.data.date.valueOf();
+
+// Same-category reviews first: they are the ones a reader actually wants next
+// and they keep each topic cluster internally linked. The rest fill the block
+// so no page ever links out to nothing.
+const sameCategory = others.filter((entry) => entry.data.category === currentCategory).sort(byNewest);
+const otherCategories = others.filter((entry) => entry.data.category !== currentCategory).sort(byNewest);
+
+const picked = [...sameCategory, ...otherCategories].slice(0, limit);
+---
+{picked.length > 0 && (
+  <section class="related-reviews" aria-labelledby="related-reviews-heading">
+    <h2 id="related-reviews-heading">Related reviews</h2>
+    <div class="article-grid article-grid--three">
+      {picked.map((entry) => (
+        <ArticleCard
+          title={entry.data.title}
+          summary={entry.data.summary}
+          category={entry.data.category}
+          date={entry.data.date}
+          slug={entry.slug}
+          author={entry.data.author}
+        />
+      ))}
+    </div>
+  </section>
+)}

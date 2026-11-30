@@ -1,6 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import RelatedReviews from '../../components/RelatedReviews.astro';
 import { getCollection } from 'astro:content';
+import { getLeadImage } from '../../data/articleImages';
+import { getImageSize } from '../../lib/image-dimensions.mjs';
+import { getDateModified } from '../../lib/article-dates.mjs';
 
 export async function getStaticPaths() {
   const articles = await getCollection('reviews');
@@ -24,6 +28,45 @@ const categorySlug = article.data.category
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const ogImageURL = new URL(`/og/${article.slug}.png`, Astro.site);
 
+// Lead image: the first image of the article body. It is the LCP element, so it
+// is preloaded from <head> and loaded with high priority. It is read from the
+// article's own markdown so the preload can never drift from the rendered
+// image (the image directory name is not derivable from the slug).
+const bodyLead = typeof article.body === 'string'
+  ? article.body.match(/!\[[^\]]*\]\((\/[^)\s]+)\)/)?.[1] ?? null
+  : null;
+const leadImage = bodyLead ?? getLeadImage(article.slug);
+const leadImageURL = leadImage ? new URL(leadImage, Astro.site).toString() : null;
+
+// dateModified must reflect a real edit, not the publish date repeated forever.
+// Priority: explicit frontmatter `updated` -> newest git commit -> publish date.
+const dateModified = getDateModified(
+  article.slug,
+  article.data.updated ?? article.data.date,
+);
+const wasUpdated = dateModified.valueOf() > article.data.date.valueOf();
+const updatedStr = dateModified.toLocaleDateString('en-US', {
+  year: 'numeric', month: 'long', day: 'numeric'
+});
+
+// Article image set for Google: the social/OG card plus the in-article lead
+// image, both as absolute, crawlable URLs with their real pixel size.
+const articleImages = [];
+const ogSize = getImageSize(`/og/${article.slug}.png`);
+articleImages.push({
+  '@type': 'ImageObject',
+  url: ogImageURL.toString(),
+  ...(ogSize ? { width: ogSize.width, height: ogSize.height } : {}),
+});
+if (leadImageURL) {
+  const leadSize = getImageSize(leadImage);
+  articleImages.push({
+    '@type': 'ImageObject',
+    url: leadImageURL,
+    ...(leadSize ? { width: leadSize.width, height: leadSize.height } : {}),
+  });
+}
+
 // JSON-LD: Article + Person + Organization + BreadcrumbList + ItemList-style meta
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -32,8 +75,9 @@ const jsonLd = {
       '@type': 'Article',
       headline: article.data.title,
       description: article.data.summary,
+      image: articleImages,
       datePublished: article.data.date.toISOString(),
-      dateModified: article.data.date.toISOString(),
+      dateModified: dateModified.toISOString(),
       author: {
         '@type': 'Person',
         name: article.data.author,
@@ -97,7 +141,13 @@ const jsonLd = {
   ],
 };
 ---
-<BaseLayout title={article.data.title} description={article.data.summary} type="article" ogImage={ogImageURL.toString()}>
+<BaseLayout
+  title={article.data.title}
+  description={article.data.summary}
+  type="article"
+  ogImage={ogImageURL.toString()}
+  preload={leadImage ? [leadImage] : []}
+>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <article class="prose">
     <header>
@@ -106,9 +156,10 @@ const jsonLd = {
       </p>
       <h1>{article.data.title}</h1>
       <p class="summary">{article.data.summary}</p>
-      <p class="meta">By <a href="/authors/">{article.data.author}</a> · {dateStr}</p>
+      <p class="meta">By <a href="/authors/">{article.data.author}</a> · {dateStr}{wasUpdated && <> · Updated {updatedStr}</>}</p>
     </header>
     <Content />
+    <RelatedReviews currentSlug={article.slug} currentCategory={article.data.category} />
     <hr />
     <p style="font-size: 0.9rem; color: var(--color-muted);">
       This article contains affiliate links. When you buy through them, we may receive a commission from the brand or platform at no additional cost to you. Our editorial process is independent of affiliate relationships — see our <a href="/affiliate-disclosure/">Affiliate Disclosure</a> and <a href="/our-method/">Our Method</a>.

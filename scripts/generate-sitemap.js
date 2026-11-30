@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { getLastCommitDate } from '../src/lib/article-dates.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SITE = 'https://sourcedreviews.com';
@@ -21,7 +22,25 @@ const staticPages = [
   { loc: '/contact/', priority: '0.5', changefreq: 'yearly' },
 ];
 
-// Articles — read frontmatter `date` field; fallback to file mtime.
+// Category hubs — they are live, indexable pages and the natural internal-link
+// hubs between reviews, so they belong in the sitemap (previously missing:
+// Google had no sitemap-level path to any of them).
+const categoriesSource = path.join(__dirname, '..', 'src', 'data', 'categories.ts');
+const categorySlugs = fs.existsSync(categoriesSource)
+  ? [...fs.readFileSync(categoriesSource, 'utf8').matchAll(/slug:\s*'([^']+)'/g)].map((m) => m[1])
+  : [];
+
+const categoryPages = [
+  { loc: '/categories/', priority: '0.9', changefreq: 'weekly' },
+  ...categorySlugs.map((slug) => ({
+    loc: `/categories/${slug}/`,
+    priority: '0.8',
+    changefreq: 'weekly',
+  })),
+];
+
+// Articles — lastmod is the real last edit (frontmatter `updated` when present,
+// otherwise the newest git commit for that file), never a repeated publish date.
 const articlesDir = path.join(__dirname, '..', 'src', 'content', 'reviews');
 const articleFiles = fs.existsSync(articlesDir)
   ? fs.readdirSync(articlesDir).filter(f => f.endsWith('.md'))
@@ -31,15 +50,24 @@ const articles = articleFiles.map(f => {
   const fullPath = path.join(articlesDir, f);
   const content = fs.readFileSync(fullPath, 'utf8');
   const fmMatch = content.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-  let lastmod = TODAY;
+  const slug = f.replace(/\.md$/, '');
+
+  let published = TODAY;
+  let updated = null;
   if (fmMatch) {
     const dateMatch = fmMatch[1].match(/^date:\s*(\S+)/m);
-    if (dateMatch) lastmod = dateMatch[1];
+    if (dateMatch) published = dateMatch[1];
+    const updatedMatch = fmMatch[1].match(/^updated:\s*(\S+)/m);
+    if (updatedMatch) updated = updatedMatch[1];
   } else {
     const mtime = fs.statSync(fullPath).mtime;
-    lastmod = mtime.toISOString().split('T')[0];
+    published = mtime.toISOString().split('T')[0];
   }
-  const slug = f.replace(/\.md$/, '');
+
+  const committed = getLastCommitDate(slug);
+  const candidates = [published, updated, committed ? committed.slice(0, 10) : null].filter(Boolean);
+  const lastmod = candidates.sort().at(-1);
+
   return {
     loc: `/reviews/${slug}/`,
     lastmod,
@@ -50,12 +78,21 @@ const articles = articleFiles.map(f => {
 
 const allUrls = [
   ...staticPages.map(p => ({ ...p, lastmod: TODAY })),
+  ...categoryPages.map(p => ({ ...p, lastmod: TODAY })),
   ...articles,
 ];
 
+// de-duplicate by loc, keeping the first entry
+const seen = new Set();
+const uniqueUrls = allUrls.filter(u => {
+  if (seen.has(u.loc)) return false;
+  seen.add(u.loc);
+  return true;
+});
+
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${allUrls.map(u => `  <url>
+${uniqueUrls.map(u => `  <url>
     <loc>${SITE}${u.loc}</loc>
     <lastmod>${u.lastmod}</lastmod>
     <changefreq>${u.changefreq}</changefreq>
@@ -66,4 +103,6 @@ ${allUrls.map(u => `  <url>
 
 const outPath = path.join(__dirname, '..', 'public', 'sitemap.xml');
 fs.writeFileSync(outPath, xml);
-console.log(`[sitemap] generated ${allUrls.length} URLs (${articles.length} articles + ${staticPages.length} static) -> public/sitemap.xml`);
+console.log(
+  `[sitemap] generated ${uniqueUrls.length} URLs (${articles.length} articles + ${staticPages.length} static + ${categoryPages.length} category) -> public/sitemap.xml`,
+);

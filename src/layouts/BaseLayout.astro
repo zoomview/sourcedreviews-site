@@ -9,6 +9,8 @@ interface Props {
   description?: string;
   type?: 'website' | 'article';
   ogImage?: string;
+  /** Images to preload in <head> (e.g. the article's LCP lead image). */
+  preload?: string[];
 }
 
 const {
@@ -16,6 +18,7 @@ const {
   description = 'Independent consumer product reviews from sourced research.',
   type = 'website',
   ogImage,
+  preload = [],
 } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const ogImageURL = ogImage ?? new URL('/og-default.png', Astro.site).toString();
@@ -60,6 +63,9 @@ const siteJsonLd = {
   <meta name="twitter:image" content={ogImageURL} />
   <meta name="robots" content="index,follow" />
   <meta name="theme-color" content="#ffffff" />
+  {preload.map((src) => (
+    <link rel="preload" as="image" href={src} fetchpriority="high" />
+  ))}
   <script type="application/ld+json" set:html={JSON.stringify(siteJsonLd)} />
 </head>
 <body>
