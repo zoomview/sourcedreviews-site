@@ -31,6 +31,7 @@ const { categoryName, categorySlug, categoryDescription, articles } = Astro.prop
 <BaseLayout
   title={`${categoryName} Reviews`}
   description={`Independent product reviews in the ${categoryName} category, sourced from published research and aggregated verified-buyer feedback.`}
+  robots={articles.length === 0 ? 'noindex,follow' : 'index,follow'}
 >
   <section class="hero">
     <div class="container">

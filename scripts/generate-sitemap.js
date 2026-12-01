@@ -32,18 +32,10 @@ const staticPages = [
 // hubs between reviews, so they belong in the sitemap (previously missing:
 // Google had no sitemap-level path to any of them).
 const categoriesSource = path.join(__dirname, '..', 'src', 'data', 'categories.ts');
-const categorySlugs = fs.existsSync(categoriesSource)
-  ? [...fs.readFileSync(categoriesSource, 'utf8').matchAll(/slug:\s*'([^']+)'/g)].map((m) => m[1])
+const categoryDefs = fs.existsSync(categoriesSource)
+  ? [...fs.readFileSync(categoriesSource, 'utf8').matchAll(/name:\s*'([^']+)',\s*\n\s*slug:\s*'([^']+)'/g)]
+      .map((m) => ({ name: m[1], slug: m[2] }))
   : [];
-
-const categoryPages = [
-  { loc: '/categories/', priority: '0.9', changefreq: 'weekly' },
-  ...categorySlugs.map((slug) => ({
-    loc: `/categories/${slug}/`,
-    priority: '0.8',
-    changefreq: 'weekly',
-  })),
-];
 
 // Articles — lastmod is the real last edit (frontmatter `updated` when present,
 // otherwise the newest git commit for that file), never a repeated publish date.
@@ -51,6 +43,31 @@ const articlesDir = path.join(__dirname, '..', 'src', 'content', 'reviews');
 const articleFiles = fs.existsSync(articlesDir)
   ? fs.readdirSync(articlesDir).filter(f => f.endsWith('.md'))
   : [];
+
+// Which categories actually hold reviews. A category hub with nothing in it
+// renders "No reviews published in this category yet." — an empty page. Two of
+// them (Gifts, Blog) were being submitted to Google that way, and one of them
+// was already indexed, so Google was being pointed at a page with nothing to
+// rank for. Those hubs stay linked in the site navigation, but they are not
+// advertised for indexing.
+const categoriesWithReviews = new Set();
+for (const f of articleFiles) {
+  const content = fs.readFileSync(path.join(articlesDir, f), 'utf8');
+  const fmMatch = content.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  const catMatch = fmMatch && fmMatch[1].match(/^category:\s*["']?(.+?)["']?\s*$/m);
+  if (catMatch) categoriesWithReviews.add(catMatch[1].trim());
+}
+
+const categoryPages = [
+  { loc: '/categories/', priority: '0.9', changefreq: 'weekly' },
+  ...categoryDefs
+    .filter(cat => categoriesWithReviews.has(cat.name))
+    .map(cat => ({
+      loc: `/categories/${cat.slug}/`,
+      priority: '0.8',
+      changefreq: 'weekly',
+    })),
+];
 
 const articles = articleFiles.map(f => {
   const fullPath = path.join(articlesDir, f);
