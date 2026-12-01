@@ -11,7 +11,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "refresh-dates": "node scripts/refresh-article-dates.mjs",
+    "refresh-dates": "node scripts/refresh-article-dates.mjs && node scripts/refresh-page-dates.mjs",
+    "refresh-page-dates": "node scripts/refresh-page-dates.mjs",
     "refresh-dimensions": "node scripts/generate-image-dimensions.mjs"
   },
   "dependencies": {

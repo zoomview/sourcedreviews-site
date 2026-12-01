@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getLastEditDate } from '../src/lib/article-dates.mjs';
+import PAGE_UPDATES from '../src/data/page-updates.js';
 
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -82,11 +83,23 @@ const articles = articleFiles.map(f => {
   };
 });
 
+// Static pages and category hubs carry the real date of their last edit, taken
+// from src/data/page-updates.js. They used to be stamped with TODAY, which
+// told Google that every page on the site changed on every deploy and set off
+// a full re-crawl of all 61 URLs every time. A page with no recorded date
+// gets no <lastmod> at all — an honest omission beats a wrong date.
 const allUrls = [
-  ...staticPages.map(p => ({ ...p, lastmod: TODAY })),
-  ...categoryPages.map(p => ({ ...p, lastmod: TODAY })),
+  ...staticPages.map(p => ({ ...p, lastmod: PAGE_UPDATES[p.loc] ?? null })),
+  ...categoryPages.map(p => ({ ...p, lastmod: PAGE_UPDATES[p.loc] ?? null })),
   ...articles,
 ];
+
+const missingLastmod = allUrls.filter(u => !u.lastmod).map(u => u.loc);
+if (missingLastmod.length) {
+  console.warn(
+    `[sitemap] no recorded lastmod for ${missingLastmod.length} page(s): ${missingLastmod.join(', ')} — run "npm run refresh-page-dates"`,
+  );
+}
 
 // de-duplicate by loc, keeping the first entry
 const seen = new Set();
@@ -99,8 +112,7 @@ const uniqueUrls = allUrls.filter(u => {
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${uniqueUrls.map(u => `  <url>
-    <loc>${SITE}${u.loc}</loc>
-    <lastmod>${u.lastmod}</lastmod>
+    <loc>${SITE}${u.loc}</loc>${u.lastmod ? `\n    <lastmod>${u.lastmod.slice(0, 10)}</lastmod>` : ''}
     <changefreq>${u.changefreq}</changefreq>
     <priority>${u.priority}</priority>
   </url>`).join('\n')}
