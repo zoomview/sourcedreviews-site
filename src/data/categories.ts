@@ -50,7 +50,7 @@ export const CATEGORIES: Category[] = [
     description: 'Standalone product reviews that span multiple categories.',
     seoTitle: 'Standalone Product Reviews',
     seoDescription:
-      'Standalone product reviews across home, kitchen, tech and style categories, sourced from published research and aggregated verified-buyer feedback.',
+      'Standalone reviews of individual products and brands, sourced from published research and aggregated verified-buyer feedback.',
   },
   {
     name: 'Blog',
