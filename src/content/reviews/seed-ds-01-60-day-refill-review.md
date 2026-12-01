@@ -2,9 +2,9 @@
 title: "Seed DS-01 60-Day Refill Review: Two Sachets, 120 Capsules, and What the Label Panel Actually Breaks Down To"
 seoTitle: "Seed DS-01 Daily Synbiotic 60-Day Refill"
 summary: "The 60-day refill is two 30-day sachets with no jar. We trace the 72/79/67 marketing card back to the published trial numbers."
-category: "Reviews"
+category: "Health & Supplements"
 date: 2026-11-25
-updated: 2026-11-30
+updated: 2026-12-01
 author: "Daniel Reeves"
 ---
 

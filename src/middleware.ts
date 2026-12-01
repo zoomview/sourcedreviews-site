@@ -26,10 +26,27 @@ const LEGACY_REVIEW_REDIRECTS: Record<string, string> = {
   '/reviews/best-gaming-chairs-under-150-2026': '/reviews/best-gaming-chairs-2026/',
 };
 
+/**
+ * The old "/categories/reviews/" hub.
+ *
+ * The "Reviews" category only ever held six Resilia / Seed supplement
+ * reviews, while "/reviews/" is the site-wide review library. A hub called
+ * "Reviews" that contains six supplements collided with "/reviews/" for the
+ * same intent and did not match what the "Reviews" section actually is on
+ * the reference site (a general consumer-product library).
+ *
+ * The six articles now live in "Health & Supplements"
+ * ("/categories/health-supplements/"). The old hub answers with a real 301
+ * so the path keeps working and any signal follows the content.
+ */
+const LEGACY_CATEGORY_REDIRECTS: Record<string, string> = {
+  '/categories/reviews': '/categories/health-supplements/',
+};
+
 export const onRequest = defineMiddleware(async (context, next) => {
   // '/' normalises to '' — keep the root out of the lookup table.
   const path = context.url.pathname.replace(/\/+$/, '');
-  const target = LEGACY_REVIEW_REDIRECTS[path];
+  const target = LEGACY_REVIEW_REDIRECTS[path] ?? LEGACY_CATEGORY_REDIRECTS[path];
 
   if (target) {
     return context.redirect(target, 301);

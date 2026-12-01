@@ -45,12 +45,10 @@ export const CATEGORIES: Category[] = [
     description: 'Wardrobe staples, grooming tools, footwear, and everyday apparel.',
   },
   {
-    name: 'Reviews',
-    slug: 'reviews',
-    description: 'Standalone product reviews that span multiple categories.',
-    seoTitle: 'Standalone Product Reviews',
-    seoDescription:
-      'Standalone reviews of individual products and brands, sourced from published research and aggregated verified-buyer feedback.',
+    name: 'Health & Supplements',
+    slug: 'health-supplements',
+    description:
+      'Supplement and wellness reviews — softgels, daily nutrition packs, and refills — with every serving size and ingredient amount checked against the label.',
   },
   {
     name: 'Blog',

@@ -2,9 +2,9 @@
 title: "Seed DS-01 Daily Synbiotic 30-Day Jar Review: The Starter Pack That Opens Seed's Refill System"
 seoTitle: "Seed DS-01 Daily Synbiotic Jar Review"
 summary: "The 30-day jar holds 60 capsules in Seed's reusable dark green jar. We read the label, sort evidence from marketing claims, and explain who should start here."
-category: "Reviews"
+category: "Health & Supplements"
 date: 2026-11-25
-updated: 2026-11-30
+updated: 2026-12-01
 author: "Daniel Reeves"
 ---
 

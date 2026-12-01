@@ -4,10 +4,10 @@ import ArticleCard from '../../components/ArticleCard.astro';
 import { getCollection } from 'astro:content';
 import { CATEGORIES } from '../../data/categories';
 
-// The full review index. /categories/reviews/ only carries the six articles
-// whose frontmatter category is literally "Reviews", so it cannot serve as the
-// index for the whole archive. This page lists every review, grouped by the
-// category Astro resolved from frontmatter.
+// The full review index. Each category hub only carries the articles filed
+// under that one category, so none of them can serve as the index for the
+// whole archive. This page lists every review, grouped by the category Astro
+// resolved from frontmatter.
 const articles = (await getCollection('reviews')).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
 );

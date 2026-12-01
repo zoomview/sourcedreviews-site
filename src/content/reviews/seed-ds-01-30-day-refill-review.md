@@ -2,9 +2,9 @@
 title: "Seed DS-01 30-Day Refill Review: One Sachet, 30 Servings, and What the Packaging's Own Timeline Does Not Prove"
 seoTitle: "Seed DS-01 Daily Synbiotic 30-Day Refill"
 summary: "The 30-day refill is one sachet of 60 capsules to top up a jar you own. We hold the packaging benefit milestones against the two published trials."
-category: "Reviews"
+category: "Health & Supplements"
 date: 2026-11-25
-updated: 2026-11-30
+updated: 2026-12-01
 author: "Daniel Reeves"
 ---
 
