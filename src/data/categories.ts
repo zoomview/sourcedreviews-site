@@ -2,6 +2,13 @@ export interface Category {
   name: string;
   slug: string;
   description: string;
+  /** Optional search-result title. When present it replaces the generated
+   *  "<Name> Reviews" pattern, which produces stutter for categories whose
+   *  name is already a word used in that pattern (e.g. "Reviews Reviews"). */
+  seoTitle?: string;
+  /** Optional meta description, for categories whose generated description
+   *  would read awkwardly with the category name. */
+  seoDescription?: string;
 }
 
 // Top-level categories, sourced from usreviews.net's section structure.
@@ -41,6 +48,9 @@ export const CATEGORIES: Category[] = [
     name: 'Reviews',
     slug: 'reviews',
     description: 'Standalone product reviews that span multiple categories.',
+    seoTitle: 'Standalone Product Reviews',
+    seoDescription:
+      'Standalone product reviews across home, kitchen, tech and style categories, sourced from published research and aggregated verified-buyer feedback.',
   },
   {
     name: 'Blog',

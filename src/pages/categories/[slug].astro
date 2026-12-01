@@ -20,17 +20,29 @@ export async function getStaticPaths() {
         categoryName: cat.name,
         categorySlug: cat.slug,
         categoryDescription: cat.description,
+        seoTitle: cat.seoTitle,
+        seoDescription: cat.seoDescription,
         articles: items,
       },
     };
   });
 }
 
-const { categoryName, categorySlug, categoryDescription, articles } = Astro.props;
+const {
+  categoryName,
+  categorySlug,
+  categoryDescription,
+  seoTitle,
+  seoDescription,
+  articles,
+} = Astro.props;
 ---
 <BaseLayout
-  title={`${categoryName} Reviews`}
-  description={`Independent product reviews in the ${categoryName} category, sourced from published research and aggregated verified-buyer feedback.`}
+  title={seoTitle ?? `${categoryName} Reviews`}
+  description={
+    seoDescription ??
+    `Independent product reviews in the ${categoryName} category, sourced from published research and aggregated verified-buyer feedback.`
+  }
   robots={articles.length === 0 ? 'noindex,follow' : 'index,follow'}
 >
   <section class="hero">
