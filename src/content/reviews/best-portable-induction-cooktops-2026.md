@@ -4,7 +4,7 @@ seoTitle: "Best Portable Induction Cooktops 2026: Five"
 summary: "Induction cooktops heat faster and run cooler than other portable cooking tech. Here are five we would recommend, based on published testing and buyer feedback."
 category: "Kitchen"
 date: 2026-09-24
-updated: 2026-11-30
+updated: 2026-12-01
 author: "Daniel Reeves"
 ---
 
@@ -14,7 +14,7 @@ A portable induction cooktop is one of the most useful pieces of kitchen equipme
 
 This article draws on independent published testing, manufacturer specifications, and aggregated verified-buyer feedback. Our full method is on the [Our Method](/our-method/) page; every source we relied on is listed at the bottom. We did not perform hands-on testing of any product we recommend here.
 
-## How we picked
+## How we chose these five
 
 We started with four inputs:
 
@@ -27,7 +27,7 @@ We cross-referenced each candidate against aggregated Amazon verified-buyer feed
 
 Each pick below appeared in two or more of the four sources above.
 
-## Our top picks
+## The five cooktops, one by one
 
 ### Best overall: Duxtop 9600LS
 
@@ -104,7 +104,7 @@ What we considered: Cusimax 1800W (cheaper, less consistent), Hamilton Beach 305
 
 Sources: America's Test Kitchen portable cooktop roundup (2026), [Max Burton product page](https://www.maxburton.com/), Amazon listing with 1,800+ verified reviews at time of writing.
 
-## Things to know before you buy
+## Before you buy: watts, pan size and circuit load
 
 **Cookware compatibility is the binding constraint.** Induction only works with magnetic cookware — cast iron, most stainless steel, and induction-ready pans. If your favorite pan doesn't have an induction-ready base, you'll need an induction interface disc, which defeats most of the efficiency gain.
 
@@ -114,7 +114,7 @@ Sources: America's Test Kitchen portable cooktop roundup (2026), [Max Burton pro
 
 **The coil size determines usable pan size.** A 6.5-inch coil is fine for a 10-inch skillet; a 5.5-inch coil is fine for an 8-inch skillet. If you regularly use a 12-inch skillet, look for a cooktop with a larger coil.
 
-## FAQ
+## Questions we get asked about induction cooktops
 
 ### Are portable induction cooktops any good?
 Yes. They heat faster, run cooler, and waste less energy than any other portable cooking technology. The main downside is cookware compatibility — induction only works with magnetic pans.
@@ -133,6 +133,22 @@ Wipe down with a damp cloth after each use. The ceramic glass is fragile — don
 
 ### Are more expensive induction cooktops better?
 Often yes, but not always. The Breville Control Freak is meaningfully more precise than the Duxtop. The gap between the Duxtop and the NuWave Flex is smaller than the price difference suggests.
+
+## Our final call on the five cooktops
+
+Three specs decide this category, and only one of them is the wattage on the box.
+
+**Watts set the ceiling, and the ceiling may be your wall.** The Duxtop 9600LS, the Breville Control Freak and the Max Burton 6400 all draw 1,800 W. At 120 volts that is 15 amps — the full rating of a standard 15-amp circuit, and above the 80% continuous-load limit that code places on it. Run one of these on a circuit that also feeds a toaster or a kettle and you will trip the breaker. The NuWave Flex at 1,300 W max and the Cuisinart ICT-60 at 1,500 W are the two that will not cause you that problem. If you are buying for a dorm, a rental, or a patio with a standard outlet, that is not a minor detail.
+
+**Pan size is set by the coil, not by the glass.** The cooking surface is an induction coil under ceramic glass, and only the area under the coil heats. The Duxtop's 8-inch coil is the largest here, which means a 10-inch pan heats across most of its base. The Cuisinart's 5.5-inch coil is the smallest, and a 10-inch pan sitting on it heats in a ring with a cold center. The NuWave pairs a 6.5-inch coil with a 10.25-inch shatter-proof glass top, which is the best of both — a reasonably sized coil on a surface large enough to hold the pan. If your only pan is a large skillet, the coil diameter decides whether that skillet works at all.
+
+**Temperature increments decide how precise the cooking is.** The Breville Control Freak goes in 1°F steps from 86°F to 482°F and has a removable probe — the only cooktop here with probe-controlled mode, and the reason it is the premium pick. The NuWave runs 45 settings at 5°F steps, the Duxtop and Max Burton use 10°F steps. A 10°F step is fine for boiling a pot of pasta and coarse for searing or holding a pan at a specific temperature.
+
+The Duxtop takes the top spot because it is the most capable of the three 1,800 W units: 20 power settings from 100 W to 1,800 W, an 8-inch coil, and a 100–460°F range. The Max Burton matches the 1,800 W and gives up 20 power settings for 10, and its 140°F floor rules out gentle tasks like melting chocolate.
+
+Two cautions. Induction requires magnetic cookware — a stainless steel pot that is not magnetic will simply not heat, and aluminium or copper will not work either. And while the surface cools quickly because the pan is what gets hot, the ceramic glass itself stays hot enough to burn for a minute or two after you turn it off.
+
+These pair naturally with the rest of a small kitchen: the [air fryer toaster oven combos](/reviews/best-air-fryer-toaster-oven-combos-2026/) cover the oven slot, and the [blender roundup](/reviews/best-blenders-2026/) covers what happens after you cook.
 
 ## The verdict
 

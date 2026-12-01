@@ -4,7 +4,7 @@ seoTitle: "Best Electric Kettles of 2026: Six Picks"
 summary: "An electric kettle boils faster than a stovetop kettle and frees up your cooktop. We compared six on boil speed, capacity, temperature control and value."
 category: "Kitchen"
 date: 2026-09-24
-updated: 2026-11-30
+updated: 2026-12-01
 author: "Ethan Carter"
 ---
 
@@ -14,7 +14,7 @@ An electric kettle boils water faster than a stovetop kettle, shuts off automati
 
 This article draws on independent published testing, manufacturer specifications, and aggregated verified-buyer feedback. Our full method is on the [Our Method](/our-method/) page; every source we relied on is listed at the bottom. We did not perform hands-on testing of any product we recommend here.
 
-## Top picks at a glance
+## The six electric kettles at a glance
 
 | Product | Best for | Score |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ This article draws on independent published testing, manufacturer specifications
 | Bonavita Connoisseur 1.0L | Best for pour-over | 9.2/10 |
 | Breville IQ Electric Kettle | Premium pick | 8.8/10 |
 
-## The picks, reviewed
+## Six electric kettles, reviewed
 
 ### Best overall: Stagg EKG Pro Electric Kettle
 
@@ -159,7 +159,7 @@ Cons
 - ✘ Pricier than other full-size picks
 - ✘ Not as precise as 1°F-increment kettles
 
-## Buying guide: How to choose
+## Choosing an electric kettle: capacity, temperature range and spout
 
 ### Capacity and household size
 
@@ -177,7 +177,7 @@ A gooseneck spout gives you precise pour control for manual brewing. A standard 
 
 Stainless steel is durable and looks clean. Glass looks elegant but gets warm during use. Plastic is cheapest but feels less premium.
 
-## Frequently Asked Questions
+## Electric kettle questions, answered
 
 ### Are electric kettles worth it?
 Yes, if you drink tea or pour-over coffee daily. They boil water in 3–4 minutes and shut off automatically.
@@ -197,7 +197,32 @@ For pour-over enthusiasts, variable-temperature kettles like the Stagg EKG Pro a
 ### What temperature should I use for pour-over coffee?
 195°F to 205°F is the standard range. Lighter roasts often do better at the higher end.
 
-## The bottom line
+## Making the call: capacity is the decision that matters most
+
+The wattage spread here is narrow — 1,000 W to 1,500 W — and it barely changes your morning. What changes your morning is capacity, and whether the kettle holds a specific temperature for more than a minute.
+
+**Capacity is decided by how many people you are making coffee for.** Five of the six here are 1.7 L or larger, which is right for a household that brews a full pot in the morning. The two exceptions are the most interesting choices in the roundup. The Stagg EKG Pro at 0.9 L is our top pick precisely because it is small — it heats a single pour-over batch fast instead of boiling a litre and a half you will not drink. The Bonavita Connoisseur at 1.0 L does the same job for pour-over with a 1,000 W element.
+
+**At 1,500 W, a 1.7 L kettle takes about 8 minutes to boil.** That is a long time to wait at 7 a.m. and it is why the gooseneck designs here exist: the Stagg EKG Pro at 1,200 W and 0.9 L boils noticeably faster for the volume it actually heats. If speed at the counter is what you care about, a smaller kettle wins over a bigger one.
+
+**Temperature control only matters if you brew.** The Stagg EKG Pro runs 105°F to 212°F in 1°F steps, which is precise enough for a repeat-brew coffee routine. The Cuisinart PerfecTemp offers six presets, the Breville IQ four, and the Bonavita holds a pre-set 195–205°F range. Three of these six boil only — the OXO Brew, the Hamilton Beach and the Breville all omit the intermediate temperatures, which is a real limitation for tea and a non-issue if you drink coffee.
+
+**The spout decides the brew method.** A gooseneck gives you the slow, controlled pour that pour-over needs; a standard spout is faster and simpler. The Stagg EKG Pro, the Bonavita and the Breville IQ have goosenecks. The Cuisinart, the OXO Brew and the Hamilton Beach have standard spouts, and they are the three to skip if you are serious about filter coffee.
+
+**Body material decides how you clean it.** Glass shows you the limescale building up on the element, which is easier to spot and descale before it becomes a problem. Stainless steel hides residue but wipes down easily. This is a maintenance trade-off rather than a quality one.
+
+### Which of these six fits your situation
+
+- **Pour-over coffee, and you want the best possible result** — the Stagg EKG Pro. Gooseneck spout, 1°F temperature steps, and small enough to heat only what you will drink.
+- **Pour-over on a budget** — the Bonavita Connoisseur at 1.0 L and 1,000 W, with a pre-set 195–205°F range.
+- **Tea, and you want to dial in temperature** — the Cuisinart PerfecTemp, whose six presets cover the ranges most tea drinkers actually use.
+- **You want to see the water level and watch the scale** — the OXO Brew, and the only glass-bodied option here.
+- **Boil-only, fast, cheapest** — the Hamilton Beach 1.7 L.
+- **Maximum control, willing to pay for it** — the Breville IQ, with a gooseneck, four temperature presets and the most refined build in the group.
+
+Kettles pair naturally with the rest of a morning coffee setup: our [pour-over coffee maker roundup](/reviews/best-pour-over-coffee-makers-2026/) covers the filter side, and the [drip coffee maker roundup](/reviews/best-drip-coffee-makers-2026/) covers the batch-brewing side.
+
+## Which electric kettle is right for you
 
 For most kitchens, the **Stagg EKG Pro** is the strongest all-rounder if you care about pour-over or variable temperature. It is the most-cited kettle in published guides.
 
