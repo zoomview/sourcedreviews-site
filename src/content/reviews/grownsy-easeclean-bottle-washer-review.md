@@ -4,7 +4,7 @@ seoTitle: "Grownsy EaseClean Bottle Washer Review"
 summary: "The Grownsy EaseClean washes, sterilizes, dries and stores bottles: 26 spray jets at 24,000 Pa, 212°F steam, 72 hours of storage, checked against CDC guidance."
 category: "Kitchen"
 date: 2026-11-16
-updated: 2026-11-30
+updated: 2026-12-02
 author: "Ethan Carter"
 ---
 
@@ -18,25 +18,27 @@ One note on how this listing relates to the [EaseClean Pro](/reviews/grownsy-eas
 
 ## What the EaseClean actually is
 
-- **Type:** Countertop baby bottle washer, sterilizer, dryer and storage cabinet
-- **Colour:** White — the variation this listing opens on, and the one shown in the images below
-- **Item model number:** ZMW-STHB01-3
-- **Size and weight:** 9.84 x 13.39 x 16.14 inches, 11 lb
-- **Functions:** Wash, steam-sterilize, hot-air dry, and store
-- **Programs:** 4 — Quick Wash, Standard Wash, Sterilize, and Dry & Storage
-- **Cleaning modes:** 9 in total across those four programs
-- **Fastest cycle:** Quick Wash, claimed at 19 minutes for bottles and pacifiers
-- **Water delivery:** 26 jets — 12 precision-directed interior sprays plus 14 swirling jets for 360° exterior cleaning
-- **Pressure:** Manufacturer rating of 24,000 Pa on the high-pressure water system
-- **Water use:** Claimed to use 86% less water than traditional manual washing
-- **Sterilizing:** 212°F high-temperature steam, claimed to kill 99.99% of germs
-- **Drying:** Hot-air drying after the steam stage
-- **Storage:** Built-in HEPA filter, claimed to remove 99.9% of airborne particles, with a claimed 72-hour sterile-storage window
-- **Capacity:** 4–8 bottles plus pump parts, pacifiers and sippy cups on a double-layer basket
-- **Power:** 120V, 60Hz, designed for North American power
-- **In the box:** The machine, 60 Grownsy detergent tablets, and a 3-year warranty
-- **Rating:** 4.5 out of 5 stars from 1,579 aggregated Amazon ratings
-- **Our score:** 8.0/10
+| Specification | Details |
+| --- | --- |
+| Type | Countertop baby bottle washer, sterilizer, dryer and storage cabinet |
+| Colour | White — the variation this listing opens on, and the one shown in the images below |
+| Item model number | ZMW-STHB01-3 |
+| Size and weight | 9.84 x 13.39 x 16.14 inches, 11 lb |
+| Functions | Wash, steam-sterilize, hot-air dry, and store |
+| Programs | 4 — Quick Wash, Standard Wash, Sterilize, and Dry & Storage |
+| Cleaning modes | 9 in total across those four programs |
+| Fastest cycle | Quick Wash, claimed at 19 minutes for bottles and pacifiers |
+| Water delivery | 26 jets — 12 precision-directed interior sprays plus 14 swirling jets for 360° exterior cleaning |
+| Pressure | Manufacturer rating of 24,000 Pa on the high-pressure water system |
+| Water use | Claimed to use 86% less water than traditional manual washing |
+| Sterilizing | 212°F high-temperature steam, claimed to kill 99.99% of germs |
+| Drying | Hot-air drying after the steam stage |
+| Storage | Built-in HEPA filter, claimed to remove 99.9% of airborne particles, with a claimed 72-hour sterile-storage window |
+| Capacity | 4–8 bottles plus pump parts, pacifiers and sippy cups on a double-layer basket |
+| Power | 120V, 60Hz, designed for North American power |
+| In the box | The machine, 60 Grownsy detergent tablets, and a 3-year warranty |
+| Amazon rating | 4.5 out of 5 stars from 1,579 aggregated Amazon ratings |
+| Our score | 8.0/10 |
 
 Two things about those numbers need context before anything else.
 
@@ -99,6 +101,38 @@ Two practical notes on capacity. The listed dimensions are 9.84 x 13.39 x 16.14 
 ![A woman holding the Grownsy EaseClean retail box, which shows the model number ZMW-STHB01-3 and a printed feature list for automatic cleaning, cleaning modes, rotating nozzles and sterile storage](/images/reviews/grownsy-easeclean-bottle-washer/pick-5.jpg)
 
 Sixty detergent tablets are included, which is roughly two months of daily use for a typical household and removes the awkward question of whether the machine needs anything proprietary at all. The 3-year warranty is longer than the 1-year term that is common on small kitchen appliances, and it covers the parts most likely to be exposed to heat and water.
+
+## EaseClean or EaseClean Pro: what actually changes
+
+The EaseClean and the EaseClean Pro are the same machine sold under two Amazon listings, which means they share one rating pool and one set of manufacturer performance claims. We reviewed both: the [EaseClean Pro](/reviews/grownsy-easeclean-pro-bottle-washer-review/) is the version with the extra maintenance and visibility features.
+
+| | EaseClean | EaseClean Pro |
+|---|---|---|
+| Programs and modes | 4 programs, 9 modes | 6 named presets, 11 modes |
+| Published cycle timings | Quick Wash, 19 min | Fast 19 min, Standard 29 min, Sterilization 10 min, Drying & Storage 60 min |
+| Jets and pressure | 26 jets (12 precision, 14 swirling), 24,000 Pa | 26 spray jets, 24,000 Pa, 140°F hot water |
+| Viewing window | Not mentioned | Transparent window in the side wall |
+| Refill tank | Not mentioned | One-hand tank with a handle at the rear |
+| Lid-open behaviour | Not mentioned | Sensor pauses the cycle |
+| Self-cleaning cycle | Not listed | One-touch Self Cleaning |
+| Descaling tablets | Not listed (60 detergent tablets only) | 5 included |
+| Night light | Not listed | Night Light mode |
+| Weight | 11 lb | 13.97 lb |
+| Dimensions | 9.84 × 13.39 × 16.14 in | Not published; listing gives package dimensions of 16.38 × 15.98 × 11.65 in |
+| Model number | ZMW-STHB01-3 | Not published |
+| Amazon rating | 4.5 from 1,579 aggregated ratings | 4.5 from 1,579 aggregated ratings, shared with the standard EaseClean |
+| Our score | 8.0/10 | 8.5/10 |
+
+The headline numbers are identical on both listings, and that is worth saying plainly: 26 jets, 24,000 Pa, 212°F steam, a claimed 99.99% kill rate, a claimed 99.9% HEPA filtration and a claimed 72-hour sterile-storage window appear on both. The Pro does not earn a better machine, it earns a more legible one.
+
+What the Pro adds is visibility and upkeep. It has a transparent viewing window in the side wall so you can watch a cycle instead of guessing, a one-touch Self Cleaning cycle for the machine itself, five descaling tablets alongside the 60 detergent tablets, and a Night Light mode. It also publishes six named presets with their timings, where this listing gives you four programs and nine modes, and it adds 140°F hot water, an ergonomic one-hand refill tank with a handle at the rear, and a sensor that pauses the cycle if you open the lid. Those preset timings come from the listing's mode graphic, which is the only place those minutes appear, so treat them as published rather than measured.
+
+The price of that extra legibility is size and weight: 13.97 lb against 11 lb here, and the Pro listing publishes no product dimensions at all, only package dimensions.
+
+One caution that applies to both, and to any comparison you make between the two: because they sit under the same parent listing, they share one pool of 1,579 ratings. If you have read buyer feedback on one, you have read it on the other.
+
+The other GROWNSY appliance we review is a different job entirely, not a better bottle washer: the [baby food maker](/reviews/grownsy-baby-food-maker-review/) steams, blends and sterilizes a single 300 ml portion of weaning food.
+
 
 ## Pros and cons
 

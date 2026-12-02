@@ -4,7 +4,7 @@ seoTitle: "Resilia Ceylon Cinnamon & Berberine Review"
 summary: "Resilia cinnamon and berberine capsules pair 1,000 mg Ceylon cinnamon bark extract with 500 mg berberine HCl. We check what the published research supports."
 category: "Health & Supplements"
 date: 2026-11-23
-updated: 2026-12-01
+updated: 2026-12-02
 author: "Daniel Reeves"
 ---
 
@@ -32,17 +32,19 @@ One number deserves attention, and we will come back to it: the Supplement Facts
 
 ## What this supplement actually is
 
-- **Serving size:** 2 vegetable capsules
-- **Servings per container:** 30
-- **Ceylon Cinnamon:** 1,000 mg per serving — (*Cinnamomum verum*) bark extract
-- **Berberine Hydrochloride (HCl):** 500 mg per serving
-- **Combined actives per serving:** 1,500 mg
-- **Capsule shell:** HPMC vegetable capsule
-- **Formulated without:** Gluten, Dairy, Soy, GMOs, Artificial Flavors
-- **Suggested use:** Adults take two capsules daily with food, or as directed by a healthcare professional
-- **Declared origin:** the back label states "Made in USA with globally sourced ingredients," and carries a "Third-Party Tested" statement and a GMP Certified Practice mark
-- **Lot and dates on the pouch we examined:** LOT 2026081015, MFG 08/08/2026, EXP 09/10/2028
-- **Rating:** 4.3 out of 5 stars from 419 global ratings
+| Specification | Details |
+| --- | --- |
+| Serving size | 2 vegetable capsules |
+| Servings per container | 30 |
+| Ceylon Cinnamon | 1,000 mg per serving — (*Cinnamomum verum*) bark extract |
+| Berberine Hydrochloride (HCl) | 500 mg per serving |
+| Combined actives per serving | 1,500 mg |
+| Capsule shell | HPMC vegetable capsule |
+| Formulated without | Gluten, Dairy, Soy, GMOs, Artificial Flavors |
+| Suggested use | Adults take two capsules daily with food, or as directed by a healthcare professional |
+| Declared origin | the back label states "Made in USA with globally sourced ingredients," and carries a "Third-Party Tested" statement and a GMP Certified Practice mark |
+| Lot and dates on the pouch we examined | LOT 2026081015, MFG 08/08/2026, EXP 09/10/2028 |
+| Amazon rating | 4.3 out of 5 stars from 419 global ratings |
 
 Two details in that list are worth pulling out. First, the capsule is HPMC, a plant-derived vegetarian capsule — this is genuinely a vegetable capsule product, not a gelatin one, and the front of the pouch says so. Second, this is the one of the three Resilia products in this range made in the USA, with the other two declaring China.
 
@@ -89,6 +91,30 @@ Sixty vegetable capsules at two per day is a 30-day supply, and the pouch is res
 ![RESILIA graphic headed Travel-Ready Wellness showing a woman holding the pouch at a mountain overlook, with the caption about staying consistent with a daily routine at home or away](/images/reviews/resilia-ceylon-cinnamon/pick-7.jpg)
 
 One caveat on the quality-control language: the pouch carries a "Third-Party Tested" statement and a GMP Certified Practice mark, but it does not name the testing laboratory, the panel used, or the results. That is common across the category, and it is not evidence of a problem — it is simply less than the label could tell you.
+
+## Aged garlic, cinnamon or oregano: how these differ
+
+These three Resilia products solve different problems and cannot substitute for one another, so the first question is which active you are actually after. We have reviewed all three: [aged garlic with CoQ10 and K2](/reviews/resilia-aged-garlic-softgels-review/) and [oil of oregano with black seed oil](/reviews/resilia-oil-of-oregano-softgels-review/).
+
+| | Aged garlic softgels | Ceylon cinnamon with berberine | Oil of oregano softgels |
+|---|---|---|---|
+| Actives per serving | 600 mg aged garlic blend, 50 mg CoQ10 as ubiquinol, 180 mcg vitamin K2 as MK-7 | 1,000 mg Ceylon cinnamon extract, 500 mg berberine HCl, 1,500 mg combined | 300 mg oregano oil standardised to 165 mg of carvacrol, 200 mg black seed oil |
+| Serving size | 2 softgels | 2 vegetable capsules | 2 softgels |
+| Servings per pack | 30 | 30 | 30 per pouch, two pouches in the pack |
+| Capsule | Gelatin, specified as bovine | HPMC vegetable capsule | Gelatin |
+| Carrier | Sunflower oil | Not listed on the panel | Soybean oil |
+| Formulated without | Gluten, dairy, GMOs, artificial flavours | Gluten, dairy, soy, GMOs, artificial flavours | Gluten, dairy, GMOs, artificial flavours |
+| Declared origin | Made in China with globally sourced ingredients | Made in USA with globally sourced ingredients | Made in China with globally sourced ingredients |
+| Amazon rating | 4.4 from 6,524 global ratings | 4.3 from 419 global ratings | 4.2 from 18,041 global ratings |
+
+Where this product is genuinely the strongest of the three is transparency. It names the cinnamon species in full, prints both actives without a proprietary blend, and the two figures add up to the 1,500 mg it advertises. It is also the only one of the three with a vegetable capsule shell rather than gelatin, and the only one made in the USA. It is the only one whose panel names soy among the things it is formulated without.
+
+Two facts are worth your attention before you buy. The first is dosage. NCCIH describes berberine as considered safe at the doses used in clinical situations — 200 to 1,000 mg, taken two to three times daily; this product delivers 500 mg once a day. If you are buying because you want to follow what the research used, you are not getting that here.
+
+The second is the rating itself, and it is the thinnest in the range. The 4.3 stars come from 419 global ratings, against 6,524 on the [aged garlic product](/reviews/resilia-aged-garlic-softgels-review/) and 18,041 on the [oregano product](/reviews/resilia-oil-of-oregano-softgels-review/).
+
+We have not scored this product ourselves, so the rating above is the platform aggregate.
+
 
 ## Pros and cons
 

@@ -4,7 +4,7 @@ seoTitle: "TCL TAB A1 Plus Review: 12.2-Inch Tablet"
 summary: "The TCL TAB A1 Plus pairs a 12.2-inch 2.4K 120Hz display with an IP54 aluminum body and 8,000mAh battery. We look at where the older Snapdragon shows."
 category: "Tech"
 date: 2026-11-14
-updated: 2026-11-30
+updated: 2026-12-02
 author: "Ryan Mitchell"
 ---
 
@@ -22,16 +22,18 @@ What matters here is that this is not a tablet with a large screen and entry-lev
 
 ![TCL TAB A1 Plus graphic showing a woman watching video on the tablet, with the 12.2-inch 2.4K display, 120Hz refresh rate, 550 nits brightness, and 100% sRGB color](/images/reviews/tcl-tab-a1-plus/pick-1.jpg)
 
-- **Display:** 12.2-inch 2.4K (2400 × 1600), 120Hz, 550 nits, 100% sRGB, 3:2 aspect ratio, DC dimming
-- **Processor and memory:** Snapdragon 4 Gen 2 (4nm) with LPDDR5, 6GB RAM plus up to 10GB expansion (16GB total), Adreno 613 graphics
-- **Storage:** 128GB internal, microSD up to 2TB
-- **Operating system:** Android 16
-- **Battery:** 8,000mAh, 20W fast charging
-- **Build:** 6.7mm aluminum unibody, 1.19 lb (542g), IP54 dust and splash rating
-- **Audio:** Quad stereo speakers with Sound Booster, rated by TCL at up to 200% volume boost
-- **Cameras:** 5MP front (centered), 8MP rear
-- **Rating:** 4.3 out of 5 stars from 481 global ratings
-- **Our score:** 8.2/10
+| Specification | Details |
+| --- | --- |
+| Display | 12.2-inch 2.4K (2400 × 1600), 120Hz, 550 nits, 100% sRGB, 3:2 aspect ratio, DC dimming |
+| Processor and memory | Snapdragon 4 Gen 2 (4nm) with LPDDR5, 6GB RAM plus up to 10GB expansion (16GB total), Adreno 613 graphics |
+| Storage | 128GB internal, microSD up to 2TB |
+| Operating system | Android 16 |
+| Battery | 8,000mAh, 20W fast charging |
+| Build | 6.7mm aluminum unibody, 1.19 lb (542g), IP54 dust and splash rating |
+| Audio | Quad stereo speakers with Sound Booster, rated by TCL at up to 200% volume boost |
+| Cameras | 5MP front (centered), 8MP rear |
+| Amazon rating | 4.3 out of 5 stars from 481 global ratings |
+| Our score | 8.2/10 |
 
 One clarification on that rating: the TAB A1 Plus shares a single Amazon rating pool with the smaller TAB A1, because Amazon groups the two models under one parent listing. The 4.3 stars and 481 ratings are the same numbers you will see on the A1, not an additional set of ratings.
 
@@ -80,6 +82,30 @@ The details that never make it into a comparison table: the front camera is cent
 The box contains the tablet, a USB-C cable, a quick guide, and a SIM ejector pin. No wall charger is included — you will need to supply a USB-C charger yourself, and you will want one that supports 20W if you intend to use the fast charging.
 
 ![TCL TAB A1 Plus dimensions graphic showing 0.26 inch thickness, 10.85 by 7.45 inches, 1.19 pounds, and what is in the box](/images/reviews/tcl-tab-a1-plus/dimensions.jpg)
+
+## The A1 Plus against the other three TCL tablets
+
+The A1 Plus is the largest conventional Android tablet TCL sells, and it is worth setting it against the rest of the range before you spend money on it. We have reviewed the smaller [TAB A1](/reviews/tcl-tab-a1-review/), the child-focused [TAB 10 Gen 4](/reviews/tcl-tab-10-gen-4-review/), and the paper-display [NXTPAPER 14](/reviews/tcl-nxtpaper-14-review/) alongside it.
+
+| | TAB A1 | TAB A1 Plus | TAB 10 Gen 4 | NXTPAPER 14 |
+|---|---|---|---|---|
+| Display | 11-inch 2.1K, adaptive 90Hz | 12.2-inch 2.4K, 120Hz | 10.1-inch IPS FHD, refresh rate not published | 14.3-inch 2.4K matte LCD, 60Hz |
+| Processor | MediaTek Helio G100, 6nm | Snapdragon 4 Gen 2, 4nm | MediaTek MT8786V | MediaTek Helio G99, 6nm |
+| Memory | 6GB, up to 10GB expansion | 6GB, up to 10GB expansion | 4GB, 8GB expansion | 8GB, 8GB virtual expansion |
+| Storage | 128GB, microSD up to 2TB | 128GB, microSD up to 2TB | 128GB, microSD up to 1TB | 256GB, no microSD |
+| Battery | 8,000mAh, 20W charging | 8,000mAh, 20W charging | 6,000mAh, up to 18W | 10,000mAh, 33W PD |
+| Stylus in the box | No | No | No | T-PEN, 4,096 levels |
+| Weight | 0.95 lb (430g) | 1.19 lb (542g) | 0.87 lb (395g) | 1.67 lb |
+| Android version | 16 | 16 | 15 | 15, with a stated path to 16 |
+
+The A1 Plus is the pick in this range if you want the biggest screen and the newest chip without moving to a tablet that behaves like a second computer. The 12.2-inch 2.4K panel runs at 120Hz with 100% sRGB coverage and DC dimming, which is the combination that makes long reading and colour work comfortable. The TAB A1 is the same idea 112g lighter and one inch smaller, with the same battery, the same IP54 rating and the same 2TB storage ceiling.
+
+The TAB 10 Gen 4 is not a cheaper A1 Plus; it is a different use. At 395g with a 6,000mAh cell, Google Family Link, Kids Space, Eye Comfort mode and a 3.5mm headphone jack, it is built for a first tablet and for a child, and it runs Android 15 rather than 16.
+
+The NXTPAPER 14 belongs to a different category. A matte 14.3-inch panel, a stylus in the box and a 10,000mAh battery make it a reading and handwriting device, and it also has no microSD slot at all, so 256GB is the ceiling.
+
+On ratings, the same caution applies here as on the A1: because Amazon groups both models under one parent listing, the 4.3 stars from 481 ratings belong to the A1 and the A1 Plus together. The 8.2/10 above is our own assessment of this tablet.
+
 
 ## Pros and cons
 

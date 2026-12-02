@@ -4,7 +4,7 @@ seoTitle: "Ulike Air 10 Deluxe Review: Kit and Extras"
 summary: "The Ulike Air 10 Deluxe is the same handset in a different box: a pink leather case, safety glasses, a shaving razor and an Auto Mode."
 category: "Style"
 date: 2026-11-15
-updated: 2026-11-30
+updated: 2026-12-02
 author: "Ryan Mitchell"
 ---
 
@@ -22,18 +22,20 @@ The Deluxe is the Air 10 handset — model number UI20 DB again, same 8.2 by 2.2
 
 The written box list, verbatim from the listing: one Ulike Air 10 Handset in Purple, one Deluxe Pink Leather Storage Case, one pair of Safety Glasses, one Shaving Razor, and one Power Adapter.
 
-- **Type:** Home IPL hair removal device, complete kit
-- **Model:** UI20 DB, manufacturer part number UI06PR New-Gift, UPC 850067658894
-- **Manufacturer:** Shenzhen Ulike Smart Electronics Co., Ltd
-- **Package dimensions:** 11.14 × 6.77 × 6.18 inches, 3.9 lb
-- **Light source:** Dual lamps, 0.6 in² treatment window, 6.6 J/cm² energy density
-- **SHR mode:** Up to 26 J per session, delivered as a 4-pulse burst
-- **Auto Mode:** Flashes every 0.25 s, with an auto-glide function, for a full-body session in under 10 minutes
-- **Cooling:** Sapphire ice-cooling window, claimed to cool skin to 65 °F instantly
-- **Storage:** Pink leather storage case
-- **Power source:** Corded electric, power adapter included
-- **Rating:** 4.5 out of 5 stars from 312 Amazon ratings
-- **Our score:** 8.3/10
+| Specification | Details |
+| --- | --- |
+| Type | Home IPL hair removal device, complete kit |
+| Model | UI20 DB, manufacturer part number UI06PR New-Gift, UPC 850067658894 |
+| Manufacturer | Shenzhen Ulike Smart Electronics Co., Ltd |
+| Package dimensions | 11.14 × 6.77 × 6.18 inches, 3.9 lb |
+| Light source | Dual lamps, 0.6 in² treatment window, 6.6 J/cm² energy density |
+| SHR mode | Up to 26 J per session, delivered as a 4-pulse burst |
+| Auto Mode | Flashes every 0.25 s, with an auto-glide function, for a full-body session in under 10 minutes |
+| Cooling | Sapphire ice-cooling window, claimed to cool skin to 65 °F instantly |
+| Storage | Pink leather storage case |
+| Power source | Corded electric, power adapter included |
+| Amazon rating | 4.5 out of 5 stars from 312 Amazon ratings |
+| Our score | 8.3/10 |
 
 Two numbers deserve attention. The 3.9 pound package weight is real bulk, and it is the price of a leather case, a razor, safety glasses and an adapter travelling together — which matters if the plan is to give this away rather than use it. And 4.5 stars from 312 ratings is the strongest rating of the three Air 10 listings: a larger sample than the razor bundle's 55, still smaller than the standard device's 3,500-plus.
 
@@ -93,6 +95,30 @@ And on long-term risk, a review of more than 25 years of laser and IPL use concl
 
 <a class="cta" href="https://www.amazon.com/dp/B0G39WBP1S?lv=shuf&aa_adgroupid=lv_itM3lXM97gN5BP7JHj&maas=maas_adg_api_589487292675128652_static_9_129&aa_campaignid=lv_HNSCOAstkMdQEND4lh&tag=maas&m=AYNJNDWOBZM0&aa_creativeid=lv_tl9cGiPwSGx3xeb3KU&channelId=404&ref_=aa_maas&plpRedirect=mhFallback" target="_blank" rel="noopener sponsored nofollow">View the Ulike Air 10 Deluxe on Amazon</a>
 <p class="cta-note">Prices and availability change daily on Amazon — check the listing for the current offer.</p>
+
+## The three Air 10 listings, read side by side
+
+The Deluxe is the same handset as the plain [Air 10](/reviews/ulike-air-10-review/) and the [long-handle razor bundle](/reviews/ulike-air-10-razor-bundle-review/): model UI20 DB, dual lamps, a 0.6 in² window, 6.6 J/cm² energy density, and the same 26 J SHR burst delivered as a four-pulse burst. What differs is the documentation and the accessories.
+
+| | Air 10 Deluxe | Plain Air 10 | Air 10 + long-handle razor |
+|---|---|---|---|
+| What the listing documents | Written itemised box list of five pieces | Only photographs | Only photographs |
+| What you get that the bare device does not | Pink leather case, safety glasses, power adapter, compact shaving razor | Nothing beyond the handset and retail box | Long-handle razor for hard-to-reach areas |
+| Hardware | Same UI20 DB, dual lamps, 0.6 in² window, 6.6 J/cm², 26 J SHR | Same | Same |
+| Extra software feature | Auto Mode, flashes every 0.25 s with auto-glide | None | None |
+| Amazon rating | 4.5 from 312 ratings | 4.4 from more than 3,500 ratings | 4.3 from 55 ratings |
+| Our score | 8.3/10 | 8.0/10 | 7.9/10 |
+
+Two things make the Deluxe listing the most useful of the three to read, and both are worth paying a little more for.
+
+The first is the written box list. One handset, one pink leather storage case, one pair of safety glasses, one shaving razor, one power adapter. Neither of the other two listings publishes an itemised list, so on those pages you are working from photographs. If you want to know before the box arrives that you have glasses, a razor and a charger, this is the listing that tells you.
+
+The second is Auto Mode, which flashes every 0.25 seconds with an auto-glide function for a full-body session in under ten minutes. It is the only substantive specification difference between the three listings, and it is a software feature rather than a different light source.
+
+Against the plain Air 10, the choice is whether the case, the adapter and the written documentation are worth more to you than the far larger rating pool behind the cheaper listing. Against the razor bundle, the choice is between a long-handle razor for hard-to-reach areas and this kit's compact shaving razor plus case and glasses.
+
+For context on the wider brand, Ulike also sells a wearable LED mask for skin rather than hair, the [ReGlow Lite](/reviews/ulike-reglow-lite-led-mask-review/), which is not an alternative to any of these IPL devices.
+
 
 ## Pros and cons
 

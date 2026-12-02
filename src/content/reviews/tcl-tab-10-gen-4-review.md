@@ -4,7 +4,7 @@ seoTitle: "TCL TAB 10 Gen 4 Review: Kids Tablet"
 summary: "The TCL TAB 10 Gen 4 is a 10.1-inch Android 15 tablet at 395g with Family Link and Kids Space. We explain what the MediaTek chip and 6,000mAh battery deliver."
 category: "Tech"
 date: 2026-11-14
-updated: 2026-11-30
+updated: 2026-12-02
 author: "Ryan Mitchell"
 ---
 
@@ -32,17 +32,19 @@ Connectivity is the part of the specification that deserves a second look. Wi-Fi
 
 ![TCL TAB 10 Gen 4 graphic showing the 10.1-inch IPS HD display at a 16:10 ratio with TCL NXTVISION enhancement and Sound Booster](/images/reviews/tcl-tab-10-gen-4/pick-1.jpg)
 
-- **Display:** 10.1-inch IPS FHD (1920 × 1200), 16:10, NXTVISION enhancement; no refresh rate published
-- **Processor and memory:** MediaTek MT8786V octa-core with NXTURBO, 4GB RAM plus 8GB expansion (16GB total)
-- **Storage:** 128GB internal, microSD up to 1TB
-- **Operating system:** Android 15
-- **Battery:** 6,000mAh, up to 18W USB-C charging; charging block not included
-- **Build:** 7.5mm metal unibody, 0.87 lb (395g)
-- **Audio and cameras:** Dual speakers with Sound Booster, face unlock, 5MP front, 8MP rear
-- **Software:** Android 15 with Google Family Link, Kids Space, and Eye Comfort mode
-- **Connectivity:** Wi-Fi 5, Bluetooth 5.1, USB-C, 3.5mm headphone jack
-- **Rating:** 4.3 out of 5 stars from 184 global ratings
-- **Our score:** 7.5/10
+| Specification | Details |
+| --- | --- |
+| Display | 10.1-inch IPS FHD (1920 × 1200), 16:10, NXTVISION enhancement; no refresh rate published |
+| Processor and memory | MediaTek MT8786V octa-core with NXTURBO, 4GB RAM plus 8GB expansion (16GB total) |
+| Storage | 128GB internal, microSD up to 1TB |
+| Operating system | Android 15 |
+| Battery | 6,000mAh, up to 18W USB-C charging; charging block not included |
+| Build | 7.5mm metal unibody, 0.87 lb (395g) |
+| Audio and cameras | Dual speakers with Sound Booster, face unlock, 5MP front, 8MP rear |
+| Software | Android 15 with Google Family Link, Kids Space, and Eye Comfort mode |
+| Connectivity | Wi-Fi 5, Bluetooth 5.1, USB-C, 3.5mm headphone jack |
+| Amazon rating | 4.3 out of 5 stars from 184 global ratings |
+| Our score | 7.5/10 |
 
 One note on the memory figure, because the box and the listing do not agree on how to present it. The product graphic labels the configuration "16 GB (4+8) RAM", while the listing's own bullet describes it as 4GB of physical RAM plus 8GB of RAM expansion. Both describe the same hardware: 4GB of real memory and 8GB of virtual memory the tablet uses as swap space. Plan around the 4GB.
 
@@ -91,6 +93,30 @@ TCL's own product graphic lists the body at 7.5mm thin and 395g, and PCMag's bac
 ![TCL TAB 10 Gen 4 graphic comparing the tablet size to A4 paper showing 0.30 inch thickness, 9.41 by 6.11 inches, 0.87 pounds, and the box contents](/images/reviews/tcl-tab-10-gen-4/dimensions.jpg)
 
 The box contains the tablet, a USB-C cable, and printed documentation — the listing itemizes a quick guide and product safety information, while TCL's own graphic labels the same item a user manual. There is no charging block, no stylus, no case, and no keyboard.
+
+## The TAB 10 Gen 4 and the rest of TCL's tablet range
+
+The TAB 10 Gen 4 is the cheapest and lightest tablet in TCL's current lineup, and the case for it is not that it is a smaller A1. It is that it is built for a first tablet rather than for a working one. The [TAB A1](/reviews/tcl-tab-a1-review/) and the [TAB A1 Plus](/reviews/tcl-tab-a1-plus-review/) are adult Android tablets with the full software stack; the [NXTPAPER 14](/reviews/tcl-nxtpaper-14-review/) is a 14.3-inch reading device with a stylus in the box.
+
+| | TAB A1 | TAB A1 Plus | TAB 10 Gen 4 | NXTPAPER 14 |
+|---|---|---|---|---|
+| Display | 11-inch 2.1K, adaptive 90Hz | 12.2-inch 2.4K, 120Hz | 10.1-inch IPS FHD, refresh rate not published | 14.3-inch 2.4K matte LCD, 60Hz |
+| Processor | MediaTek Helio G100, 6nm | Snapdragon 4 Gen 2, 4nm | MediaTek MT8786V | MediaTek Helio G99, 6nm |
+| Memory | 6GB, up to 10GB expansion | 6GB, up to 10GB expansion | 4GB, 8GB expansion | 8GB, 8GB virtual expansion |
+| Storage | 128GB, microSD up to 2TB | 128GB, microSD up to 2TB | 128GB, microSD up to 1TB | 256GB, no microSD |
+| Battery | 8,000mAh, 20W charging | 8,000mAh, 20W charging | 6,000mAh, up to 18W | 10,000mAh, 33W PD |
+| Stylus in the box | No | No | No | T-PEN, 4,096 levels |
+| Weight | 0.95 lb (430g) | 1.19 lb (542g) | 0.87 lb (395g) | 1.67 lb |
+| Android version | 16 | 16 | 15 | 15, with a stated path to 16 |
+
+The gaps that matter here are specific. The TAB 10 Gen 4 is the only one of the four running Android 15, and the only one whose listing publishes no refresh rate at all. Its 6,000mAh cell and 18W charging are the smallest numbers in the range, and its 4GB of physical memory, expanded to 16GB, is less than the two A1 models give you natively. The 1TB microSD ceiling is also the lowest here.
+
+What it does have, the others do not: Google Family Link, the Kids Space launcher, Eye Comfort mode, face unlock and a 3.5mm headphone jack for sharing. At 395g it is also the only one of the four you can hand to a child without a case.
+
+The A1 is the step up if you want the 2.1K screen, the 2TB card ceiling and Android 16 for about a third more money than this. The NXTPAPER 14 is a different product entirely and not a comparison you need to make, because it costs more, runs Android 15, has no microSD slot and is built around a stylus.
+
+Our 7.5/10 reflects what this tablet is: the most capable option for the job it is aimed at, with several published specifications deliberately left out.
+
 
 ## Pros and cons
 

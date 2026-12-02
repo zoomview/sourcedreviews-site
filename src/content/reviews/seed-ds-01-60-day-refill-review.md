@@ -4,7 +4,7 @@ seoTitle: "Seed DS-01 Daily Synbiotic 60-Day Refill"
 summary: "The 60-day refill is two 30-day sachets with no jar. We trace the 72/79/67 marketing card back to the published trial numbers."
 category: "Health & Supplements"
 date: 2026-11-25
-updated: 2026-12-01
+updated: 2026-12-02
 author: "Daniel Reeves"
 ---
 
@@ -28,15 +28,17 @@ The second is what we can and cannot report about buyers. We could not extract i
 
 ## What is in the pack, and what is not
 
-- **Contents:** two refill sachets, 120 capsules total, 60 servings
-- **Serving size:** 2 ViaCaps capsules
-- **Strains:** 24 named strains across four blends
-- **Total per serving:** 53.6 billion AFU
-- **Prebiotic:** 400 mg MAPP (Microbiota-Accessible Polyphenolic Precursors), Indian pomegranate (*Punica grananum*) extract, more than 40% polyphenolic and phenolic bioactives
-- **Capsule:** vegan — outer shell hypromellose with sodium copper chlorophyllin color, inner shell hypromellose and water, with organic rice flour and organic rice extract as carriers
-- **Storage:** no refrigeration necessary
-- **Listing details:** container type Sachet, 4 ounces, 10 × 9.5 × 0.5 inches, UPC 850058995267, manufacturer part number SYN-RF-AMZ-2MO
-- **Rating:** 4.4 out of 5 stars from 8,546 global ratings (Amazon aggregate)
+| Specification | Details |
+| --- | --- |
+| Contents | two refill sachets, 120 capsules total, 60 servings |
+| Serving size | 2 ViaCaps capsules |
+| Strains | 24 named strains across four blends |
+| Total per serving | 53.6 billion AFU |
+| Prebiotic | 400 mg MAPP (Microbiota-Accessible Polyphenolic Precursors), Indian pomegranate (*Punica grananum*) extract, more than 40% polyphenolic and phenolic bioactives |
+| Capsule | vegan — outer shell hypromellose with sodium copper chlorophyllin color, inner shell hypromellose and water, with organic rice flour and organic rice extract as carriers |
+| Storage | no refrigeration necessary |
+| Listing details | container type Sachet, 4 ounces, 10 × 9.5 × 0.5 inches, UPC 850058995267, manufacturer part number SYN-RF-AMZ-2MO |
+| Amazon rating | 4.4 out of 5 stars from 8,546 global ratings (Amazon aggregate) |
 
 Note what is absent from that list: no jar. Each pouch is separately stamped "60 CAPSULES · 30 DAY SUPPLY," so two pouches is a 60-day supply at the full two-capsule daily dose. That is the same daily dose and the same formulation as the 30-day jar, delivered in a lighter package that ships flat.
 
@@ -103,6 +105,30 @@ The manufacturer calls this a "Sustainable Refill System" designed "to reduce sh
 The workflow is clearer than it first appears. Seed's own "Stay stocked, stay regular" graphic depicts capsules being emptied from an opened refill sachet toward the Seed jar, and the listing tells you to begin with the 30-day starter to get the jar — so the intended design is that the sachets feed the jar.
 
 What we cannot tell you is the practical detail. Seed does not publish a step-by-step procedure for it, we did not test it, and nothing on the packaging states whether the sachets are only ever meant to be emptied into the jar or whether they are also fine to keep sealed. If the jar is a hard requirement for you, or if you want to know how the sachets are meant to be stored between uses, that is a question for the manufacturer before you order.
+
+## The 60-day pack against the jar and the 30-day refill
+
+This pack is the same refill system in a larger quantity, and it is the format to choose if you already own a jar and want fewer deliveries. The other two formats are covered in the [30-day jar review](/reviews/seed-ds-01-30-day-jar-review/) and the [30-day refill review](/reviews/seed-ds-01-30-day-refill-review/).
+
+| | 30-day jar | 30-day refill | 60-day refill |
+|---|---|---|---|
+| What arrives | 60 capsules in a resealable jar | 60 capsules in one sachet | 120 capsules in two sachets |
+| Servings | 30 | 30 | 60 |
+| Container type | Jar, 0.34 kg package | Sachet, 9.88 × 4.04 × 0.6 in | Sachet, 4 oz, 10 × 9.5 × 0.5 in |
+| Manufacturer part number | SYN-AZ | SYN-RF-AMZ | SYN-RF-AMZ-2MO |
+| UPC | 860340001675 | 850058995250 | 850058995267 |
+| Formulation | 24 strains, 53.6 billion AFU, 400 mg MAPP pomegranate, vegan dual-shell | Same | Same |
+| Refrigeration | Not required | Not required | Not required |
+| Amazon rating | 4.4 from 8,546 global ratings | Same rating pool | Same rating pool |
+
+The formulation is identical across all three: 24 named strains across four blends, 53.6 billion AFU split 38.7 / 7.32 / 3.34 / 4.21 per serving, 400 mg of a named pomegranate extract, a vegan dual-shell capsule, and no refrigeration. This pack simply contains two 60-capsule sachets rather than one, which is 60 servings rather than 30.
+
+What you give up is the container. Each pouch is separately stamped 60 CAPSULES, 30 DAY SUPPLY, so this is a second purchase that presupposes a jar you already have. If you do not have one, the [30-day starter jar](/reviews/seed-ds-01-30-day-jar-review/) is the listing that includes it.
+
+The trade is straightforward logistics. Two sachets arrive in one delivery and take less shelf space than two jars would, which matters if the jar lives in a cabinet rather than on a counter. Against that, you have twice as much product in hand before you need to reorder, and if a pouch is damaged or lost in transit you lose sixty days of supply rather than thirty.
+
+The rating does not distinguish the formats. All three listings draw on one pool of 8,546 global ratings, and the 4.4 stars describe the formulation rather than the packaging. We have not scored this product ourselves, so that platform aggregate is the only rating here.
+
 
 ## Pros and cons
 

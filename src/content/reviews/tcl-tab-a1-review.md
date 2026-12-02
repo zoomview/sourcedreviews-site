@@ -4,7 +4,7 @@ seoTitle: "TCL TAB A1 Review: 11-Inch 90Hz Tablet"
 summary: "The TCL TAB A1 is an 11-inch 2.1K 90Hz Android 16 tablet with an IP54 metal body and 8,000mAh battery. We break down what a Helio G100 buys you."
 category: "Tech"
 date: 2026-11-14
-updated: 2026-11-30
+updated: 2026-12-02
 author: "Ryan Mitchell"
 ---
 
@@ -30,16 +30,18 @@ The 11-inch panel runs at 2112 by 1320 pixels in a 16:10 shape with an adaptive 
 
 ![TCL TAB A1 graphic showing a parent and child watching a film together, with the 11-inch 2K display, 90Hz refresh rate, 650 nits peak brightness, NXTVISION color enhancement, and quad speakers](/images/reviews/tcl-tab-a1/pick-1.jpg)
 
-- **Display:** 11-inch 2.1K (2112 × 1320), adaptive 90Hz, up to 650 nits peak, 16:10, NXTVISION enhancement
-- **Processor and memory:** MediaTek Helio G100 octa-core (6nm) with NXTURBO, 6GB RAM plus up to 10GB expansion (16GB total)
-- **Storage:** 128GB internal, microSD up to 2TB
-- **Operating system:** Android 16
-- **Battery:** 8,000mAh, 20W fast charging; charging block not included
-- **Build:** 6.2mm metal unibody, 0.95 lb (430g), IP54 dust and splash rating, Space Blue
-- **Audio:** Quad speakers with Sound Booster, rated by TCL at up to 200% volume boost
-- **Cameras:** 5MP front with CenterFace tracking, 8MP rear
-- **Rating:** 4.3 out of 5 stars from 481 global ratings
-- **Our score:** 7.8/10
+| Specification | Details |
+| --- | --- |
+| Display | 11-inch 2.1K (2112 × 1320), adaptive 90Hz, up to 650 nits peak, 16:10, NXTVISION enhancement |
+| Processor and memory | MediaTek Helio G100 octa-core (6nm) with NXTURBO, 6GB RAM plus up to 10GB expansion (16GB total) |
+| Storage | 128GB internal, microSD up to 2TB |
+| Operating system | Android 16 |
+| Battery | 8,000mAh, 20W fast charging; charging block not included |
+| Build | 6.2mm metal unibody, 0.95 lb (430g), IP54 dust and splash rating, Space Blue |
+| Audio | Quad speakers with Sound Booster, rated by TCL at up to 200% volume boost |
+| Cameras | 5MP front with CenterFace tracking, 8MP rear |
+| Amazon rating | 4.3 out of 5 stars from 481 global ratings |
+| Our score | 7.8/10 |
 
 The rating needs a note: the A1 shares a single Amazon rating pool with the TAB A1 Plus because Amazon groups both models under one parent listing. The 4.3 stars and 481 ratings are the same set of ratings you will see on the bigger tablet, not a separate count. There are not 962 ratings here.
 
@@ -75,7 +77,7 @@ The multitasking layer is worth a mention because it is what makes an 11-inch An
 
 ## The stylus question, answered
 
-TCL's T-Pen 2 stylus registers 4,096 levels of pressure, and it is a genuinely good stylus for note-taking. It is also not in the box with this tablet. It ships with the separate NxTPAPER edition of the A1, which is the version with the paper-like matte display, and it is sold on its own for the standard A1 — the tablet's own marketing graphic says so explicitly.
+TCL's T-Pen 2 stylus registers 4,096 levels of pressure, and it is a genuinely good stylus for note-taking. It is also not in the box with this tablet. It ships with the separate NxTPAPER edition of the A1, which is the version with the paper-like matte display, and it is sold on its own for the standard A1 — the tablet's own marketing graphic says so explicitly. If you want a tablet that ships with a pen as standard, the model we cover that does is the [TCL NXTPAPER 14](/reviews/tcl-nxtpaper-14-review/), a 14.3-inch reading and handwriting tablet with a 4,096-level T-PEN in the box.
 
 ![TCL TAB A1 battery graphic showing the 8000mAh cell](/images/reviews/tcl-tab-a1/pick-6.jpg)
 
@@ -94,6 +96,30 @@ The 8,000mAh battery and 20W charging are identical to the A1 Plus, which makes 
 ## What is in the box
 
 The box contains the tablet, a USB-C cable, and a user manual. The listing states explicitly that the charging block is not included and points to the product safety sheet for a recommended charger. No stylus, no case, no keyboard.
+
+## Where the TAB A1 sits in TCL's tablet range
+
+TCL currently sells four tablets we have looked at closely, and they are not variants of one machine. The [TAB A1 Plus](/reviews/tcl-tab-a1-plus-review/) is the same family built larger and around a different chip. The [TAB 10 Gen 4](/reviews/tcl-tab-10-gen-4-review/) is a smaller, lighter, cheaper device aimed at a first tablet or a child. The [NXTPAPER 14](/reviews/tcl-nxtpaper-14-review/) is a different product again, a 14.3-inch reading and handwriting tablet with a matte panel and a stylus in the box.
+
+| | TAB A1 | TAB A1 Plus | TAB 10 Gen 4 | NXTPAPER 14 |
+|---|---|---|---|---|
+| Display | 11-inch 2.1K, adaptive 90Hz | 12.2-inch 2.4K, 120Hz | 10.1-inch IPS FHD, refresh rate not published | 14.3-inch 2.4K matte LCD, 60Hz |
+| Processor | MediaTek Helio G100, 6nm | Snapdragon 4 Gen 2, 4nm | MediaTek MT8786V | MediaTek Helio G99, 6nm |
+| Memory | 6GB, up to 10GB expansion | 6GB, up to 10GB expansion | 4GB, 8GB expansion | 8GB, 8GB virtual expansion |
+| Storage | 128GB, microSD up to 2TB | 128GB, microSD up to 2TB | 128GB, microSD up to 1TB | 256GB, no microSD |
+| Battery | 8,000mAh, 20W charging | 8,000mAh, 20W charging | 6,000mAh, up to 18W | 10,000mAh, 33W PD |
+| Stylus in the box | No | No | No | T-PEN, 4,096 levels |
+| Weight | 0.95 lb (430g) | 1.19 lb (542g) | 0.87 lb (395g) | 1.67 lb |
+| Android version | 16 | 16 | 15 | 15, with a stated path to 16 |
+
+Three things in that table decide it. The A1 and the A1 Plus share the same 8,000mAh cell, the same IP54 rating and the same 2TB storage ceiling, so the real question between them is screen size and processor. The A1 wins the size question, because 430g against 542g and an 11-inch panel against a 12.2-inch one is a difference you feel every day. The A1 Plus runs a 4nm Snapdragon 4 Gen 2 with LPDDR5 memory against this model's 6nm Helio G100, and it is the one we scored higher, at 8.2/10.
+
+The brightness figure on the A1 needs the caveat that the table cannot carry. TCL advertises 650 nits, and that is a peak number; published testing of the same panel reports a typical figure closer to 500. Read it as a good screen rather than an exceptional one.
+
+One warning about the ratings: the A1 and the A1 Plus sit under the same parent listing on Amazon, so both draw on one pool of 4.3 stars from 481 ratings. Those are not two independent sets of buyer feedback.
+
+If you want a stylus in the box, the answer is not in this generation of A1 models. The T-Pen 2 is bundled with the separate NxTPAPER edition of the A1 and sold on its own for the standard models. The closest model we review that includes a pen as standard is the [TCL NXTPAPER 14](/reviews/tcl-nxtpaper-14-review/), which ships with a 4,096-level T-PEN and a flip case.
+
 
 ## Pros and cons
 

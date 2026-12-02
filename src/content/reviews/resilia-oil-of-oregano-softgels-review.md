@@ -4,7 +4,7 @@ seoTitle: "Resilia Oil of Oregano Softgels Review"
 summary: "Resilia oil of oregano softgels pair 300 mg oregano oil with 200 mg cold-pressed black seed oil. We check the serving math and flag a soy-free claim."
 category: "Health & Supplements"
 date: 2026-11-23
-updated: 2026-12-01
+updated: 2026-12-02
 author: "Daniel Reeves"
 ---
 
@@ -28,16 +28,18 @@ One more thing worth being explicit about: the statements on the front of this p
 
 ## What this supplement actually is
 
-- **Serving size:** 2 softgels
-- **Servings per container:** 30 per pouch; the pack contains 2 pouches (60 servings, 120 softgels)
-- **Oil of Oregano:** 300 mg per serving — (*Origanum minutiflorum*), standardized to 165 mg of carvacrol, as a 20:1 extract equivalent to 6,000 mg of oregano herb
-- **Black Seed Oil:** 200 mg per serving — (*Nigella sativa*), cold-pressed, containing naturally occurring thymoquinone (TQ)
-- **Capsule shell:** gelatin, glycerin, purified water
-- **Carrier:** soybean oil
-- **Formulated without:** Gluten, Dairy, GMOs, Artificial Flavors
-- **Declared origin:** the back label states "Made in China with globally sourced ingredients" and carries a "Third-Party Tested" statement and a GMP Certified Practice mark
-- **Lot and dates on the pouch we examined:** LOT 2026051615, MFG 05/16/2026, EXP 05/15/2028
-- **Rating:** 4.2 out of 5 stars from 18,041 global ratings
+| Specification | Details |
+| --- | --- |
+| Serving size | 2 softgels |
+| Servings per container | 30 per pouch; the pack contains 2 pouches (60 servings, 120 softgels) |
+| Oil of Oregano | 300 mg per serving — (*Origanum minutiflorum*), standardized to 165 mg of carvacrol, as a 20:1 extract equivalent to 6,000 mg of oregano herb |
+| Black Seed Oil | 200 mg per serving — (*Nigella sativa*), cold-pressed, containing naturally occurring thymoquinone (TQ) |
+| Capsule shell | gelatin, glycerin, purified water |
+| Carrier | soybean oil |
+| Formulated without | Gluten, Dairy, GMOs, Artificial Flavors |
+| Declared origin | the back label states "Made in China with globally sourced ingredients" and carries a "Third-Party Tested" statement and a GMP Certified Practice mark |
+| Lot and dates on the pouch we examined | LOT 2026051615, MFG 05/16/2026, EXP 05/15/2028 |
+| Amazon rating | 4.2 out of 5 stars from 18,041 global ratings |
 
 Two numbers in that list do the heavy lifting. The 165 mg of carvacrol is the standardized figure — the manufacturer is telling you how much of the compound the oregano oil actually delivers, rather than just the weight of the herb powder. The 20:1 figure with the 6,000 mg herb equivalent explains where that number comes from: the extract is concentrated from a much larger quantity of dried herb. Both are manufacturer statements on the label, and neither tells you anything about whether the resulting capsule does what you want it to do.
 
@@ -86,6 +88,32 @@ We can verify that carvacrol and thymoquinone are the two compounds this product
 We cannot verify what either compound does for you. There is no dosage-specific clinical evidence for this product that we could read, the front-of-pouch claims are FDA-disclaimed structure/function statements, and the individual ingredients have not been studied in this 300 mg plus 200 mg combination in a way we could confirm.
 
 The label's own precautions are more concrete and worth reading in full: pregnant or lactating women, people with medical conditions, and people taking medications — especially blood-thinning medications — are directed to consult a healthcare practitioner before use. Anyone on anticoagulants or antiplatelet drugs should raise a product containing this combination with a prescriber before starting it.
+
+## How the oregano softgels differ from the other two Resilia products
+
+There are three Resilia products on Amazon, and they are three different formulas rather than a range of one thing. The [aged garlic softgels with CoQ10 and K2](/reviews/resilia-aged-garlic-softgels-review/) and the [Ceylon cinnamon with berberine](/reviews/resilia-ceylon-cinnamon-review/) sit on completely separate ingredient questions.
+
+| | Aged garlic softgels | Ceylon cinnamon with berberine | Oil of oregano softgels |
+|---|---|---|---|
+| Actives per serving | 600 mg aged garlic blend, 50 mg CoQ10 as ubiquinol, 180 mcg vitamin K2 as MK-7 | 1,000 mg Ceylon cinnamon extract, 500 mg berberine HCl, 1,500 mg combined | 300 mg oregano oil standardised to 165 mg of carvacrol, 200 mg black seed oil |
+| Serving size | 2 softgels | 2 vegetable capsules | 2 softgels |
+| Servings per pack | 30 | 30 | 30 per pouch, two pouches in the pack |
+| Capsule | Gelatin, specified as bovine | HPMC vegetable capsule | Gelatin |
+| Carrier | Sunflower oil | Not listed on the panel | Soybean oil |
+| Formulated without | Gluten, dairy, GMOs, artificial flavours | Gluten, dairy, soy, GMOs, artificial flavours | Gluten, dairy, GMOs, artificial flavours |
+| Declared origin | Made in China with globally sourced ingredients | Made in USA with globally sourced ingredients | Made in China with globally sourced ingredients |
+| Amazon rating | 4.4 from 6,524 global ratings | 4.3 from 419 global ratings | 4.2 from 18,041 global ratings |
+
+The softgel format is what this product actually adds. Oregano oil is awkward to take any other way, and 300 mg standardised to 165 mg of carvacrol as a 20:1 extract, paired with 200 mg of cold-pressed black seed oil, is a combination that is straightforward in capsule form and unpleasant in powder or tincture. Two softgels a day, 30 servings per pouch, and the pack contains two pouches, so 120 softgels in total.
+
+The rating pool here is by far the largest in the range at 18,041 global ratings, and the price of that scale is that the 4.2 stars are an average across a very wide spread of buyers rather than a close verdict.
+
+The unresolved issue is on the packaging, and it is the reason this product is not a straightforward recommendation. The marketing material claims soy is excluded, while the Supplement Facts list soybean oil as the carrier. We have not resolved that contradiction, and we are not going to explain it away on the manufacturer's behalf. If soy is a dealbreaker for you, contact the company before ordering. If it is not, this is a competently made, clearly dosed capsule format.
+
+The other two products do not share that problem but carry their own: the [garlic softgels](/reviews/resilia-aged-garlic-softgels-review/) contain 180 mcg of vitamin K2 per serving, which matters if you take an anticoagulant, and the [cinnamon capsules](/reviews/resilia-ceylon-cinnamon-review/) deliver 500 mg of berberine once a day against a clinical pattern of two to three times daily.
+
+We have not scored this product ourselves, so the rating above is the platform aggregate.
+
 
 ## Pros and cons
 

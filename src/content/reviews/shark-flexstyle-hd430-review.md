@@ -4,7 +4,7 @@ seoTitle: "Shark FlexStyle HD430 Review: Multi-Styler"
 summary: "The Shark FlexStyle HD430 is sold as one machine that dries, straightens, volumizes and curls. We look at how the five included attachments stack up."
 category: "Style"
 date: 2026-11-12
-updated: 2026-11-30
+updated: 2026-12-02
 author: "Ryan Mitchell"
 ---
 
@@ -22,14 +22,16 @@ The core specification is short and specific. It runs four heat settings and thr
 
 ![Shark FlexStyle HD430 in use on blonde hair](/images/reviews/shark-flexstyle/pick-2.jpg)
 
-- **Type:** Corded air multi-styler (dryer, styler, and auto-wrap curler)
-- **Weight:** 1.54 lb
-- **Heat and speed:** 4 heat settings, 3 speed settings, plus cool shot
-- **Temperature control:** Measures and regulates temperature 1,000 times per second
-- **Power:** Approximately 1,600 W, according to Cosmopolitan's head-to-head comparison of the FlexStyle against the best-known rival in the category
-- **In the box:** Styling concentrator, oval brush, paddle brush, and two 1.25-inch Coanda auto-wrap curlers
-- **Rating:** 4.2 out of 5 stars from more than 6,800 Amazon ratings
-- **Our score:** 8.8/10
+| Specification | Details |
+| --- | --- |
+| Type | Corded air multi-styler (dryer, styler, and auto-wrap curler) |
+| Weight | 1.54 lb |
+| Heat and speed | 4 heat settings, 3 speed settings, plus cool shot |
+| Temperature control | Measures and regulates temperature 1,000 times per second |
+| Power | Approximately 1,600 W, according to Cosmopolitan's head-to-head comparison of the FlexStyle against the best-known rival in the category |
+| In the box | Styling concentrator, oval brush, paddle brush, and two 1.25-inch Coanda auto-wrap curlers |
+| Amazon rating | 4.2 out of 5 stars from more than 6,800 Amazon ratings |
+| Our score | 8.8/10 |
 
 ## The five attachments, and what each is for
 
@@ -82,6 +84,10 @@ Cons
 - ✘ Five attachments need storage space, and the extras are sold separately
 - ✘ Corded, so it is tethered to an outlet
 - ✘ 1.25-inch curlers suit medium and longer hair better than very short cuts
+
+
+<a class="cta" href="https://www.amazon.com/dp/B0B89P16MC?lv=shuf&aa_adgroupid=a04c60df05df3418902245fea1ce0e0827c5ff86&maas=maas_adg_api_584282782743797439_static_12_113&aa_campaignid=archer_3df054&tag=maas&aa_creativeid=15f58503191e4d368f4c8def998bfdf8&channelId=404&ref_=aa_maas&plpRedirect=mhFallback" target="_blank" rel="noopener sponsored nofollow">View the Shark FlexStyle HD430 on Amazon</a>
+<p class="cta-note">Prices and availability change daily on Amazon — check the listing for the current offer.</p>
 
 ## Who should buy it
 

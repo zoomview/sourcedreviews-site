@@ -4,7 +4,7 @@ seoTitle: "Grownsy BFP-5800E Baby Food Maker Review"
 summary: "The Grownsy BFP-5800E combines a steaming basket, a 300 ml Tritan jug and a blender base for babies from six months, checked against WHO feeding guidance."
 category: "Kitchen"
 date: 2026-11-16
-updated: 2026-11-30
+updated: 2026-12-02
 author: "Ethan Carter"
 ---
 
@@ -18,18 +18,20 @@ Unlike the two bottle washers, this product stands on its own. It has its own pa
 
 ## What the baby food maker actually is
 
-- **Type:** Countertop baby food maker combining a steamer, blender and sterilizer
-- **Model:** BFP-5800E, manufactured by GROWNSY
-- **Intended user:** Babies from 6 months old, during the weaning stage
-- **Colour:** White
-- **Bowl:** 300 ml (10 oz) heat-resistant Tritan, described by the manufacturer as free of BPA, lead, phthalates, odours and latex
-- **Blender container dimensions:** 4.13 inches high, 4.17 inches outer diameter
-- **Functions:** Steam, blend and sterilize in one vessel
-- **Mixing modes:** Automatic or manual, chosen from the digital control panel
-- **Sizing:** A single 300 ml jug — one child's portion, or one or two meals of batch prep
-- **In the box:** The base unit, jug and steaming basket, plus a recipe book; the listing specifies a 1-year warranty, 24/7 customer service and lifetime technical support
-- **Rating:** 4.6 out of 5 stars from 2,908 aggregated Amazon ratings
-- **Our score:** 7.9/10
+| Specification | Details |
+| --- | --- |
+| Type | Countertop baby food maker combining a steamer, blender and sterilizer |
+| Model | BFP-5800E, manufactured by GROWNSY |
+| Intended user | Babies from 6 months old, during the weaning stage |
+| Colour | White |
+| Bowl | 300 ml (10 oz) heat-resistant Tritan, described by the manufacturer as free of BPA, lead, phthalates, odours and latex |
+| Blender container dimensions | 4.13 inches high, 4.17 inches outer diameter |
+| Functions | Steam, blend and sterilize in one vessel |
+| Mixing modes | Automatic or manual, chosen from the digital control panel |
+| Sizing | A single 300 ml jug — one child's portion, or one or two meals of batch prep |
+| In the box | The base unit, jug and steaming basket, plus a recipe book; the listing specifies a 1-year warranty, 24/7 customer service and lifetime technical support |
+| Amazon rating | 4.6 out of 5 stars from 2,908 aggregated Amazon ratings |
+| Our score | 7.9/10 |
 
 Two details in that list deserve a flag straight away.
 
@@ -110,6 +112,19 @@ The listing's own preparation guidance is sensible and worth taking seriously: c
 ![A user photo of a parent standing at a home kitchen counter beside the GROWNSY baby food maker and its jug](/images/reviews/grownsy-baby-food-maker/pick-8.jpg)
 
 The recipe book included in the box is a small but real part of the value, because the published research's own conclusion was that parents need clear preparation guidance. A book of stage-appropriate recipes addresses exactly the gap the literature identifies.
+
+## A different job from the bottle washers
+
+GROWNSY makes two countertop bottle washers, and this appliance is neither of them. The [EaseClean](/reviews/grownsy-easeclean-bottle-washer-review/) and the [EaseClean Pro](/reviews/grownsy-easeclean-pro-bottle-washer-review/) wash, steam-sterilize, dry and store bottles; they share one parent listing and one pool of 1,579 ratings. The baby food maker steams, blends and sterilizes food, in a single 300 ml vessel, for babies from six months old.
+
+The two categories fail in opposite directions, and it is worth being clear about which one is a problem for you. The washers need a steady supply of parts to be useful: bottles, pump parts, pacifiers and sippy cups, four to eight of them on a double-layer basket, and the cycle is built around a load of that kind. The food maker's limit is capacity, not variety. One 300 ml jug is one child's portion, or one or two meals of batch prep on a weekend, and it is not a weeknight production line.
+
+The food maker has a rating pool of its own, 4.6 stars from 2,908 ratings, which is independent of the washers' pool rather than shared with it. That matters when you compare the two appliance types, because you are then comparing feedback about genuinely different machines rather than the same machine listed twice.
+
+We also spend time on the question that matters most for a steamer and blender in one: the blender question the CDC asks, which is answered in the sterilizer section of this review. The short version is that the sterilizer mode is a genuine advantage over a pot-and-hand-blender setup, and the hygiene rules for a crevice-rich assembly of jug, blade, basket and seal apply whatever you use.
+
+The other thing worth checking before you buy either category is that this listing specifies a 1-year warranty, against 3 years on both bottle washers.
+
 
 ## Pros and cons
 

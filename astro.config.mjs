@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config';
 import cloudflare from '@astrojs/cloudflare';
 import { rehypeImageAttrs } from './scripts/rehype-image-attrs.mjs';
+import { rehypeTableWrap } from './scripts/rehype-table-wrap.mjs';
 
 export default defineConfig({
   site: 'https://sourcedreviews.com',
@@ -16,6 +17,8 @@ export default defineConfig({
   markdown: {
     // Adds real width/height to every rendered <img> and splits loading
     // behaviour: the lead image is eager + high priority, the rest are lazy.
-    rehypePlugins: [rehypeImageAttrs],
+    // rehypeTableWrap wraps every rendered <table> in a scroll container, so
+    // the wide family comparison tables stay readable on a phone.
+    rehypePlugins: [rehypeImageAttrs, rehypeTableWrap],
   },
 });

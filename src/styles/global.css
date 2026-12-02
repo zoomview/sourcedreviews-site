@@ -361,6 +361,40 @@ a:hover { color: var(--color-accent); }
   border-top: 1px solid var(--color-border);
 }
 
+/* Tables: the specification sheet on every single-product review and the
+   family comparison tables that sit next to it. The wrapper is added by
+   scripts/rehype-table-wrap.mjs, so a wide comparison table scrolls
+   sideways on a phone instead of collapsing into unreadable columns. */
+.table-wrap {
+  overflow-x: auto;
+  margin: 1.75rem 0 2rem;
+  -webkit-overflow-scrolling: touch;
+}
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.prose table th,
+.prose table td {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+.prose table th {
+  background: #f6f6f4;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.prose table tbody tr:nth-child(even) {
+  background: #fafaf9;
+}
+.prose table td strong {
+  white-space: nowrap;
+}
+
 .section-heading {
   font-family: var(--font-serif);
   font-size: 1.5rem;

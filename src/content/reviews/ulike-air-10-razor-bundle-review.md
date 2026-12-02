@@ -4,7 +4,7 @@ seoTitle: "Ulike Air 10 Razor Bundle Review: Which?"
 summary: "Three Air 10 packages share one model number: the bare device, the razor bundle and the Deluxe kit. We compare contents and where the listings disagree."
 category: "Style"
 date: 2026-11-15
-updated: 2026-11-30
+updated: 2026-12-02
 author: "Ryan Mitchell"
 ---
 
@@ -20,17 +20,19 @@ This is a single-product review, not a roundup. We base it on manufacturer speci
 
 This listing is the Air 10 handset plus a long-handle razor. The manufacturer's own first bullet makes the reasoning explicit: the razor is there to help shave hard-to-reach areas before IPL sessions, so skin is clean and ready for light-based treatment. Everything else about the device is the same as the standalone Air 10 we review separately — same dual lamps, same 0.6 square inch window, same 6.6 J/cm2 energy density, same 26 J SHR burst, same sapphire cooling window, same four modes.
 
-- **Type:** Home IPL hair removal device bundled with a long-handle razor
-- **Model:** UI20 DB, UPC 850085441034
-- **Package dimensions:** 10.91 × 7.28 × 4.25 inches, 3.62 lb
-- **Colour:** Roland Purple
-- **Light source:** Dual lamps, 0.6 in² treatment window, 6.6 J/cm² energy density
-- **SHR mode:** Up to 26 J per session, delivered as a 4-pulse burst
-- **Cooling:** Sapphire ice-cooling window
-- **Modes:** Fast, Normal, High and SHR
-- **Safety:** Not suitable for tattooed, over-tanned or light-sensitive skin
-- **Rating:** 4.3 out of 5 stars from 55 Amazon ratings
-- **Our score:** 7.9/10
+| Specification | Details |
+| --- | --- |
+| Type | Home IPL hair removal device bundled with a long-handle razor |
+| Model | UI20 DB, UPC 850085441034 |
+| Package dimensions | 10.91 × 7.28 × 4.25 inches, 3.62 lb |
+| Colour | Roland Purple |
+| Light source | Dual lamps, 0.6 in² treatment window, 6.6 J/cm² energy density |
+| SHR mode | Up to 26 J per session, delivered as a 4-pulse burst |
+| Cooling | Sapphire ice-cooling window |
+| Modes | Fast, Normal, High and SHR |
+| Safety | Not suitable for tattooed, over-tanned or light-sensitive skin |
+| Amazon rating | 4.3 out of 5 stars from 55 Amazon ratings |
+| Our score | 7.9/10 |
 
 Two things stand out immediately. First, this listing carries 55 ratings against more than 3,500 for the standalone device, so its 4.3-star figure is statistically thin in a way the base listing's is not. Second, the listing does not publish an itemised "what's in the box" list, so anyone buying on the strength of the accessories should read the product photographs carefully rather than trust a manifest that is not written down.
 
@@ -91,6 +93,19 @@ The safety picture supports buying from a brand that ships protective eyewear. A
 
 <a class="cta" href="https://www.amazon.com/dp/B0GZPDJFDV?lv=shuf&aa_adgroupid=lv_fpLo0hYEmsziyqX0e6&maas=maas_adg_api_589487292675128652_static_9_129&aa_campaignid=lv_HNSCOAstkMdQEND4lh&tag=maas&m=AYNJNDWOBZM0&aa_creativeid=lv_eVhxIngNU2NBuPee2g&channelId=404&ref_=aa_maas&plpRedirect=mhFallback" target="_blank" rel="noopener sponsored nofollow">View the Ulike Air 10 razor bundle on Amazon</a>
 <p class="cta-note">Prices and availability change daily on Amazon — check the listing for the current offer.</p>
+
+## Placing this bundle against the other two Air 10 listings
+
+This bundle is one of three ways to buy the same Ulike handset, and the comparison table further up this page already sets out what each listing says. The decision itself is narrower than it looks, because the hardware is identical in all three: model UI20 DB, dual lamps, a 0.6 in² treatment window, 6.6 J/cm² energy density and a 26 J SHR burst.
+
+Choose this bundle for one reason: you need the long-handle razor. It is stated in the listing's first bullet and shown in two of the three photographs, and it exists so you can shave hard-to-reach areas before an IPL session rather than trying to work around hair the light cannot reach. Nobody buys this listing for the device.
+
+Choose the plain [Air 10](/reviews/ulike-air-10-review/) instead if the compact razor in the product photographs is enough for the areas you treat, or if the depth of the rating pool matters to you: that listing carries more than 3,500 ratings against the 55 behind this one, which makes its 4.4 stars a much better-evidenced figure than the 4.3 stars here.
+
+Choose the [Air 10 Deluxe](/reviews/ulike-air-10-deluxe-review/) if what you want is a proper kit rather than a tool: the pink leather storage case, the safety glasses, the power adapter and the only written itemised box list of the three. It also adds Auto Mode, which flashes every 0.25 seconds with an auto-glide function.
+
+None of the three listings publishes a different light source, so the clinical evidence on this device applies equally to whichever one you buy. What differs is what is in the box and how much buyer feedback stands behind the rating.
+
 
 ## Pros and cons
 

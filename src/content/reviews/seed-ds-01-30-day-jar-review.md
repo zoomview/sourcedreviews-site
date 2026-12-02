@@ -4,7 +4,7 @@ seoTitle: "Seed DS-01 Daily Synbiotic Jar Review"
 summary: "The 30-day jar holds 60 capsules in Seed's reusable dark green jar. We read the label, sort evidence from marketing claims, and explain who should start here."
 category: "Health & Supplements"
 date: 2026-11-25
-updated: 2026-12-01
+updated: 2026-12-02
 author: "Daniel Reeves"
 ---
 
@@ -28,15 +28,17 @@ We also could not extract individual buyer review text from the listing, so we d
 
 ## What is actually in the jar
 
-- **Serving size:** 2 ViaCaps capsules
-- **Supply:** 60 capsules, 30 servings, a 30-day supply — the jar itself is printed "60 CAPSULES · 30 DAY SUPPLY"
-- **Strains:** 24 named strains across four blends
-- **Total per serving:** 53.6 billion AFU, listed on the panel as "Amount Per Serving"
-- **Prebiotic:** 400 mg MAPP (Microbiota-Accessible Polyphenolic Precursors), Indian pomegranate (*Punica granatum*) extract with more than 40% polyphenolic and phenolic bioactives
-- **Capsule:** vegan — outer shell hypromellose with sodium copper chlorophyllin color, inner shell hypromellose and water, with organic rice flour and organic rice extract as carriers
-- **Storage:** no refrigeration necessary
-- **Listing details:** container type Jar, package weight 0.34 kg, UPC 860340001675, manufacturer part number SYN-AZ
-- **Rating:** 4.4 out of 5 stars from 8,546 global ratings (Amazon aggregate)
+| Specification | Details |
+| --- | --- |
+| Serving size | 2 ViaCaps capsules |
+| Supply | 60 capsules, 30 servings, a 30-day supply — the jar itself is printed "60 CAPSULES · 30 DAY SUPPLY" |
+| Strains | 24 named strains across four blends |
+| Total per serving | 53.6 billion AFU, listed on the panel as "Amount Per Serving" |
+| Prebiotic | 400 mg MAPP (Microbiota-Accessible Polyphenolic Precursors), Indian pomegranate (*Punica granatum*) extract with more than 40% polyphenolic and phenolic bioactives |
+| Capsule | vegan — outer shell hypromellose with sodium copper chlorophyllin color, inner shell hypromellose and water, with organic rice flour and organic rice extract as carriers |
+| Storage | no refrigeration necessary |
+| Listing details | container type Jar, package weight 0.34 kg, UPC 860340001675, manufacturer part number SYN-AZ |
+| Amazon rating | 4.4 out of 5 stars from 8,546 global ratings (Amazon aggregate) |
 
 Two numbers in that list do the work. The 53.6 billion AFU figure is the number of live organisms at the time of manufacture, and it is the number most probiotic labels lead with — it tells you the dose, not the effect. The 400 mg pomegranate extract is the part that makes DS-01 a synbiotic rather than a plain probiotic, and it is also the component the trials used: both published studies tested a 53.6 billion AFU multi-species synbiotic with 400 mg pomegranate extract, which is this formulation.
 
@@ -92,6 +94,32 @@ This study had no gastrointestinal symptom endpoints at all. It cannot support a
 The listing makes several claims beyond what these two studies measured, and it is worth listing them plainly rather than repeating them as findings.
 
 "Benefits Beyond the Gut" is the manufacturer describing strains that support immune health and micronutrient synthesis, and a prebiotic that reduces the visible signs of skin aging in four weeks. Neither trial measured skin aging, immune function or micronutrient synthesis as outcomes. The two-in-one bullet is also careful to describe the formulation as a 24-strain probiotic and prebiotic "shown to improve regularity, reduce bloating, and alleviate gas in the largest clinical trial for a probiotic on bloating and gas in healthy adults at the time of publication" — the trial supports that framing, with the funding and authorship relationships noted above.
+
+## Jar, 30-day refill or 60-day refill
+
+Seed sells the same DS-01 formulation in three packages, and the choice between them is a packaging decision rather than a product decision. We have reviewed the other two formats separately: the [30-day refill sachet](/reviews/seed-ds-01-30-day-refill-review/) and the [60-day refill pack](/reviews/seed-ds-01-60-day-refill-review/).
+
+| | 30-day jar | 30-day refill | 60-day refill |
+|---|---|---|---|
+| What arrives | 60 capsules in a resealable jar | 60 capsules in one sachet | 120 capsules in two sachets |
+| Servings | 30 | 30 | 60 |
+| Container type | Jar, 0.34 kg package | Sachet, 9.88 × 4.04 × 0.6 in | Sachet, 4 oz, 10 × 9.5 × 0.5 in |
+| Manufacturer part number | SYN-AZ | SYN-RF-AMZ | SYN-RF-AMZ-2MO |
+| UPC | 860340001675 | 850058995250 | 850058995267 |
+| Formulation | 24 strains, 53.6 billion AFU, 400 mg MAPP pomegranate, vegan dual-shell | Same | Same |
+| Refrigeration | Not required | Not required | Not required |
+| Amazon rating | 4.4 from 8,546 global ratings | Same rating pool | Same rating pool |
+
+The formulation does not change. Twenty-four named strains across four blends, 53.6 billion AFU per serving, a named 400 mg MAPP pomegranate extract, a vegan dual-shell capsule, and no refrigeration required, on all three listings. There is no version of this product that is better than another on ingredients.
+
+What changes is the container, and that has a practical consequence. The refill formats are sachets with no rigid container, so the capsules end up in the jar you already own. Seed's own listings make this explicit, telling buyers to begin with the 30-day starter to get the jar, which it describes as infinitely refillable. If you do not own the jar, the refill sachets are not a starter purchase.
+
+So the decision is short. Buy this jar if you have never used Seed and want the container. Buy the [30-day refill](/reviews/seed-ds-01-30-day-refill-review/) if you already have the jar and want one month's supply in a flat packet. Buy the [60-day refill](/reviews/seed-ds-01-60-day-refill-review/) if you want two months in one delivery.
+
+One thing to know about the ratings: all three listings draw on the same pool of 8,546 global ratings, so the 4.4 stars do not separate them. The rating describes the formulation, not the packaging.
+
+And the same caveat applies whichever you buy. Both published trials were funded by Seed Health and include Seed employees and shareholders as authors, which is why the trial evidence on this product is worth reading directly rather than taking as proof. We have not scored this product ourselves, so the rating above is the platform aggregate.
+
 
 ## Pros and cons
 

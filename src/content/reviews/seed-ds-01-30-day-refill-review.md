@@ -4,7 +4,7 @@ seoTitle: "Seed DS-01 Daily Synbiotic 30-Day Refill"
 summary: "The 30-day refill is one sachet of 60 capsules to top up a jar you own. We hold the packaging benefit milestones against the two published trials."
 category: "Health & Supplements"
 date: 2026-11-25
-updated: 2026-12-01
+updated: 2026-12-02
 author: "Daniel Reeves"
 ---
 
@@ -24,15 +24,17 @@ We could not extract individual buyer review text, so we quote no buyers. The ag
 
 ## What is in the sachet
 
-- **Contents:** one refill sachet, 60 capsules, 30 servings
-- **Serving size:** 2 ViaCaps capsules
-- **Strains:** 24 named strains across four blends
-- **Total per serving:** 53.6 billion AFU
-- **Prebiotic:** 400 mg MAPP (Microbiota-Accessible Polyphenolic Precursors), Indian pomegranate (*Punica grananum*) extract, more than 40% polyphenolic and phenolic bioactives
-- **Capsule:** vegan — outer shell hypromellose with sodium copper chlorophyllin color, inner shell hypromellose and water, with organic rice flour and organic rice extract as carriers
-- **Storage:** no refrigeration necessary
-- **Listing details:** container type Sachet, 60 capsules, 30 servings, 9.88 × 4.04 × 0.6 inches, UPC 850058995250, manufacturer part number SYN-RF-AMZ
-- **Rating:** 4.4 out of 5 stars from 8,546 global ratings (Amazon aggregate)
+| Specification | Details |
+| --- | --- |
+| Contents | one refill sachet, 60 capsules, 30 servings |
+| Serving size | 2 ViaCaps capsules |
+| Strains | 24 named strains across four blends |
+| Total per serving | 53.6 billion AFU |
+| Prebiotic | 400 mg MAPP (Microbiota-Accessible Polyphenolic Precursors), Indian pomegranate (*Punica grananum*) extract, more than 40% polyphenolic and phenolic bioactives |
+| Capsule | vegan — outer shell hypromellose with sodium copper chlorophyllin color, inner shell hypromellose and water, with organic rice flour and organic rice extract as carriers |
+| Storage | no refrigeration necessary |
+| Listing details | container type Sachet, 60 capsules, 30 servings, 9.88 × 4.04 × 0.6 inches, UPC 850058995250, manufacturer part number SYN-RF-AMZ |
+| Amazon rating | 4.4 out of 5 stars from 8,546 global ratings (Amazon aggregate) |
 
 This is the same formulation as the jar and the 60-day refill: same 24 strains, same 53.6 billion AFU per serving, same 400 mg pomegranate extract, same vegan dual-shell capsule. Only the supply length and the physical package differ.
 
@@ -91,6 +93,30 @@ Its limitations are the ones that matter for the timeline claim: small and mecha
 This graphic states three things. "Rigorously Tested — Third-party tested for strength, purity, heavy metals, pesticides, and allergens." "Superior Science — Developed alongside leading microbiome researchers for precision and efficacy." "Precision Delivery — ViaCap delivery system protects ingredients through digestion for superior results." The third one restates the capsule-in-capsule design that appears on the other Seed listings, with the manufacturer stating its basis as an in-vitro study in a Simulator of the Human Intestinal Microbial Ecosystem — a lab digestion model, not a measurement in people.
 
 The third-party testing claim is worth reading carefully as well. It names the categories tested — strength, purity, heavy metals, pesticides, allergens — but the graphic does not name a testing laboratory, a certification program, or a standard. If third-party verification is one of your criteria, that is a question for Seed directly rather than something the packaging answers.
+
+## Which Seed format fits the jar you already own
+
+This sachet is the refill half of Seed's system, and it only makes sense alongside a jar. We have reviewed both the other formats: the [30-day starter jar](/reviews/seed-ds-01-30-day-jar-review/) that includes the container, and the [60-day refill pack](/reviews/seed-ds-01-60-day-refill-review/) that holds two sachets.
+
+| | 30-day jar | 30-day refill | 60-day refill |
+|---|---|---|---|
+| What arrives | 60 capsules in a resealable jar | 60 capsules in one sachet | 120 capsules in two sachets |
+| Servings | 30 | 30 | 60 |
+| Container type | Jar, 0.34 kg package | Sachet, 9.88 × 4.04 × 0.6 in | Sachet, 4 oz, 10 × 9.5 × 0.5 in |
+| Manufacturer part number | SYN-AZ | SYN-RF-AMZ | SYN-RF-AMZ-2MO |
+| UPC | 860340001675 | 850058995250 | 850058995267 |
+| Formulation | 24 strains, 53.6 billion AFU, 400 mg MAPP pomegranate, vegan dual-shell | Same | Same |
+| Refrigeration | Not required | Not required | Not required |
+| Amazon rating | 4.4 from 8,546 global ratings | Same rating pool | Same rating pool |
+
+Nothing about the formulation is different in this format. The same 24 named strains across four blends, the same 53.6 billion AFU per serving, the same 400 mg MAPP pomegranate, the same vegan dual-shell capsule, the same no-refrigeration storage. If you already have the jar, this is the same capsules in a flat packet that ships flat and takes up a fraction of the space.
+
+If you do not own the jar, buy the [jar instead](/reviews/seed-ds-01-30-day-jar-review/). Seed's own listing instruction is to begin with the 30-day starter to get the jar, and a refill sachet with no container to pour it into is not a starter purchase.
+
+Two practical notes. First, all three listings draw on one pool of 8,546 global ratings, so the rating belongs to the formulation rather than to any one format. Second, the manufacturer's timeline graphic, which is the thing this format adds, is where the marketing and the published science part company: the symptom trial read out at Week 6, while the card's own markers sit at 7 days, 2 weeks, 4 weeks and 3 months. Read the study in the paper rather than on the packaging.
+
+We have not scored this product ourselves, so the rating above is the platform aggregate.
+
 
 ## Pros and cons
 

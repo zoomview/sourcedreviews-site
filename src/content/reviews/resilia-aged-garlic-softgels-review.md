@@ -4,7 +4,7 @@ seoTitle: "Resilia Aged Garlic, CoQ10 & K2 Softgels"
 summary: "Resilia aged garlic softgels pair 600 mg aged garlic blend with ubiquinol CoQ10 and 180 mcg vitamin K2 per serving. K2 matters if you take blood thinners."
 category: "Health & Supplements"
 date: 2026-11-23
-updated: 2026-12-01
+updated: 2026-12-02
 author: "Daniel Reeves"
 ---
 
@@ -28,18 +28,20 @@ We could not extract individual buyer review text from the listing, so we are no
 
 ## What this supplement actually is
 
-- **Serving size:** 2 softgels
-- **Servings per container:** 30
-- **Aged Garlic Blend:** 600 mg per serving — deodorized garlic oil and garlic extract
-- **Coenzyme Q10:** 50 mg per serving, in the ubiquinol form
-- **Vitamin K2:** 180 mcg per serving as MK-7, listed at 150% of the Daily Value
-- **Capsule shell:** gelatin, glycerin, purified water, beeswax — the label specifies bovine gelatin
-- **Carrier:** sunflower oil
-- **Formulated without:** Gluten, Dairy, GMOs, Artificial Flavors
-- **Suggested use:** Take two softgels daily, preferably with a meal
-- **Declared origin:** the back label states "Made in China with globally sourced ingredients," and carries a "Third-Party Tested" statement and a GMP Certified Practice mark
-- **Lot and dates on the pouch we examined:** LOT 2026051615, MFG 05/16/2026, EXP 05/15/2028
-- **Rating:** 4.4 out of 5 stars from 6,524 global ratings
+| Specification | Details |
+| --- | --- |
+| Serving size | 2 softgels |
+| Servings per container | 30 |
+| Aged Garlic Blend | 600 mg per serving — deodorized garlic oil and garlic extract |
+| Coenzyme Q10 | 50 mg per serving, in the ubiquinol form |
+| Vitamin K2 | 180 mcg per serving as MK-7, listed at 150% of the Daily Value |
+| Capsule shell | gelatin, glycerin, purified water, beeswax — the label specifies bovine gelatin |
+| Carrier | sunflower oil |
+| Formulated without | Gluten, Dairy, GMOs, Artificial Flavors |
+| Suggested use | Take two softgels daily, preferably with a meal |
+| Declared origin | the back label states "Made in China with globally sourced ingredients," and carries a "Third-Party Tested" statement and a GMP Certified Practice mark |
+| Lot and dates on the pouch we examined | LOT 2026051615, MFG 05/16/2026, EXP 05/15/2028 |
+| Amazon rating | 4.4 out of 5 stars from 6,524 global ratings |
 
 ![Back of the RESILIA Aged Odorless Garlic pouch showing the Supplement Facts panel with 600 mg aged garlic blend, 50 mg coenzyme Q10 as ubiquinol, and 180 mcg of vitamin K2 as MK-7 at 150% of the Daily Value, with the other ingredients line reading sunflower oil, gelatin (bovine), glycerin, purified water and beeswax](/images/reviews/resilia-aged-garlic-softgels/pick-1.jpg)
 
@@ -86,6 +88,30 @@ Sixty softgels at two per day is a 30-day supply in one resealable pouch. The su
 Every one of the claims in that last graphic is a structure/function claim carrying the FDA disclaimer, and we are not going to restate them as established effects. NCCIH's assessment of garlic is the appropriate ceiling: at most a small effect on total and LDL cholesterol, limited evidence on blood pressure and blood sugar, and weak evidence for the immune claims.
 
 One note on the quality-control language: the pouch carries a "Third-Party Tested" statement and a GMP Certified Practice mark, but names no testing laboratory, no panel, and no published certificate of analysis. The pick-7 graphic makes the claim in general terms — tested for purity, potency, and safety — which is a manufacturer statement rather than something a reader can verify from the packaging.
+
+## The three Resilia labels side by side
+
+Resilia sells three different supplements, and they are not three versions of one product. They are three separate active formulas with different evidence questions attached to them, and buying the wrong one is easy because the packaging looks the same.
+
+| | Aged garlic softgels | Ceylon cinnamon with berberine | Oil of oregano softgels |
+|---|---|---|---|
+| Actives per serving | 600 mg aged garlic blend, 50 mg CoQ10 as ubiquinol, 180 mcg vitamin K2 as MK-7 | 1,000 mg Ceylon cinnamon extract, 500 mg berberine HCl, 1,500 mg combined | 300 mg oregano oil standardised to 165 mg of carvacrol, 200 mg black seed oil |
+| Serving size | 2 softgels | 2 vegetable capsules | 2 softgels |
+| Servings per pack | 30 | 30 | 30 per pouch, two pouches in the pack |
+| Capsule | Gelatin, specified as bovine | HPMC vegetable capsule | Gelatin |
+| Carrier | Sunflower oil | Not listed on the panel | Soybean oil |
+| Formulated without | Gluten, dairy, GMOs, artificial flavours | Gluten, dairy, soy, GMOs, artificial flavours | Gluten, dairy, GMOs, artificial flavours |
+| Declared origin | Made in China with globally sourced ingredients | Made in USA with globally sourced ingredients | Made in China with globally sourced ingredients |
+| Amazon rating | 4.4 from 6,524 global ratings | 4.3 from 419 global ratings | 4.2 from 18,041 global ratings |
+
+The most important line in that table is the capsule column, and then the last one. This garlic product uses bovine gelatin, so it is not a vegetarian product even though it is formulated without gluten, dairy, GMOs and artificial flavours. The cinnamon product uses an HPMC vegetable capsule and is made in the USA. The oregano product uses gelatin again and carries soybean oil as its carrier, which is the contradiction discussed later in this review.
+
+The rating counts are also worth reading carefully, because they are wildly different samples. This garlic product sits on 6,524 global ratings, the oregano product on 18,041, and the cinnamon product on 419. A 4.4-star average over six thousand ratings and a 4.3-star average over a few hundred are not the same kind of evidence, whatever the number says.
+
+Choose this one if aged garlic is what you want, and read the interaction question before you order it. At 180 mcg of vitamin K2 per serving, listed at 150% of the Daily Value, alongside garlic and CoQ10, this is the product in the range to raise with a pharmacist if you take warfarin or another vitamin-K-antagonist anticoagulant. MedlinePlus's warfarin guidance names both coenzyme Q10 and garlic among the products that may interact. The [Ceylon cinnamon with berberine](/reviews/resilia-ceylon-cinnamon-review/) is the one with a dosage question instead, and the [oil of oregano softgels](/reviews/resilia-oil-of-oregano-softgels-review/) is the one with a packaging contradiction and the largest rating pool.
+
+We have not scored this product ourselves, so the rating above is the platform aggregate.
+
 
 ## Pros and cons
 

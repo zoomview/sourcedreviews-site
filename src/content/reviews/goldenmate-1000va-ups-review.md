@@ -4,7 +4,7 @@ seoTitle: "GOLDENMATE 1000VA/800W UPS Review: 230Wh"
 summary: "The GOLDENMATE 1000VA/800W tower pairs a 230Wh lithium iron phosphate battery, pure sine wave output and eight outlets. Listing and graphics disagree on weight."
 category: "Tech"
 date: 2026-11-27
-updated: 2026-11-30
+updated: 2026-12-02
 author: "Ryan Mitchell"
 ---
 
@@ -26,21 +26,23 @@ Everything a manufacturer states is stated here as a manufacturer claim. Where t
 
 ## What the listing's specification rows actually say
 
-- **Brand and maker:** GOLDENMATE
-- **Model number:** UPS 1000VA Pro/800W
-- **Capacity:** 1000VA, 800W, 6.67 A, 120 volts in and out
-- **Outlets:** eight, NEMA 5-15P, Type B three-pin North American plug
-- **Output waveform:** pure sine wave
-- **Battery:** lithium iron phosphate (LiFePO4), 25.6 V 9 Ah, listed as 230.4 Wh
-- **Runtime:** listed as 30 minutes, and more precisely as ≤30 min at 400 W and 25 °C
-- **Charging time:** 10 hours
-- **Battery average life:** 10 years
-- **Dimensions:** 12.99"D x 4.13"W x 9.84"H, tower form factor
-- **Enclosure material:** listed as electronic components and battery
-- **Warranty:** 2 years
-- **Standards recorded in the specification table:** UL1642, UL1973, UL1778, FCC, TUV
-- **Rating:** 4.4 out of 5 stars from 1,595 global ratings (Amazon aggregate)
-- **Best Sellers Rank:** #9 in Computer Uninterruptible Power Supply Units at the time of writing — a platform position that moves daily
+| Specification | Details |
+| --- | --- |
+| Brand and maker | GOLDENMATE |
+| Model number | UPS 1000VA Pro/800W |
+| Capacity | 1000VA, 800W, 6.67 A, 120 volts in and out |
+| Outlets | eight, NEMA 5-15P, Type B three-pin North American plug |
+| Output waveform | pure sine wave |
+| Battery | lithium iron phosphate (LiFePO4), 25.6 V 9 Ah, listed as 230.4 Wh |
+| Runtime | listed as 30 minutes, and more precisely as ≤30 min at 400 W and 25 °C |
+| Charging time | 10 hours |
+| Battery average life | 10 years |
+| Dimensions | 12.99"D x 4.13"W x 9.84"H, tower form factor |
+| Enclosure material | listed as electronic components and battery |
+| Warranty | 2 years |
+| Standards recorded in the specification table | UL1642, UL1973, UL1778, FCC, TUV |
+| Amazon rating | 4.4 out of 5 stars from 1,595 global ratings (Amazon aggregate) |
+| Best Sellers Rank | #9 in Computer Uninterruptible Power Supply Units at the time of writing — a platform position that moves daily |
 
 ## The specification graphic, and where it disagrees
 
@@ -117,6 +119,37 @@ We quote no individual buyer. What we can report is the set of themes Amazon's g
 The summary reports that buyers find the unit reliable, with one mentioning it kept a PC running without a hiccup, and that they find it easy to set up as a plug-and-play device. On battery life it reports positive feedback, including a claim of lasting up to three hours on an average 100 W draw, and one buyer noting the LiFePO4 chemistry should last at least ten years. On noise it reports that the unit is quiet in operation while some buyers mention a high-frequency humming. On value it reports that some buyers consider it worth the price and others do not.
 
 Two threads are worth flagging. The summary reports that power protection is mixed, with some buyers reporting the unit does not protect against surges. And on durability it reports that while some units lasted over 17 hours, others lasted only two months. A spread like that is a manufacturing-consistency signal, and it is the kind of thing that only aggregate review text can tell you — which is exactly why we are passing on the summary's findings rather than a single verdict.
+
+## The 1000VA tower against the 1500VA wall mount
+
+GOLDENMATE makes two small UPS units in this class, and they are not the same product in two shapes. We have reviewed the other one separately: the [1500VA wall-mount unit](/reviews/goldenmate-1500va-wall-mount-ups-review/), which adds a NAS communication port, USB charging and an emergency light.
+
+| | 1000VA tower | 1500VA wall mount |
+|---|---|---|
+| Capacity | 1000VA, 800W, 6.67 A | 1500VA, 1000W, 8.33 A |
+| Form factor | Tower, 12.99"D × 4.13"W × 9.84"H | Wall mount, 3.54"D × 9.84"W × 13"H per the spec table, 13.54" × 10.03" per the graphic |
+| Published runtime | ≤30 min at 400 W and 25 °C | None published |
+| Charging time | 10 hours | Not listed |
+| Communication port and auto NAS shutdown | None | Yes |
+| USB charging | None | USB-C and USB-A, 10 W total |
+| Emergency light | None | Built-in LED, on automatically during an outage |
+| AVR | Not fitted | Not mentioned |
+| Safety standards named | UL1642, UL1973, UL1778, FCC, TUV | None named in the specification table |
+| Battery | Lithium iron phosphate, 25.6 V 9 Ah, 230.4 Wh | Lithium iron phosphate, 230 Wh on the graphic |
+| Weight | Three figures: 12.79 lb on the graphic, 5.6 kg and 12.13 lb in the spec table | 13.9 lb in the spec table, 13.89 lbs on the graphic |
+| Warranty | 2 years | 2 years |
+| Amazon rating | 4.4 from 1,595 global ratings | 4.5 from 50 global ratings |
+
+The tower unit's argument is that it publishes its numbers. It gives you a runtime figure, ≤30 minutes at 400 W and 25 °C, a 10-hour charging time, a battery rated at 230.4 Wh at 25.6 V 9 Ah, a named standards list covering UL1642, UL1973, UL1778, FCC and TUV, and a weight, such as it is. The wall-mount unit publishes none of those: no runtime figure, no charging time, no named standards, and dimensions that the manufacturer contradicts between its own graphic and its own specification table.
+
+The tower's other advantage is scale of evidence. Its 4.4 stars come from 1,595 global ratings. The wall-mount unit's 4.5 stars come from 50, which is a much thinner base for a similar-looking number.
+
+What the tower does not have is equally concrete. There is no communication port, so no automatic safe shutdown on a NAS or PC. There are no USB charging ports. There is no automatic voltage regulation. For most single-computer backups that is a coherent, deliberately narrow design; for anyone running a NAS that should shut itself down, the [1500VA wall mount](/reviews/goldenmate-1500va-wall-mount-ups-review/) is the one to look at.
+
+Note that the two units are published with the same battery capacity, 230Wh class, but different power ratings, 800W against 1,000W.
+
+We have not scored either unit ourselves, so the ratings above are the platform aggregates.
+
 
 ## Pros and cons
 

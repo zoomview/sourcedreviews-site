@@ -4,7 +4,7 @@ seoTitle: "GOLDENMATE 1500VA Wall-Mount UPS Review"
 summary: "The GOLDENMATE 1500VA/1000W is a wall-mount metal UPS with NAS auto-shutdown, USB-C phone charging and an outage light. Spec rows disagree on size."
 category: "Tech"
 date: 2026-11-27
-updated: 2026-11-30
+updated: 2026-12-02
 author: "Ryan Mitchell"
 ---
 
@@ -26,19 +26,21 @@ Every manufacturer statement below is a manufacturer claim, attributed as such. 
 
 ## What the listing's specification rows actually say
 
-- **Brand and maker:** GOLDENMATE
-- **Model number:** UPS-1500VA-10BKW01-UG
-- **Capacity:** 1500VA, 1000W, 8.33 A, 120 volts AC in and out
-- **Outlets:** eight, NEMA 5-15P, Type B three-pin North American plug
-- **Enclosure material:** metal
-- **Form factor:** compact
-- **Dimensions:** 3.54"D x 9.84"W x 13"H
-- **Item weight:** 13.9 pounds
-- **Battery chemistry:** lithium iron phosphate (LiFePO4)
-- **Warranty:** 2 years
-- **Rating:** 4.5 out of 5 stars from 50 global ratings (Amazon aggregate)
-- **Best Sellers Rank:** #28 in Computer Uninterruptible Power Supply Units at the time of writing — a platform position that moves daily
-- **Global trade identification number:** 06976285481480
+| Specification | Details |
+| --- | --- |
+| Brand and maker | GOLDENMATE |
+| Model number | UPS-1500VA-10BKW01-UG |
+| Capacity | 1500VA, 1000W, 8.33 A, 120 volts AC in and out |
+| Outlets | eight, NEMA 5-15P, Type B three-pin North American plug |
+| Enclosure material | metal |
+| Form factor | compact |
+| Dimensions | 3.54"D x 9.84"W x 13"H |
+| Item weight | 13.9 pounds |
+| Battery chemistry | lithium iron phosphate (LiFePO4) |
+| Warranty | 2 years |
+| Amazon rating | 4.5 out of 5 stars from 50 global ratings (Amazon aggregate) |
+| Best Sellers Rank | #28 in Computer Uninterruptible Power Supply Units at the time of writing — a platform position that moves daily |
+| Global trade identification number | 06976285481480 |
 
 Note what is absent: this listing publishes no runtime figure. Its sibling publishes one. That is a real gap in the information available to a buyer.
 
@@ -113,6 +115,35 @@ Also worth noting that this listing, unlike the 1000VA listing, names no specifi
 The first is the generator warning, and it is worth reading in full. Generator-supplied power may not meet the unit's input requirements for voltage, frequency, waveform or grounding, and may therefore not be recognised as valid AC input. In that case the unit stays in battery mode and the battery will not recharge.
 
 The second is the input range: the unit supports 90–140 V AC input, designed for standard 110 V household power, and the manufacturer asks you to verify your outlet voltage before use.
+
+## Wall mount or tower: which GOLDENMATE UPS
+
+The other unit in this class is the [1000VA tower](/reviews/goldenmate-1000va-ups-review/), and the two are separated by features rather than by power. Where this unit wins, it wins outright; where it loses, it loses by omission.
+
+| | 1000VA tower | 1500VA wall mount |
+|---|---|---|
+| Capacity | 1000VA, 800W, 6.67 A | 1500VA, 1000W, 8.33 A |
+| Form factor | Tower, 12.99"D × 4.13"W × 9.84"H | Wall mount, 3.54"D × 9.84"W × 13"H per the spec table, 13.54" × 10.03" per the graphic |
+| Published runtime | ≤30 min at 400 W and 25 °C | None published |
+| Charging time | 10 hours | Not listed |
+| Communication port and auto NAS shutdown | None | Yes |
+| USB charging | None | USB-C and USB-A, 10 W total |
+| Emergency light | None | Built-in LED, on automatically during an outage |
+| AVR | Not fitted | Not mentioned |
+| Safety standards named | UL1642, UL1973, UL1778, FCC, TUV | None named in the specification table |
+| Battery | Lithium iron phosphate, 25.6 V 9 Ah, 230.4 Wh | Lithium iron phosphate, 230 Wh on the graphic |
+| Weight | Three figures: 12.79 lb on the graphic, 5.6 kg and 12.13 lb in the spec table | 13.9 lb in the spec table, 13.89 lbs on the graphic |
+| Warranty | 2 years | 2 years |
+| Amazon rating | 4.4 from 1,595 global ratings | 4.5 from 50 global ratings |
+
+The wall mount is the reason to buy this one. It installs with the included screws in a network closet, which is the whole point when the shelf already carries a NAS, a PoE switch and a router. It has a communication port that connects by USB to a Windows PC, Mac or NAS to trigger an automatic safe shutdown, and that is the one thing the tower unit cannot do. It has USB-C and USB-A ports with 10 W of combined output for a phone or tablet. And it has a built-in LED emergency light that switches on automatically during an outage, provided you set its switch to AUTO. All three are concrete, described features rather than filler.
+
+The gaps are equally concrete. There is no published runtime, which is the first number most buyers look for. The 4.5 stars rest on 50 global ratings, against 1,595 on the tower, so the higher number means much less. The specification table names no safety standards, while the tower names UL1642, UL1973, UL1778, FCC and TUV. And the manufacturer contradicts itself on the size, giving 9.84 by 13 inches in the table and 13.54 by 10.03 inches on the graphic, which is why you should measure the unit rather than trust either number before you commit to a mounting position.
+
+On power, this unit is the larger of the two at 1500VA and 1,000W. Interestingly, the graphic gives 230Wh for this unit and the specification table gives 230.4Wh for the smaller tower, so the same battery capacity is published with two different power ratings.
+
+We have not scored either unit ourselves, so the ratings above are the platform aggregates.
+
 
 ## Pros and cons
 

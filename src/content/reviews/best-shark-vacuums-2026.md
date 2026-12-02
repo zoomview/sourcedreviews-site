@@ -4,7 +4,7 @@ seoTitle: "Best Shark Vacuums of 2026: Six Picks"
 summary: "Shark splits into cordless sticks and uprights, and the right one depends on your floors and pets. We compared six on pet hair, HEPA filtration and runtime."
 category: "Home & Garden"
 date: 2026-11-12
-updated: 2026-11-30
+updated: 2026-12-02
 author: "Ethan Carter"
 ---
 
@@ -258,6 +258,10 @@ Yes, every model in this roundup filters through HEPA-grade media. Several add a
 ### How long does a Shark cordless vacuum really last?
 
 As long as the manufacturer says, but only in the conditions they measured — usually with the handheld detached and in standard mode. The IX141 is quoted at up to 40 minutes, the PowerPro Flex Pet Plus at up to 50, and the Vertex at up to 60. Expect noticeably shorter runs with the floor head attached, and shorter still in boost. If a single charge has to cover a whole multi-level clean, look at the Vertex.
+
+### Does Shark only make vacuums?
+
+No. Shark's brand also covers hair styling, and we review that separately: the [Shark FlexStyle HD430](/reviews/shark-flexstyle-hd430-review/) is a hot-air multi-styler with five attachments, and it shares the brand name and nothing else with the floor-care machines on this page. It is not a vacuum, and it is not part of any roundup below.
 
 ### Do Shark vacuums have hair-cutting blades?
 

@@ -4,7 +4,7 @@ seoTitle: "Ulike Air 10 IPL Hair Removal Review"
 summary: "The Ulike Air 10 is Ulike's home IPL device: 6.6 J/cm2, a 26 J SHR burst and a sapphire cooling window. We check the claims against clinical research."
 category: "Style"
 date: 2026-11-15
-updated: 2026-11-30
+updated: 2026-12-02
 author: "Ryan Mitchell"
 ---
 
@@ -18,17 +18,19 @@ This is a single-product review, not a roundup. We base it on manufacturer speci
 
 The Air 10 is a corded home IPL handset built around two lamps rather than one. It is a substantial piece of hardware for the category: 8.2 by 2.2 by 2.8 inches and 14.4 ounces, with a treatment window the manufacturer measures at 0.6 square inches and an energy density of 6.6 J/cm2. It is sold in what the listing calls Roland Purple, has been on sale since February 2024, and is manufactured by Shenzhen Ulike Smart Electronics.
 
-- **Type:** Home IPL (intense pulsed light) hair removal device
-- **Model:** UI20 DB, manufacturer part number UI20 DB-US
-- **Size and weight:** 8.2 x 2.2 x 2.8 inches, 14.4 oz
-- **Light source:** Dual lamps, 0.6 in² treatment window, 6.6 J/cm² energy density
-- **SHR mode:** Up to 26 J per session, delivered as a 4-pulse burst
-- **Cooling:** Sapphire ice-cooling window, contact temperature held below 65 °F after 30 minutes
-- **Modes:** Fast, Normal, High and SHR, across 10 intensity levels
-- **Skin sensing:** SkinSensor reads skin tone, adjusts power automatically, and stops flashing if the treated area reads too dark
-- **In the box:** The listing photographs show the handset with safety glasses, a razor and the retail box; this listing does not publish a written itemised box list
-- **Rating:** 4.4 out of 5 stars from more than 3,500 Amazon ratings
-- **Our score:** 8.0/10
+| Specification | Details |
+| --- | --- |
+| Type | Home IPL (intense pulsed light) hair removal device |
+| Model | UI20 DB, manufacturer part number UI20 DB-US |
+| Size and weight | 8.2 x 2.2 x 2.8 inches, 14.4 oz |
+| Light source | Dual lamps, 0.6 in² treatment window, 6.6 J/cm² energy density |
+| SHR mode | Up to 26 J per session, delivered as a 4-pulse burst |
+| Cooling | Sapphire ice-cooling window, contact temperature held below 65 °F after 30 minutes |
+| Modes | Fast, Normal, High and SHR, across 10 intensity levels |
+| Skin sensing | SkinSensor reads skin tone, adjusts power automatically, and stops flashing if the treated area reads too dark |
+| In the box | The listing photographs show the handset with safety glasses, a razor and the retail box; this listing does not publish a written itemised box list |
+| Amazon rating | 4.4 out of 5 stars from more than 3,500 Amazon ratings |
+| Our score | 8.0/10 |
 
 Two things about those numbers deserve a caveat before anything else. The 6.6 J/cm2 energy density is a manufacturer figure for the flash, not a single-pulse fluence, so it cannot be read directly against the 5 J/cm2 ceiling that the earlier clinical home-IPL studies operated under. And the rating is aggregated buyer feedback on a single retail listing, which is a much softer signal than a controlled trial.
 
@@ -84,6 +86,31 @@ There is also a broader methodological caveat that applies to the whole category
 
 <a class="cta" href="https://www.amazon.com/dp/B0CV3ZJ2PN?lv=shuf&aa_adgroupid=lv_S23AU36MHGRe8Sc1jX&maas=maas_adg_api_589487292675128652_static_9_129&aa_campaignid=lv_HNSCOAstkMdQEND4lh&tag=maas&m=AYNJNDWOBZM0&aa_creativeid=lv_k3hegeOpSIaG8swjdI&channelId=404&ref_=aa_maas&plpRedirect=mhFallback" target="_blank" rel="noopener sponsored nofollow">View the Ulike Air 10 on Amazon</a>
 <p class="cta-note">Prices and availability change daily on Amazon — check the listing for the current offer.</p>
+
+## Which Air 10 listing you should buy
+
+Ulike sells the same handset under three different Amazon listings, and the difference between them is not the device. The model number is UI20 DB in all three cases, with dual lamps, a 0.6 in² treatment window, 6.6 J/cm² energy density and a 26 J SHR burst. What changes is what arrives in the box and what each listing claims. We have reviewed all three separately: the [Air 10 Deluxe](/reviews/ulike-air-10-deluxe-review/) and the [Air 10 with the long-handle razor](/reviews/ulike-air-10-razor-bundle-review/).
+
+| | Air 10 | Air 10 Deluxe | Air 10 + long-handle razor |
+|---|---|---|---|
+| Model number | UI20 DB | UI20 DB | UI20 DB |
+| Written box list | Not published | Published, 5 items | Not published |
+| Long-handle razor | Compact razor shown in photos | Compact shaving razor listed | Yes, stated in the first bullet |
+| Storage case | Retail box only | Pink leather case | Drawstring pouch shown in photos |
+| Safety glasses | Shown in photos | Listed as an included item | Shown in photos |
+| Power adapter | Not stated | Listed as an included item | Not stated |
+| Listing-specific feature | None | Auto Mode, flashes every 0.25 s | None |
+| Amazon rating | 4.4 from more than 3,500 ratings | 4.5 from 312 ratings | 4.3 from 55 ratings |
+| Our score | 8.0/10 | 8.3/10 | 7.9/10 |
+
+The plain Air 10 on this page is the strongest value of the three. It carries the best-reviewed rating pool of the lot at more than 3,500 ratings, and the razor in the product photographs is a compact one rather than the long-handle tool the bundle listing is built around. The catch is that no listing publishes a written itemised box list, so if knowing exactly what is in the box matters to you, you are relying on photographs.
+
+The Deluxe is the one to buy if you want the accessories properly documented. It is the only listing of the three with a written five-item box list, the only one that lists a pink leather storage case and a power adapter, and the only one with a substantive extra feature in Auto Mode, which flashes every 0.25 seconds with an auto-glide function. It also carries the highest rating of the three at 4.5 stars, though from 312 ratings rather than thousands.
+
+The long-handle razor bundle exists for one reason: shaving hard-to-reach areas before an IPL session. The razor is stated in the first bullet and shown in two of the three photographs. Its 4.3 stars come from 55 ratings, which is a small pool, and it scores lowest of the three here at 7.9/10.
+
+One more thing worth knowing if you are cross-shopping within the brand: Ulike also sells a wearable LED mask, the [ReGlow Lite](/reviews/ulike-reglow-lite-led-mask-review/). It is a completely different job, aimed at skin rather than hair, and it is not an alternative to any of these three listings.
+
 
 ## Pros and cons
 

@@ -4,7 +4,7 @@ seoTitle: "Ulike ReGlow Lite LED Mask Review"
 summary: "The Ulike ReGlow Lite is a 0.4 lb wearable LED mask with 630 nm red, 415 nm blue and 830 nm near-infrared light. We check the dermatology literature."
 category: "Style"
 date: 2026-11-15
-updated: 2026-11-30
+updated: 2026-12-02
 author: "Ryan Mitchell"
 ---
 
@@ -18,20 +18,22 @@ This is a single-product review, not a roundup. We base it on manufacturer speci
 
 The ReGlow Lite is a home LED phototherapy mask. It is moulded from medical-grade silicone with a honeycomb surface of LED beads, worn over the eyes and cheeks with an adjustable strap, and powered by a rechargeable round controller that attaches to the forehead. The controller is the detachable piece — the soft silicone shell and the powered unit are separate parts.
 
-- **Type:** Wearable home LED light therapy mask
-- **Model:** E100B, UPC 850067658863
-- **Manufacturer:** Shenzhen Eyco Technology Co., Ltd
-- **Package dimensions:** 12.32 × 10.04 × 1.93 inches, 1.52 lb
-- **Mask weight:** 0.4 lb
-- **Wavelengths:** 630 nm red light, 415 nm blue light, 830 nm near-infrared light; yellow light not included
-- **Modes:** Mode 1 red plus infrared for anti-aging, Mode 2 blue for mild to moderate acne, Mode 3 mixed light for skin rejuvenation
-- **Routine:** 8-minute daily session
-- **Controls:** Single power button — long press to power on, short press to switch modes
-- **Fit:** Flexible medical-grade silicone, adjustable strap, sealed eye shield
-- **Power:** Wireless and rechargeable, cord-free
-- **In the box:** Silicone LED face mask with the controller attached, eye shields ×2, USB-C cable, adjustable strap, user manual
-- **Rating:** 4.2 out of 5 stars from 106 Amazon ratings
-- **Our score:** 7.4/10
+| Specification | Details |
+| --- | --- |
+| Type | Wearable home LED light therapy mask |
+| Model | E100B, UPC 850067658863 |
+| Manufacturer | Shenzhen Eyco Technology Co., Ltd |
+| Package dimensions | 12.32 × 10.04 × 1.93 inches, 1.52 lb |
+| Mask weight | 0.4 lb |
+| Wavelengths | 630 nm red light, 415 nm blue light, 830 nm near-infrared light; yellow light not included |
+| Modes | Mode 1 red plus infrared for anti-aging, Mode 2 blue for mild to moderate acne, Mode 3 mixed light for skin rejuvenation |
+| Routine | 8-minute daily session |
+| Controls | Single power button — long press to power on, short press to switch modes |
+| Fit | Flexible medical-grade silicone, adjustable strap, sealed eye shield |
+| Power | Wireless and rechargeable, cord-free |
+| In the box | Silicone LED face mask with the controller attached, eye shields ×2, USB-C cable, adjustable strap, user manual |
+| Amazon rating | 4.2 out of 5 stars from 106 Amazon ratings |
+| Our score | 7.4/10 |
 
 The wavelengths determine what this device can and cannot do, so they are worth reading carefully. 415 nm is blue-violet light sitting at the peak of porphyrin absorption, which is why it appears in acne devices at all. 630 nm is red light, which reaches deeper and is used for fine-line work. 830 nm is near-infrared, included in Mode 1 alongside red. Yellow light is explicitly not included, ruling out the amber wavelength many competing masks use for pigmentation work.
 
@@ -92,6 +94,17 @@ But it is not this device. The trial mask ran 445 nm blue and 630 nm red. The Re
 **Three modes does not mean three proven outcomes.** Mode 1's red and infrared content has the deepest general literature behind it. Mode 2's blue at 415 nm is mechanistically sound. Mode 3 is a combination of the two. What none of them have is a trial of this device at these settings.
 
 ![The ReGlow Lite packed into its drawstring travel pouch, shown as a 0.4 lb travel companion](/images/reviews/ulike-reglow-lite-led-mask/pick-6.jpg)
+
+## What the ReGlow Lite does not replace
+
+Ulike is best known for IPL hair removal, and if you arrived here from an IPL search, this mask is the wrong product for you. It is a skin device, not a hair device: the three modes target fine lines, acne and general skin renewal, and there is no hair-removal mode on it at all.
+
+The three IPL listings are separate reviews, because they are genuinely different purchases. The [Ulike Air 10](/reviews/ulike-air-10-review/) is the plain handset and the strongest value. The [Air 10 Deluxe](/reviews/ulike-air-10-deluxe-review/) adds a storage case, safety glasses, a power adapter, a written box list and Auto Mode. The [Air 10 with the long-handle razor](/reviews/ulike-air-10-razor-bundle-review/) adds the long-handle tool for shaving hard-to-reach areas before a session.
+
+What the ReGlow Lite is for is skin rather than hair: an eight-minute daily session on acne and on the appearance of fine lines, worn over the eyes and cheeks on a rechargeable, wireless, 0.4-pound mask with no app in between you and it.
+
+The honest comparison is against the price of your own time. A course of at-home light therapy for acne runs to twelve weeks, and this is the device most likely to still be in a drawer at week thirteen, because it weighs less than a paperback and needs no charging cable during the session. Buy it for a skin routine you will actually keep up. Buy an IPL device if the goal is hair.
+
 
 ## Pros and cons
 
