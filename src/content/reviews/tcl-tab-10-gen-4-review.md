@@ -109,7 +109,7 @@ The TAB 10 Gen 4 is the cheapest and lightest tablet in TCL's current lineup, an
 | Weight | 0.95 lb (430g) | 1.19 lb (542g) | 0.87 lb (395g) | 1.67 lb |
 | Android version | 16 | 16 | 15 | 15, with a stated path to 16 |
 
-The gaps that matter here are specific. The TAB 10 Gen 4 is the only one of the four running Android 15, and the only one whose listing publishes no refresh rate at all. Its 6,000mAh cell and 18W charging are the smallest numbers in the range, and its 4GB of physical memory, expanded to 16GB, is less than the two A1 models give you natively. The 1TB microSD ceiling is also the lowest here.
+The gaps that matter here are specific. The TAB 10 Gen 4 is the only one of the four running Android 15, and the only one whose listing publishes no refresh rate at all. Its 6,000mAh cell and 18W charging are the smallest numbers in the range, and its 4GB of physical memory, plus an 8GB virtual expansion the box graphic labels as 16GB, is less than the two A1 models give you natively. The 1TB microSD ceiling is also the lowest here.
 
 What it does have, the others do not: Google Family Link, the Kids Space launcher, Eye Comfort mode, face unlock and a 3.5mm headphone jack for sharing. At 395g it is also the only one of the four you can hand to a child without a case.
 

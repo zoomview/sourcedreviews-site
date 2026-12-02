@@ -147,7 +147,7 @@ This tablet does not really compete with the other three TCL models we have revi
 | Weight | 0.95 lb (430g) | 1.19 lb (542g) | 0.87 lb (395g) | 1.67 lb |
 | Android version | 16 | 16 | 15 | 15, with a stated path to 16 |
 
-Where it wins is narrow and real: the largest screen in the range by a wide margin, the only stylus in the box, the longest battery life, and a panel you can write on without reflections. The paper-like display modes and the blue-light filtering exist to make long reading and note-taking comfortable on an LCD, not to make it look like e-ink.
+Where it wins is narrow and real: the largest screen in the range by a wide margin, the only stylus in the box, the largest battery in the range, and a panel you can write on without reflections. The paper-like display modes and the blue-light filtering exist to make long reading and note-taking comfortable on an LCD, not to make it look like e-ink.
 
 Where it gives ground, the table is equally clear. The 60Hz refresh rate is the lowest of the four. There is no microSD slot, so 256GB is the hard ceiling. It runs Android 15 at launch rather than Android 16, and it is 1.67 pounds, which is a desk device rather than a handheld one. The memory is 8GB of physical RAM plus 8GB of virtual expansion, and virtual expansion is swap space rather than real memory — the article on this tablet treats 8GB as the number that matters.
 
@@ -232,7 +232,7 @@ Yes. TCL lists a KB40 wireless keyboard as an optional accessory, and the tablet
 
 ## The bottom line
 
-The TCL NXTPAPER 14 is a large, heavy, deliberately unusual tablet, and it is easier to recommend than to describe. If you want a 14.3-inch matte screen that shows a full A4 page, a stylus that is in the box, and a battery that outlasts everything else TCL makes, nothing else in this range does those three things together.
+The TCL NXTPAPER 14 is a large, heavy, deliberately unusual tablet, and it is easier to recommend than to describe. If you want a 14.3-inch matte screen that shows a full A4 page, a stylus that is in the box, and the largest battery TCL puts in a tablet, nothing else in this range does those three things together.
 
 Three things to keep straight before you buy. The panel is an LCD with a filter layer, so the 60Hz refresh rate is a real limit and this is not an e-ink device. There is no microSD slot, so 256GB is the ceiling. And this is a 1.67-pound device that you will mostly use on a desk, not in a hand.
 
