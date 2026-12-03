@@ -38,6 +38,12 @@ const bodyLead = typeof article.body === 'string'
 const leadImage = bodyLead ?? getLeadImage(article.slug);
 const leadImageURL = leadImage ? new URL(leadImage, Astro.site).toString() : null;
 
+// Click-to-load YouTube facade. The player script is only shipped on pages
+// that actually contain a facade, so every other review keeps zero extra
+// JavaScript and makes no request to Google.
+const hasVideoFacade =
+  typeof article.body === 'string' && article.body.includes('yt-facade');
+
 // dateModified must reflect a real edit, not the publish date repeated forever.
 // Priority: explicit frontmatter `updated` -> committed edit manifest -> publish
 // date. The manifest exists because the deploy environment has no git history,
@@ -163,6 +169,7 @@ const jsonLd = {
       <p class="meta">By <a href="/authors/">{article.data.author}</a> · {dateStr}{wasUpdated && <> · Updated {updatedStr}</>}</p>
     </header>
     <Content />
+    {hasVideoFacade && <script is:inline src="/js/video-facade.js" defer></script>}
     <RelatedReviews currentSlug={article.slug} currentCategory={article.data.category} />
     <hr />
     <p style="font-size: 0.9rem; color: var(--color-muted);">

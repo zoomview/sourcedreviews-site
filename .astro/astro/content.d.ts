@@ -344,6 +344,20 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"merach-q1s-rowing-machine-review.md": {
+	id: "merach-q1s-rowing-machine-review.md";
+  slug: "merach-q1s-rowing-machine-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"merach-under-desk-elliptical-review.md": {
+	id: "merach-under-desk-elliptical-review.md";
+  slug: "merach-under-desk-elliptical-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "resilia-aged-garlic-softgels-review.md": {
 	id: "resilia-aged-garlic-softgels-review.md";
   slug: "resilia-aged-garlic-softgels-review";

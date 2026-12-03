@@ -14,6 +14,7 @@ export default {
   "/categories/home-garden/": "2026-12-01T14:55:00+08:00",
   "/categories/kitchen/": "2026-12-01T14:55:00+08:00",
   "/categories/reviews/": "2026-12-01T12:57:15+08:00",
+  "/categories/sports-fitness/": "2026-12-01T14:55:00+08:00",
   "/categories/style/": "2026-12-01T14:55:00+08:00",
   "/categories/tech/": "2026-12-01T14:55:00+08:00",
   "/contact/": "2026-11-30T21:56:51+08:00",

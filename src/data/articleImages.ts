@@ -59,6 +59,9 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   'seed-ds-01-30-day-jar-review': 'seed-ds-01-30-day-jar',
   'seed-ds-01-60-day-refill-review': 'seed-ds-01-60-day-refill',
   'seed-ds-01-30-day-refill-review': 'seed-ds-01-30-day-refill',
+  // MERACH (2 — MR-E32 under-desk elliptical + Q1S magnetic rowing machine)
+  'merach-under-desk-elliptical-review': 'merach-under-desk-elliptical',
+  'merach-q1s-rowing-machine-review': 'merach-q1s-rowing-machine',
   // GOLDENMATE UPS (2 — tower 1000VA/800W + wall-mount 1500VA/1000W)
   'goldenmate-1000va-ups-review': 'goldenmate-1000va-ups',
   'goldenmate-1500va-wall-mount-ups-review': 'goldenmate-1500va-wall-mount-ups',

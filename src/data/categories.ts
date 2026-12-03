@@ -51,6 +51,12 @@ export const CATEGORIES: Category[] = [
       'Supplement and wellness reviews — softgels, daily nutrition packs, and refills — with every serving size and ingredient amount checked against the label.',
   },
   {
+    name: 'Sports & Fitness',
+    slug: 'sports-fitness',
+    description:
+      'Home fitness equipment — under-desk ellipticals, magnetic rowing machines and compact cardio trainers — checked against manufacturer specifications and published buyer feedback.',
+  },
+  {
     name: 'Blog',
     slug: 'blog',
     description: 'Buying guides, comparison pieces, and editorial commentary.',

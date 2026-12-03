@@ -725,6 +725,94 @@ export default {
     "height": 890,
     "width": 1500
   },
+  "/images/reviews/merach-q1s-rowing-machine/hero.jpg": {
+    "height": 1070,
+    "width": 1500
+  },
+  "/images/reviews/merach-q1s-rowing-machine/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/merach-q1s-rowing-machine/pick-1.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/merach-q1s-rowing-machine/pick-2.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/merach-q1s-rowing-machine/pick-3.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/merach-q1s-rowing-machine/pick-4.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/merach-q1s-rowing-machine/pick-5.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/merach-q1s-rowing-machine/pick-6.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/merach-q1s-rowing-machine/pick-7.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/merach-q1s-rowing-machine/pick-8.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/merach-q1s-rowing-machine/video-fizzness-shizzness.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/merach-q1s-rowing-machine/video-poppins-approved.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/merach-under-desk-elliptical/hero.jpg": {
+    "height": 1401,
+    "width": 1500
+  },
+  "/images/reviews/merach-under-desk-elliptical/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/merach-under-desk-elliptical/pick-1.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/merach-under-desk-elliptical/pick-2.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/merach-under-desk-elliptical/pick-3.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/merach-under-desk-elliptical/pick-4.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/merach-under-desk-elliptical/pick-5.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/merach-under-desk-elliptical/pick-6.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/merach-under-desk-elliptical/video-sb-reviews.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/merach-under-desk-elliptical/video-travel-to-money.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/portable-induction/hero.jpg": {
     "height": 1600,
     "width": 1600
@@ -1666,6 +1754,14 @@ export default {
     "height": 630
   },
   "/og/grownsy-easeclean-pro-bottle-washer-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/merach-q1s-rowing-machine-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/merach-under-desk-elliptical-review.png": {
     "width": 1200,
     "height": 630
   },
