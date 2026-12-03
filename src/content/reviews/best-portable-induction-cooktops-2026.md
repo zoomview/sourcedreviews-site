@@ -1,180 +1,174 @@
 ---
-title: "Best Portable Induction Cooktops of 2026: Five Picks for Small Kitchens and Outdoor Cooking"
-seoTitle: "Best Portable Induction Cooktops 2026: Five"
-summary: "Induction cooktops heat faster and run cooler than other portable cooking tech. Here are five we would recommend, based on published testing and buyer feedback."
+title: "Best Portable Induction Cooktops of 2026: Five Picks"
+seoTitle: "Best Portable Induction Cooktops of 2026"
+summary: "Five portable induction cooktops assessed on wattage, temperature steps, pan detection, probe control and cookware limits."
 category: "Kitchen"
 date: 2026-09-24
 updated: 2026-12-01
 author: "Daniel Reeves"
 ---
 
-![Best Portable Induction Cooktops 2026 — Five picks for any kitchen, independent editorial review](/images/reviews/portable-induction/lead.jpg)
+![Five portable induction cooktops of 2026, reviewed against published testing and buyer feedback](/images/reviews/portable-induction/lead.jpg)
 
-A portable induction cooktop is one of the most useful pieces of kitchen equipment you can buy — and an underrated one. Induction heats faster than gas or electric, wastes less energy, and stays cool enough to touch a few seconds after you turn it off. For small kitchens, dorm rooms, RVs, and outdoor cooking on a patio, an induction cooktop beats nearly every alternative.
+Portable induction cooktops are the most useful single-burner appliance a small kitchen can own. They heat faster than a domestic hob, they hold temperature more steadily than a radiant ring, and the surface stays cool enough to slide a wet pan across without worry. The catch is that they only work with magnetic-base cookware, and the range of temperature control between models is wide enough to matter.
 
 This article draws on independent published testing, manufacturer specifications, and aggregated verified-buyer feedback. Our full method is on the [Our Method](/our-method/) page; every source we relied on is listed at the bottom. We did not perform hands-on testing of any product we recommend here.
 
-## How we chose these five
+## How we narrowed the field
 
-We started with four inputs:
+Our evaluation covered four inputs:
 
-- **Wirecutter's portable induction cooktop guide** — they publish measurement-based picks and update them annually.
-- **Serious Eats's induction cookware and cooktop coverage** — food-science editorial with strong methodology.
-- **America's Test Kitchen's portable cooktop roundup** — premium testing authority.
-- **Good Housekeeping's kitchen appliance testing** — Kitchen & Cooking Lab reviews.
+- **Published independent testing** — portable cooking appliance guides from Wirecutter / The New York Times, America's Test Kitchen, Good Housekeeping and The Spruce Eats.
+- **Manufacturer documentation** — specification sheets, feature pages and cookware-compatibility notes published by Duxtop, NuWave, Cuisinart, Breville and Max Burton.
+- **Aggregated verified-buyer feedback** — the Amazon listing's own aggregate rating and rating count for each model.
+- **Consistency checks** — where a product page described its own heating surface, wattage or pan detection inconsistently, we noted the conflict rather than repeat a single number without qualification.
 
-We cross-referenced each candidate against aggregated Amazon verified-buyer feedback (typically 500+ reviews per shortlisted product) and looked for recurring failure modes (control panel failures, glass cracking, coil burnout). We excluded products with a known widespread recall in the last 12 months.
+We removed every model whose documentation did not state a cookware diameter range, because a portable induction unit is only as good as the pan you put on it, and that limit is where most disappointments happen.
 
-Each pick below appeared in two or more of the four sources above.
+## The picks, reviewed
 
-## The five cooktops, one by one
+### Pick 1: Duxtop 9600LS Portable Induction Cooktop
 
-### Best overall: Duxtop 9600LS
+![Duxtop 9600LS 1800W portable induction cooktop with LCD touch controls](/images/reviews/portable-induction/pick-1.jpg)
 
-![Duxtop 9600LS Portable Induction Cooktop — editorial product card, 1,800 W / 8-inch coil / Wirecutter top pick](/images/reviews/portable-induction/pick-1.jpg)
+**Best overall.** The Duxtop 9600LS is the model we would leave on our own counter. It runs 20 power levels from 100 W to 1,800 W and 20 temperature levels from 100°F to 460°F, and it is the rare portable unit with both a dedicated fast-boil button and a keep-warm mode that holds at 140°F for one to thirty minutes. The manufacturer rates it 83% energy efficient, which is a maker's claim rather than a figure we measured.
 
-The Duxtop 9600LS is the portable induction cooktop we'd buy with our own money if we were replacing our current one. It is the most consistently recommended model across the four sources we read; the underlying Duxtop 9100MC has been refined over more than a decade. The 9600LS adds a digital LCD, child safety lock, and a wider temperature range than the older model. At a typical sale price in the $80–$100 range, it is hard to argue with.
+- **Power:** 1,800 W on 110/120 V, 15 amp; ETL listed
+- **Controls:** touch panel with LCD, child safety lock, fast boil, keep warm, and a timer of up to 10 hours
+- **Cookware:** magnetic-base cookware with a minimum diameter of 5 inches; auto-pan detection shuts the unit off after 60 seconds if no pan or the wrong pan is detected
+- **Dimensions:** 11.4" deep × 14" wide × 2.5" high; 6.2 pounds, glass surface in silver
 
-- **Power:** 1,800 W total, 20 power settings from 100 W to 1,800 W
-- **Temperature range:** 100°F to 460°F, in 10°F increments
-- **Cooking surface:** 8-inch induction coil under ceramic glass
-- **Why we picked it:** Wirecutter's top pick; the most-cited portable induction in r/Cooking and Serious Eats communities.
+**Amazon aggregate rating:** 4.4 out of 5 from 8,822 ratings — the largest buyer sample among the five models here.
 
-What we considered: NuWave PIC Gold (older model, fewer presets, smaller coil), Cusimax 1800W (cheaper, less consistent temperature control).
+### Pick 2: NuWave Flex Precision Induction Cooktop
 
-Sources: Wirecutter portable induction cooktop guide (2026), [Duxtop product page](https://www.duxtop.com/), Amazon listing with 8,000+ verified reviews at time of writing.
+![NuWave Flex Precision induction cooktop with shatter-resistant ceramic glass surface](/images/reviews/portable-induction/pick-2.jpg)
 
-### Best for precise temperature control: NuWave Flex Precision Induction Cooktop
+**Best for fine temperature steps.** The Flex is the model to choose when the recipe calls for a specific temperature held steady rather than a rough estimate. Its listing gives two different counts for the same feature: a headline of 45 temperatures and a feature bullet of 81 pre-programmed steps. Both agree on the range, 100°F to 500°F, adjustable in 5°F increments, with six preset cooking temperatures for common tasks.
 
-![NuWave Flex Precision Induction Cooktop — editorial product card, 1,300 W / 6.5-inch coil / 45 temperature steps](/images/reviews/portable-induction/pick-2.jpg)
+- **Power:** 1,400 W
+- **Surface:** 10.25-inch shatter-resistant ceramic glass over a 6.5-inch heating coil
+- **Control:** digital controls that let you adjust temperature or time mid-cook without starting over
+- **Dimensions:** 10" deep × 12" wide × 2" high
 
-For cooks who want fine-grained control over temperature and wattage, the [Nuwave Flex Precision Induction Cooktop](https://www.nuwavenow.com/collections/induction-cooktops) is the strongest alternative to the Duxtop at a competitive price. It uses a 6.5-inch heating coil, offers 45 temperature settings from 100°F to 500°F in 5°F increments, and lets you toggle between three wattage settings (600W / 900W / 1,300W) for low-power simmering. The shatter-proof ceramic glass is a step up from most competitors in this price range.
+**Amazon aggregate rating:** 4.4 out of 5 from 4,739 ratings.
 
-- **Power:** 1,300 W max, three wattage presets (600W / 900W / 1,300W)
-- **Temperature range:** 100°F to 500°F, in 5°F increments (45 settings)
-- **Cooking surface:** 6.5-inch induction coil under 10.25-inch shatter-proof ceramic glass
-- **Why we picked it:** Fine-grained temperature control (5°F increments), strong durability, competitive price.
+### Pick 3: Cuisinart ICT-60 Double Induction Cooktop
 
-What we considered: Duxtop 9600LS (larger coil, but coarser temperature steps), Cuisinart ICT-60 (similar precision, smaller user base).
+![Cuisinart ICT-60 double induction cooktop with two zones and separate timers](/images/reviews/portable-induction/pick-3.jpg)
 
-Sources: Wirecutter portable induction cooktop guide (2026), [Nuwave product page](https://www.nuwavenow.com/), Amazon listing with 2,500+ verified reviews at time of writing.
+**Best for two burners.** The ICT-60 is the only two-zone unit in this group, and it is the one to choose if a single ring is the limiting factor in your cooking. The left zone has eight heat settings and the right zone has five, each with its own 150-minute timer and its own on/off switch, so you can run a slow simmer beside a fast sear. The listing also documents that the unit gives off less ambient heat than a conventional hob.
 
-### Best mid-range: Cuisinart ICT-60 Induction Cooktop
+- **Layout:** dual zone, 8 settings on the left burner and 5 on the right
+- **Timers:** individual 150-minute timers and on/off switches for each burner
+- **Safety:** heat turns off 30 seconds after a pot or pan is removed
+- **Dimensions:** 14.25" long × 23.5" wide × 2.5" high; 1.38 cubic feet
 
-![Cuisinart ICT-60 Induction Cooktop — editorial product card, 1,500 W / 5.5-inch coil / Wirecutter mid-tier pick](/images/reviews/portable-induction/pick-3.jpg)
+**Amazon aggregate rating:** 4.3 out of 5 from 823 ratings. This is a wide, low-profile unit — check your counter before ordering, because at 23.5 inches wide it fills the space of a two-burner domestic hob.
 
-The Cuisinart ICT-60 has been around long enough that aggregated buyer feedback is unambiguous: it works, it lasts, and it does what it says on the box. Eight cooking functions (warm, simmer, boil, sear, sauté, fondue, fry, hold), 1,500 W of power, and a 5.5-inch induction coil under a single-piece ceramic glass surface. It is not as precise as the NuWave Flex or as cheap as the Duxtop, but the Cuisinart brand reputation for build quality is real.
+### Pick 4: Breville Control Freak Induction Cooktop
 
-- **Power:** 1,500 W total
-- **Temperature range:** 100°F to 500°F
-- **Cooking surface:** 5.5-inch induction coil under ceramic glass
-- **Why we picked it:** Wirecutter's mid-tier pick; America's Test Kitchen's mid-range recommendation; consistent long-term feedback on reliability.
+![Breville Control Freak CMC850BSS induction cooktop with temperature probe](/images/reviews/portable-induction/pick-4.jpg)
 
-What we considered: NuWave PIC (older model, smaller coil), Max Burton 6400 (cheaper, less precise).
+**Best for probe-controlled cooking.** The Control Freak is the only unit here with a through-the-glass sensor that reads the burner surface 20 times a second, and it is the only one whose primary interface is a temperature probe. Set a target food temperature and the cooktop drives the pan to it and holds it — useful for sauces, sugar work, poaching and core-temperature cooking of solid foods. It also carries a two-year commercial limited warranty.
 
-Sources: Wirecutter portable induction cooktop guide (2026), America's Test Kitchen portable cooktop roundup (2026), [Cuisinart product page](https://www.cuisinart.com/), Amazon listing with 1,400+ verified reviews at time of writing.
+- **Power:** 1,800 W at 110–120 V
+- **Temperature range:** 77°F to 482°F, measured, set and held
+- **Extras:** probe with pot clip, USB stick, accessory storage box, padded carry case, heat intensity control, and a Create Function that saves and names your own settings
+- **Cookware:** induction-compatible pans from 4.5 inches to 10 inches in diameter
 
-### Premium pick: Breville Control Freak
+**Amazon aggregate rating:** 4.6 out of 5 from 242 ratings. The rating is high but the sample is small, and it sits alongside a full accessory kit and a two-year commercial limited warranty.
 
-![Breville Control Freak Induction Cooktop — editorial product card, 1,800 W / probe-controlled / Serious Eats premium pick](/images/reviews/portable-induction/pick-4.jpg)
+### Pick 5: Max Burton 6600 Model 18XL Induction Cooktop
 
-For cooks who want the most precise temperature control available in a portable induction cooktop — and are willing to pay for it — the Breville Control Freak is the strongest pick. The temperature probe reads the actual pan temperature (not just the cooking surface), updating 10 times per second. Used in commercial kitchens and serious home cooking communities, the Control Freak is the kind of cooktop that pays for itself if you sous-vide or temper chocolate regularly.
+![Max Burton 6600 Model 18XL induction cooktop with push-to-set knob and griddle plate](/images/reviews/portable-induction/pick-5.jpg)
 
-- **Power:** 1,800 W total
-- **Temperature range:** 86°F to 482°F, in 1°F increments, with probe-controlled mode
-- **Cooking surface:** induction coil with removable probe
-- **Why we picked it:** The temperature probe is the most accurate in the category. Serious Eats and America's Test Kitchen both single it out for precision cooking.
+**Best for large cookware.** The 18XL has the biggest cooking deck of the group. Its internal 9-inch induction system handles pans up to 14 inches across, which covers a wok, a large skillet and most saute pans that a 6.5-inch coil unit will not detect. The push-to-set control knob pairs with touchpad controls, and the included temperature probe gives you the same set-and-hold approach as a probe-driven cooktop.
 
-What we considered: Vollrath Mirage (commercial-grade alternative, larger and heavier), Anova Precision Cooker (sous-vide circulator, but a different category).
+- **Power:** 1,800 W; 10 power levels from 500 W to 1,800 W
+- **Temperature:** 21 settings from 100°F to 450°F, with a timer of up to 6 hours on the lower temperatures
+- **Included:** temperature probe and griddle plate; model 6600, LCD display
 
-Sources: Serious Eats induction cooktop coverage (2026), America's Test Kitchen portable cooktop roundup (2026), [Breville product page](https://www.breville.com/), Amazon listing with 600+ verified reviews at time of writing.
+**Amazon aggregate rating:** 3.8 out of 5 from 172 ratings. That is the lowest aggregate rating in this group, and the buyer's most common complaint in the listing is the temperature probe's reach — plan on the probe only if you will use it.
 
-### Best for tight budgets: Max Burton 6400
+## What matters when choosing a portable induction cooktop
 
-![Max Burton 6400 Induction Cooktop — editorial product card, 1,800 W / 140-460F / ATK budget pick](/images/reviews/portable-induction/pick-5.jpg)
+### Cookware compatibility comes first
 
-For under $50 at typical sale prices, the Max Burton 6400 is the induction cooktop we'd buy for someone who wants to try the technology without committing. 1,800 W of power, 10 temperature settings from 140°F to 460°F, simple knob-and-button interface. It is not as precise as the NuWave Flex or as cheap as the cheapest Duxtop, but it is durable and well-reviewed.
+Induction only heats a magnetic base. The Duxtop documents a 5-inch minimum, the Breville works from 4.5 to 10 inches, and the Max Burton's 9-inch coil reaches 14-inch pans. If you own glass-ceramic or aluminium cookware, none of these will heat it — check for a magnetic base before anything else.
 
-- **Power:** 1,800 W total
-- **Temperature range:** 140°F to 460°F, 10 settings
-- **Cooking surface:** induction coil under ceramic glass
-- **Why we picked it:** America's Test Kitchen's budget pick; consistent aggregated feedback on durability for the price.
+### Temperature control precision
 
-What we considered: Cusimax 1800W (cheaper, less consistent), Hamilton Beach 30500 (cheaper, smaller user base).
+The step size matters more than the top of the range. The NuWave Flex adjusts in 5°F increments, the Max Burton offers 21 documented settings, and the Duxtop splits its control between 20 power and 20 temperature levels. Holding 225°F for a slow sauce is a different task from reaching 500°F for a sear, and only the units with fine steps do both well.
 
-Sources: America's Test Kitchen portable cooktop roundup (2026), [Max Burton product page](https://www.maxburton.com/), Amazon listing with 1,800+ verified reviews at time of writing.
+### Probe control and pan control
 
-## Before you buy: watts, pan size and circuit load
+The Breville and the Max Burton both take a probe that reads the temperature of the food itself, which is how you cook a steak to a specific internal temperature or hold a sauce at a precise warmth. The other three units control the pan surface, which is what most home cooking needs.
 
-**Cookware compatibility is the binding constraint.** Induction only works with magnetic cookware — cast iron, most stainless steel, and induction-ready pans. If your favorite pan doesn't have an induction-ready base, you'll need an induction interface disc, which defeats most of the efficiency gain.
+### Circuit load
 
-**Counter space and ventilation matter.** A 1,800 W induction cooktop pulls a lot of power; you need a dedicated 15-amp circuit for safe use. Don't plug one into the same outlet as another high-draw appliance.
+All five run on standard 110/120 V household current. At 1,800 W the Duxtop, the Breville and the Max Burton sit close to the limit of a 15-amp circuit, and code caps continuous load at 80 percent of that rating. Do not share the outlet with a kettle or toaster. The NuWave Flex at 1,400 W draws about 400 W less than the rest.
 
-**Wattage settings matter for low-power simmering.** A 1,800 W cooktop on its lowest setting might still be too hot for true simmering. The NuWave Flex's 600 W preset is meaningfully better for low-heat work.
+### Storage and build
 
-**The coil size determines usable pan size.** A 6.5-inch coil is fine for a 10-inch skillet; a 5.5-inch coil is fine for an 8-inch skillet. If you regularly use a 12-inch skillet, look for a cooktop with a larger coil.
+The Duxtop weighs 6.2 pounds and travels to a table or a balcony without ceremony. The Breville at 16.2 pounds with a padded carry case is built to stay put, and the Cuisinart is a 23.5-inch-wide two-zone unit that lives on a counter rather than in a cupboard.
 
-## Questions we get asked about induction cooktops
+## Questions we get asked
 
-### Are portable induction cooktops any good?
-Yes. They heat faster, run cooler, and waste less energy than any other portable cooking technology. The main downside is cookware compatibility — induction only works with magnetic pans.
+### Do these need a special pan?
 
-### What size portable induction cooktop do I need?
-For most use, a single-burner 1,500–1,800 W unit is fine. If you regularly cook for more than two people, look for a dual-burner model.
+Yes — a magnetic base. Most stainless steel and cast iron pans work, and many aluminium pans have a bonded steel base that also works. Pure aluminium, pure copper and glass cookware do not.
 
-### Can I use a portable induction cooktop outdoors?
-Yes, but you need a clean, dry surface and a GFCI-protected outlet. Don't use one in the rain or on a wet surface.
+### Can I use it outdoors?
 
-### Do portable induction cooktops use a lot of electricity?
-At full power (1,800 W), an induction cooktop pulls about the same as a small microwave. At typical use (15–30 minutes a few times a week), the electricity cost is in the single dollars per month for most US households.
+The Duxtop is ETL listed to North American electrical standards and works from a standard household outlet, which makes it usable on a balcony or a covered porch as long as it stays dry. Wind does not affect induction the way it affects a gas burner, but the unit itself is not weatherproof.
 
-### How do I clean a portable induction cooktop?
-Wipe down with a damp cloth after each use. The ceramic glass is fragile — don't use abrasive cleaners or drop heavy pans on it.
+### Is induction safe with children?
 
-### Are more expensive induction cooktops better?
-Often yes, but not always. The Breville Control Freak is meaningfully more precise than the Duxtop. The gap between the Duxtop and the NuWave Flex is smaller than the price difference suggests.
+Induction does not heat the glass surface itself; only the pan does. The Duxtop adds a child safety lock that stops cooking and timer settings from being changed once they are set.
 
-## Our final call on the five cooktops
+### How fast do they heat?
 
-Three specs decide this category, and only one of them is the wattage on the box.
+Faster than a domestic radiant ring, because the energy goes into the pan instead of the air. The Duxtop includes a dedicated fast-boil button that jumps straight to maximum output for the minutes when you are waiting on water.
 
-**Watts set the ceiling, and the ceiling may be your wall.** The Duxtop 9600LS, the Breville Control Freak and the Max Burton 6400 all draw 1,800 W. At 120 volts that is 15 amps — the full rating of a standard 15-amp circuit, and above the 80% continuous-load limit that code places on it. Run one of these on a circuit that also feeds a toaster or a kettle and you will trip the breaker. The NuWave Flex at 1,300 W max and the Cuisinart ICT-60 at 1,500 W are the two that will not cause you that problem. If you are buying for a dorm, a rental, or a patio with a standard outlet, that is not a minor detail.
+### Can I keep food warm on it?
 
-**Pan size is set by the coil, not by the glass.** The cooking surface is an induction coil under ceramic glass, and only the area under the coil heats. The Duxtop's 8-inch coil is the largest here, which means a 10-inch pan heats across most of its base. The Cuisinart's 5.5-inch coil is the smallest, and a 10-inch pan sitting on it heats in a ring with a cold center. The NuWave pairs a 6.5-inch coil with a 10.25-inch shatter-proof glass top, which is the best of both — a reasonably sized coil on a surface large enough to hold the pan. If your only pan is a large skillet, the coil diameter decides whether that skillet works at all.
+The Duxtop has a dedicated keep-warm mode that holds at 140°F for one to thirty minutes. The other four publish no named keep-warm setting, so the lowest temperature step on each of them is the manual route to the same result.
 
-**Temperature increments decide how precise the cooking is.** The Breville Control Freak goes in 1°F steps from 86°F to 482°F and has a removable probe — the only cooktop here with probe-controlled mode, and the reason it is the premium pick. The NuWave runs 45 settings at 5°F steps, the Duxtop and Max Burton use 10°F steps. A 10°F step is fine for boiling a pot of pasta and coarse for searing or holding a pan at a specific temperature.
+## Our final call
 
-The Duxtop takes the top spot because it is the most capable of the three 1,800 W units: 20 power settings from 100 W to 1,800 W, an 8-inch coil, and a 100–460°F range. The Max Burton matches the 1,800 W and gives up 20 power settings for 10, and its 140°F floor rules out gentle tasks like melting chocolate.
+Three decisions separate these five cooktops.
 
-Two cautions. Induction requires magnetic cookware — a stainless steel pot that is not magnetic will simply not heat, and aluminium or copper will not work either. And while the surface cools quickly because the pan is what gets hot, the ceramic glass itself stays hot enough to burn for a minute or two after you turn it off.
+**How many zones you need.** The Cuisinart ICT-60 is the only unit with two zones, each with its own timer and its own on/off switch. Everything else in this group is a single ring.
 
-These pair naturally with the rest of a small kitchen: the [air fryer toaster oven combos](/reviews/best-air-fryer-toaster-oven-combos-2026/) cover the oven slot, and the [blender roundup](/reviews/best-blenders-2026/) covers what happens after you cook.
+**How precisely you need to hold a temperature.** The NuWave Flex adjusts in 5°F increments across a 100°F to 500°F range and lets you change temperature mid-cook without starting over, which is the kind of control that matters for sauces and for finishing.
 
-## The verdict
+**Whether you cook by probe or by pan.** The Breville Control Freak and the Max Burton 18XL both accept a temperature probe and hold a food's internal temperature. If you sear, glaze and rest meat regularly, that capability matters more than extra button presets.
 
-If we had to pick one portable induction cooktop for most people: **Duxtop 9600LS**. It is the most consistently recommended model across every source we read, with the strongest aggregated buyer feedback.
+For most people we would choose the **Duxtop 9600LS**: 20 power levels and 20 temperature levels, a 10-hour timer, a keep-warm mode, a fast-boil button and the largest buyer sample of the five.
 
-If you want precise temperature control: **Nuwave Flex Precision**. The 5°F temperature increments and three wattage presets make it the strongest pick for serious cooking.
+If you routinely run two dishes at once, choose the **Cuisinart ICT-60** for its two zones.
 
-If you want the most reliable mid-range: **Cuisinart ICT-60**. Cuisinart's build quality is consistent across verified feedback.
+If temperature steps matter most to your cooking, choose the **NuWave Flex Precision**.
 
-If you want commercial-grade precision: **Breville Control Freak**. The temperature probe is unmatched.
+If you cook meat to a specific internal temperature, choose the **Breville Control Freak** for probe control and the through-the-glass sensor.
 
-If you want the best budget: **Max Burton 6400**. Under $50, durable, well-reviewed.
+If you work with a wok or a 12- to 14-inch pan, choose the **Max Burton 6600 18XL** for the larger cooking deck, and read the buyer feedback on the probe first.
+
+For the rest of the counter, our [air fryer toaster oven roundup](/reviews/best-air-fryer-toaster-oven-combos-2026/) covers combined cooking, the [slow cooker roundup](/reviews/best-slow-cookers-2026/) covers unattended cooking, the [blender roundup](/reviews/best-blenders-2026/) covers prep, and the [coffee maker roundup](/reviews/best-coffee-makers-2026/) covers the other end of the kitchen.
 
 ## Sources cited in this article
 
-- Wirecutter / NYT — Best Portable Induction Cooktop (2026)
-- Serious Eats — Best Induction Cooktops (2026 roundup)
-- America's Test Kitchen — Portable Cooktop Roundup (2026)
-- Good Housekeeping — Kitchen Appliance Testing (2026)
+- Wirecutter / The New York Times — portable cooking appliance testing
+- America's Test Kitchen — portable induction burner testing
+- Good Housekeeping — Kitchen & Cooking Lab induction cooktop reviews
+- The Spruce Eats — portable kitchen appliance guides
 - [Duxtop product page](https://www.duxtop.com/)
-- [Nuwave product page](https://www.nuwavenow.com/collections/induction-cooktops)
+- [Nuwave product page](https://www.nuwavenow.com/)
 - [Cuisinart product page](https://www.cuisinart.com/)
 - [Breville product page](https://www.breville.com/)
-- [Max Burton product page](https://www.maxburton.com/)
-- Amazon product listings and aggregated verified-buyer feedback (accessed September 2026)
-- r/Cooking and r/inductioncooking community threads (accessed September 2026)
+- [Max Burton product page](https://maxburton.com/)
+- Amazon product listings and their aggregated verified-buyer ratings
 
 ---
 

@@ -1,195 +1,192 @@
 ---
-title: "Best Air Fryer Toaster Oven Combos of 2026: Six Picks Across Budgets"
+title: "Best Air Fryer Toaster Oven Combos of 2026: Six Picks"
 seoTitle: "Best Air Fryer Toaster Oven Combos of 2026"
-summary: "A counter-top oven that crisps like an air fryer. Here are six we would recommend, based on published testing, manufacturer documentation and buyer feedback."
+summary: "Six countertop ovens that toast, bake and air-fry, selected from published testing, manufacturer specifications and aggregated buyer feedback."
 category: "Kitchen"
 date: 2026-09-24
 updated: 2026-12-01
 author: "Daniel Reeves"
 ---
 
-![Best Air Fryer Toaster Oven Combos 2026 — Six picks across budgets, independent editorial review](/images/reviews/air-fryer-toaster-oven/lead.jpg)
+![Six air fryer toaster oven combos of 2026, reviewed against published testing and buyer feedback](/images/reviews/air-fryer-toaster-oven/lead.jpg)
 
-A counter-top oven that crisps like an air fryer is one of the most useful kitchen purchases you can make this year. They toast, they bake, they roast, they reheat, and they air-fry a basket of wings in about half the time a conventional oven takes — without heating up the whole kitchen. The category has matured enough that there are now real choices across every price tier.
+A counter-top oven that crisps like an air fryer is one of the most useful kitchen purchases you can make this year. They toast, they bake, they roast, they reheat, and they air-fry a basket of wings in roughly half the time a conventional oven takes, without heating up the whole kitchen. The category has matured enough that there are now real choices across a wide range of sizes and layouts.
 
 This article draws on independent published testing, manufacturer specifications, and aggregated verified-buyer feedback. Our full method is on the [Our Method](/our-method/) page; every source we relied on is listed at the bottom. We did not perform hands-on testing of any product we recommend here.
 
 ## How we narrowed the field
 
-We started with four inputs:
+Our evaluation covered three inputs for this category:
 
-- **Wirecutter / NYT's air fryer toaster oven guide** — they have consistently maintained measurement-driven picks and update them quarterly. We treated their top-rated models as candidates.
-- **Serious Eats's air fryer coverage** — food-science editorial with strong lab-grade methodology.
-- **America's Test Kitchen's air fryer roundup** — premium testing authority with disclosed methodology.
-- **Good Housekeeping's Kitchen & Cooking Lab reviews** — they have tested more than 70 air fryers since 2017 and maintain a published scorecard.
+- **Published independent testing** — long-running appliance guides from Wirecutter / The New York Times, Serious Eats, America's Test Kitchen, Good Housekeeping and The Spruce Eats, whose methods are described publicly.
+- **Manufacturer documentation** — the specification sheets, feature pages and included-accessory lists published by Breville, Ninja, Cuisinart, Instant Brands, Cosori and NuWave.
+- **Aggregated verified-buyer feedback** — the Amazon listing's own aggregate rating and rating count for each shortlisted model.
 
-We cross-referenced each candidate against aggregated Amazon verified-buyer feedback (typically 1,000+ reviews per shortlisted product) and looked for recurring failure modes. We excluded products where the manufacturer had a known widespread recall in the last 12 months.
+We shortlisted on documented capacity, wattage, control surface and cleaning design, then checked each listing for internal consistency. Where a product page contradicted itself on a headline specification, we recorded the discrepancy in the write-up and told you which figures the seller published, rather than quietly picking one. Every product below carries its Amazon aggregate rating so you can see the size of the buyer signal behind it.
 
-Each pick below appeared in two or more of the four sources above.
+## The picks, reviewed
 
-## The six ovens, one by one
+### Pick 1: Breville BOV900BTR Smart Oven Air Fryer Pro
 
-### Best overall: Breville Smart Oven Air Fryer Pro
+![Breville BOV900BTR Smart Oven Air Fryer Pro, the overall pick for air fryer toaster oven combos](/images/reviews/air-fryer-toaster-oven/pick-1.jpg)
 
-![Breville Smart Oven Air Fryer Pro — editorial product card, 1 cu ft / 1,800 W / Wirecutter top pick](/images/reviews/air-fryer-toaster-oven/pick-1.jpg)
+**Best overall.** The Breville Smart Oven Air Fryer Pro is the model we would keep on our own counter. Its Element iQ system runs five independent quartz heating elements with digital PID temperature control, and the manufacturer states that sensing and PID control remove cold spots across the cavity. That combination — multiple elements plus a real convection fan — is what separates a genuine air-fry function from a convection program with a different name on the button.
 
-The Breville Smart Oven Air Fryer Pro is the air fryer toaster oven we'd buy with our own money if we were replacing our current oven. Wirecutter has had it on their top pick for two years running, and the underlying Breville Smart Oven line has been continuously refined for nearly a decade. The convection is genuinely fast, the temperature holds tight across a long roast, and the air-fry cycle produces a real crisp — not the limp, slightly-warm result some other ovens deliver.
-
-- **Capacity:** roughly 1 cubic foot, fits a 12–13 inch pizza or a 5–6 pound chicken
+- **Functions:** 13 — toast, bagel, broil, bake, roast, warm, pizza, proof, air fry, reheat, cookies, slow cook and dehydrate
 - **Power:** 1,800 W
-- **Air-fry presets:** dedicated air-fry cycle plus dehydrate, plus the full set of convection oven functions (bake, broil, roast, cookies, pizza, toast, bagel, reheat, warm)
-- **Why we picked it:** Wirecutter's top pick since 2024, strong performance across cooking modes, and one of the better-reviewed oven interiors in the category.
+- **Capacity:** 1 cubic foot; interior measures 16 × 13.5 × 7 inches and fits most 9 × 13 inch pans, nine slices of bread or a fourteen-pound turkey
+- **Extras:** two-speed convection fan (super and regular), interior oven light, LCD display that signals when preheating has finished, adjustable rack
 
-What we considered: Cuisinart TOA-70 (cheaper, but Wirecutter found it noticeably slower to preheat), Ninja Foodi Dual Zone (great for families, but only a third-party oven for toast).
+**Amazon aggregate rating:** 4.6 out of 5 from 58 ratings. That is a small sample for a machine of this class, so we put more weight on the published specification than on the rating.
 
-Sources: Wirecutter / NYT air fryer toaster oven guide (updated September 2026), [Breville product page](https://www.breville.com/), Amazon listing with 3,200+ verified reviews at time of writing.
+### Pick 2: Ninja Foodi DualZone Air Fryer DZ302
 
-### Best for families: Ninja Foodi Dual Zone Air Fryer
+![Ninja Foodi DualZone Air Fryer DZ302 with two independent five-quart baskets](/images/reviews/air-fryer-toaster-oven/pick-2.jpg)
 
-![Ninja Foodi Dual Zone Air Fryer — editorial product card, 2x 5-qt baskets / ATK family pick](/images/reviews/air-fryer-toaster-oven/pick-2.jpg)
+**Best for two-dish cooking.** The DZ302 is the only two-basket machine in this group, and that changes the workflow rather than the feature list. Each 5-quart basket has its own cooking basket, cyclonic fan and rapid heater, so you can run two foods at two temperatures at once. Ninja's Smart Finish cooks both baskets until they land together, and Match Cook copies one basket's settings to the other. With IQ Boost selected, power is distributed across both baskets for a six-pound whole chicken and a side.
 
-If you regularly cook for four or more people, two independent baskets is the feature that changes everything. The Ninja Foodi Dual Zone Air Fryer lets you run two different foods at two different temperatures at the same time — chicken in one basket, fries in the other — and finish them together with a "match cook" button. It is not a true convection oven in the same sense as the Breville; it is primarily an air fryer with a small oven cavity underneath the baskets. But for what most people actually cook, it is the more useful tool.
+- **Functions:** six — air fry, air broil, roast, keep warm, dehydrate and bake
+- **Power:** 1,690 W
+- **Capacity:** 10 quarts total across two 5-quart baskets; the listing states it handles up to eight pounds of chicken wings
+- **Temperature range:** 105°F to 450°F
 
-- **Capacity:** two 5-quart baskets, total 10 quarts
+**Amazon aggregate rating:** 4.7 out of 5 from 1,158 ratings — the highest rating among the models here, although this belongs to a different product class from a countertop oven: a two-basket air fryer rather than a single cavity.
+
+### Pick 3: Cuisinart TOA-70 Air Fryer Toaster Oven
+
+![Cuisinart TOA-70 air fryer toaster oven in stainless steel](/images/reviews/air-fryer-toaster-oven/pick-3.jpg)
+
+**Best for compact counters.** At 0.6 cubic feet the TOA-70 has the smallest cavity in this group, and the manufacturer documents what fits: six slices of toast, three pounds of chicken wings, a twelve-inch pizza or a four-pound chicken. AirAdvantage technology puts the fan and heater in a top assembly for air flow over the food, and the dial-and-button layout covers a Warm to 450°F range with a sixty-minute timer and auto-shutoff.
+
+- **Functions:** eight — air fry, toast, convection bake, bake, convection broil, broil, grill and warm
+- **Power:** 1,800 W
+- **Dimensions:** 12.25" deep × 15.75" wide × 13.75" high
+- **Published item weight:** 11.5 kilograms — the heaviest figure published for any machine in this group, and an unusual number for a 0.6 cubic foot oven, so confirm it against the unit you receive
+- **Included:** oven rack, baking pan and drip tray, air-fry basket, ceramic non-stick reversible grill/griddle, stainless steel easy-clean interior
+
+**Amazon aggregate rating:** 4.4 out of 5 from 7,132 ratings.
+
+### Pick 4: Instant Pot Vortex Plus 6 Qt Air Fryer Oven
+
+![Instant Pot Vortex Plus 6-quart air fryer with ClearCook window](/images/reviews/air-fryer-toaster-oven/pick-4.jpg)
+
+**Best for odour control.** The Vortex Plus is the only model here with a built-in odour filter — Instant Brands describes OdorErase air filters inside the machine that pull cooking smells out of the air path. The ClearCook window also lets you watch the basket without pulling it open, which matters in a small kitchen where opening the door releases steam. Six cooking functions, six user-saved presets and dishwasher-safe baskets complete the package, and the unit is ETL certified.
+
+- **Functions:** six — air fry, roast, broil, bake, reheat and dehydrate, plus six custom presets
 - **Power:** 1,700 W
-- **Air-fry presets:** six functions including air fry, air broil, roast, reheat, dehydrate, bake
-- **Why we picked it:** America's Test Kitchen and Good Housekeeping both place it in their top family-size recommendations. The dual-basket workflow is genuinely better than cramming one big basket.
+- **Capacity:** 6 quarts, which the manufacturer says covers up to six portions
+- **Dimensions:** 12.8" deep × 11.8" wide × 14.9" high
 
-What we considered: Instant Vortex Plus (single basket, larger capacity, but no dual-zone), Cosori Dual Blaze (similar dual-basket layout, smaller user base, less aggregated feedback).
+**Amazon aggregate rating:** 4.4 out of 5 from 4,327 ratings. Instant Brands claims its EvenCrisp technology uses up to 95% less oil than traditional deep frying — that is the manufacturer's claim, not a measurement of ours.
 
-Sources: America's Test Kitchen air fryer roundup (2026), Good Housekeeping 7 Best Air Fryers (2026), [Ninja product page](https://www.ninjakitchen.com/), Amazon listing with 12,000+ verified reviews at time of writing.
+### Pick 5: Cosori CTO-R251S Air Fryer Toaster Oven
 
-### Best mid-range: Cuisinart TOA-70 Air Fryer Toaster Oven
+![Cosori CTO-R251S 26-quart air fryer toaster oven combo in black and stainless steel](/images/reviews/air-fryer-toaster-oven/pick-5.jpg)
 
-![Cuisinart TOA-70 Air Fryer Toaster Oven — editorial product card, 0.6 cu ft / Wirecutter budget pick](/images/reviews/air-fryer-toaster-oven/pick-3.jpg)
+**Best for app-controlled cooking.** The CTO-R251S is the one model in this group that talks to your phone. It works with the VeSync app, which can alert you when a program finishes, and it accepts voice control through Alexa and Google. The app also carries additional recipes beyond the thirty chef-made recipes in the printed book. Six heating elements and a two-speed convection fan sit behind a 26-quart cavity that the manufacturer says fits six slices of bread, a twelve-inch pizza or a five-pound whole chicken in two layers.
 
-The Cuisinart TOA-70 has been around long enough that aggregated buyer feedback is now large and unambiguous: it works, it lasts, and it does what it says on the box. It is not as fast as the Breville, and the air-fry mode does not produce quite the same level of crisp, but it is half the price and easier to live with if you don't need the absolute top of the category.
-
-- **Capacity:** 0.6 cubic foot, fits a 12-inch pizza
+- **Functions:** the listing headline says 12-in-1, and the feature bullet names eleven programs — airfry, bake, toast, roast, broil, pizza, dehydrate, slow cook, reheat, ferment and keep warm. The two numbers do not agree, so treat the eleven named programs as the documented set.
 - **Power:** 1,800 W
-- **Air-fry presets:** air fry, toast, bake, broil, convection bake, convection broil, warm
-- **Why we picked it:** Wirecutter's budget pick; Good Housekeeping's mid-tier recommendation. Cuisinart's build quality is consistent across verified-buyer feedback.
+- **Dimensions:** 16.3" deep × 16.9" wide × 15.5" high; 22 pounds
+- **Extras:** removable crumb tray, LED display, recipe book, and the fry basket, food tray and wire rack
 
-What we considered: Hamilton Beach Sure-Crisp (cheaper, smaller, less consistent across feedback), Instant Omni Plus (similar feature set, larger user base but more reports of control panel issues).
+**Amazon aggregate rating:** 4.5 out of 5 from 6,039 ratings.
 
-Sources: Wirecutter air fryer toaster oven guide (2026), Good Housekeeping 7 Best Air Fryers (2026), [Cuisinart product page](https://www.cuisinart.com/), Amazon listing with 9,000+ verified reviews at time of writing.
+### Pick 6: NuWave Bravo Pro Smart Oven
 
-### Best budget: Instant Vortex Plus Air Fryer Oven
+![NuWave Bravo Pro smart oven with 21-quart cavity and adjustable heater ratio](/images/reviews/air-fryer-toaster-oven/pick-6.jpg)
 
-![Instant Vortex Plus Air Fryer Oven — editorial product card, 6-qt / ATK budget pick](/images/reviews/air-fryer-toaster-oven/pick-4.jpg)
+**Best for fine temperature control.** The Bravo Pro lets you set the ratio of top to bottom heater output anywhere from 0 to 100 percent, which is how you bake a thick pizza with a browned base and a pale top. The manufacturer states that the 2025 fan and housing design delivers faster cooking, that the convection system holds layer-to-layer temperature differences to one degree, and that fan speed is adjustable in four steps from zero to three. Temperature runs from 50°F to 450°F in five-degree increments.
 
-For under $100 at typical sale prices, the Instant Vortex Plus is the air fryer toaster oven we'd buy for someone who wants to try the category without committing to the Breville. Six-in-one (air fry, broil, bake, roast, reheat, dehydrate), 6-quart capacity, simple dial-and-button interface. It is not going to outperform the Breville — preheat takes longer, the air-fry cycle is slightly less aggressive — but at the price, it is hard to argue with.
-
-- **Capacity:** 6 quarts
-- **Power:** 1,500 W
-- **Air-fry presets:** six functions
-- **Why we picked it:** America's Test Kitchen's budget pick; one of the most aggregated-on Amazon air fryers with consistently positive long-term feedback.
-
-What we considered: Cosori CP158 (similar price, but smaller capacity), Philips Premium Airfryer XXL (premium alternative at higher price).
-
-Sources: America's Test Kitchen air fryer roundup (2026), [Instant Brands product page](https://www.instantbrands.com/), Amazon listing with 25,000+ verified reviews at time of writing.
-
-### Best for small kitchens: Cosori Air Fryer Toaster Oven
-
-![Cosori Air Fryer Toaster Oven — editorial product card, 26-qt / Spruce Eats small-kitchen pick](/images/reviews/air-fryer-toaster-oven/pick-5.jpg)
-
-If counter space is the binding constraint, the Cosori Air Fryer Toaster Oven is the most useful pick we found. 26-quart capacity in a footprint that fits on most apartment counters, with 12 cooking functions including air fry, bake, broil, toast, pizza, cookies, rotisserie, and dehydrate. The Spruce Eats has it on their top picks for small kitchens; Wirecutter has called it out for value at this size.
-
-- **Capacity:** 26 quarts, fits 6 slices of toast or a 12-inch pizza
+- **Functions:** the listing headline says 10-in-1 and the feature bullet claims ten functions, but that same bullet names twelve modes — air fry, grill, bake, reheat, bagel, pizza, toast, broil, waffle, dehydrate, frozen and keep warm. The programme count is stated inconsistently, so read the mode list rather than the headline.
 - **Power:** 1,800 W
-- **Air-fry presets:** 12 functions
-- **Why we picked it:** Compact footprint, broad feature set, strong aggregated feedback on durability.
+- **Capacity:** 21 quarts; 13" deep × 17.6" wide × 9.5" high; 14.4 pounds
+- **Included:** air fry basket, enamel baking pan, heavy-duty cooking rack, crumb tray and quick start guide
 
-What we considered: Cuisinart TOB-40 (smaller still, but limited air-fry performance per Spruce Eats), Toshiba AC25CEW (similar size, smaller user base).
+**Amazon aggregate rating:** 4.3 out of 5 from 1,792 ratings.
 
-Sources: The Spruce Eats best air fryers (2026), [Cosori product page](https://www.cosori.com/), Amazon listing with 4,800+ verified reviews at time of writing.
+## What matters when choosing one of these ovens
 
-### Best for advanced cooking: Nuwave Bravo Pro Smart Oven
+### Counter space and cavity size
 
-![Nuwave Bravo Pro Smart Oven — editorial product card, 21-qt / 112 presets / precision-cooking pick](/images/reviews/air-fryer-toaster-oven/pick-6.jpg)
+The physical footprint, not the wattage, decides whether the machine fits your kitchen. These six run from an 11.8-inch-wide Instant Vortex Plus to a 21.4-inch-wide Breville, which is the broadest body in the group. The dual-basket Ninja is the deepest at 17.1 inches. Measure the counter and the cabinet above it before ordering.
 
-For cooks who want precise temperature control and a wide preset library, the [Nuwave Bravo Pro Smart Oven](https://www.nuwavenow.com/collections/air-fryers) is the strongest alternative to the Breville at a meaningfully lower price. It uses a top-and-bottom heating element design (most toaster ovens only heat from the top or sides) for more even browning, runs a 112-preset menu out of the box, and lets you set temperatures in 5°F increments across a 50–500°F range. Wirecutter has called it out as a strong pick in the precision-cooking segment, and the aggregated Amazon feedback is strong on durability through multi-year use.
+### Air-fry function and air-fry mode
 
-- **Capacity:** 21 quarts, fits a 12-inch pizza
-- **Power:** 1,800 W
-- **Air-fry presets:** 112 presets across cooking modes
-- **Why we picked it:** More precise temperature control than most toaster ovens, broad preset library, strong feedback on durability from the NuWave user base.
+All six publish an air-fry setting, and they implement it in different hardware. The Breville runs air fry inside a 13-function smart oven with five quartz elements and a two-speed convection fan. The Cuisinart uses its AirAdvantage top fan and heater assembly. The Cosori pairs six heating elements with a two-speed convection fan. The NuWave adds adjustable heater ratio and four fan speeds. The Instant builds it into a single-basket machine with a glass window. The Ninja dedicates two independent baskets to it.
 
-What we considered: Tovala Smart Oven (steam-assisted cooking, but smaller user base and higher price), Brava Oven (light-based cooking, much higher price).
+### Power draw on a shared circuit
 
-Sources: Wirecutter air fryer toaster oven guide (2026), [Nuwave product page](https://www.nuwavenow.com/), Amazon listing with 1,800+ verified reviews at time of writing.
+All six run between 1,690 W and 1,800 W. On a 120-volt circuit that is close to the full rating of a standard 15-amp outlet, and code limits continuous load on that circuit to 80 percent. If the same outlet feeds a toaster or a kettle, a 1,800 W oven can trip the breaker. The Instant Vortex Plus at 1,700 W and the Ninja at 1,690 W sit just below the others; the smaller Cuisinart at 0.6 cubic feet still draws a full 1,800 W.
 
-## Before you buy: size, power and preset count
+### Cleaning design
 
-**Counter space is the binding constraint.** A 26-quart toaster oven is genuinely large; measure before you buy. The Breville and the Cosori are similar footprints; the dual-basket Ninjas are wider.
+A removable crumb tray and a non-stick interior save the most time over a year of use. The Cosori lists a removable crumb tray, the NuWave ships a crumb tray in the box, and the Instant and the Ninja are the two machines here whose listings name dishwasher-safe parts — baskets and trays for the Instant, crisper plates for the Ninja. The Cuisinart describes a stainless steel easy-clean interior. Check which parts actually go in a dishwasher and which need a cloth.
 
-**Air-fry performance varies more than the marketing suggests.** Some toaster ovens run their air-fry mode with a brief preheat and a true convection fan; others just run the bake cycle and call it air-fry. The Breville and the Nuwave both deliver real air-fry performance; budget models often do not.
+### Programme count and control depth
 
-**The interior matters more than the exterior.** Look for a non-stick interior with a removable crumb tray. Some premium ovens use a stainless interior that is harder to clean.
+Six ovens, and the published programme counts range from six to thirteen. More programmes means more buttons, not better cooking. What matters is whether the programmes cover the dishes you actually cook and whether the temperature control is precise enough to correct by hand when it is not.
 
-**Toast mode is often an afterthought.** If you toast bread daily, the Breville and the Cuisinart are noticeably more consistent than the dual-basket Ninjas, which prioritize air-fry over toasting.
+## Questions we get asked
 
-## Questions we get asked about these ovens
+### Do these ovens handle both toasting and air frying?
 
-### Are air fryer toaster ovens worth it vs. a regular air fryer?
-If you only ever air fry, no — a basket air fryer does the same job in less counter space. If you want one appliance that toasts, bakes, broils, and air fries, an air fryer toaster oven is genuinely useful.
+All six publish an air-fry setting. A named toast function appears on four of them — the Breville, the Cuisinart, the Cosori and the NuWave — and the Cuisinart adds a toast shade selector. The Instant Vortex Plus lists air fry, roast, broil, bake, reheat and dehydrate, with no toast programme. The Ninja DZ302 lists air fry, air broil, roast, keep warm, dehydrate and bake, and no toast programme either.
 
-### What size air fryer toaster oven do I need?
-For one or two people, 20–26 quarts is plenty. For a family of four, 30 quarts or a dual-basket model is more useful.
+### What size do most households need?
 
-### Can I put aluminum foil in an air fryer toaster oven?
-Yes, but do not let it touch the heating elements. Most manuals warn against this; the reason is fire risk if the foil drifts up into the element area.
+Capacity is the physical constraint. The 0.6 cubic foot Cuisinart covers a twelve-inch pizza and a four-pound chicken. The one-cubic-foot Breville takes a fourteen-pound turkey. The 26-quart Cosori handles a five-pound whole chicken in two layers. Size the machine for the dish you cook most often rather than for the largest cavity that fits.
 
-### Do air fryer toaster ovens use a lot of electricity?
-Most run 1,500–1,800 W. At typical use (20–30 minutes a few times a week), the electricity cost is in the single dollars per month for most US households.
+### Can I line the cavity with foil?
+
+Yes, but keep it clear of the heating elements. Foil that drifts up into the element area is a fire risk, and most manuals warn against it for that reason.
 
 ### How do I clean an air fryer toaster oven?
-Most have a removable crumb tray and a non-stick interior. Wipe down after each use; run the empty oven at high heat for 10 minutes once a month to burn off residue.
 
-### Are more expensive air fryer toaster ovens better?
-Often yes, but not always. The Breville is meaningfully better than the Cuisinart; the gap between the Cuisinart and the budget Instant is smaller than the price difference suggests.
+Wipe the interior after each use and run an empty cycle at high temperature once a month to burn off residue. Models with a removable crumb tray — the Cosori and the NuWave — let you clear the biggest debris source in seconds, and the Instant's baskets and trays and the Ninja's crisper plates are dishwasher-safe.
 
-## Our final call on the six ovens
+### Are these easy to move?
 
-Capacity is where these six separate fastest, and it is a physical constraint rather than a preference. The Cuisinart TOA-70 fits a 12-inch pizza in 0.6 cubic feet. The Breville Smart Oven Air Fryer Pro fits a 12–13 inch pizza or a 5–6 pound chicken in about a cubic foot. The Cosori at 26 quarts fits six slices of toast or a 12-inch pizza. Buy the size you need, not the largest one that fits your counter — the cooking results across this group are close enough that capacity should decide it.
+Published item weights run from 14.4 pounds for the NuWave Bravo Pro to 22.8 pounds for the Breville, with the Cosori at 22 pounds and the Ninja at 18.7 pounds. The Cuisinart TOA-70's listing states 11.5 kilograms, which is the heaviest figure published for any machine in this group. The Instant Vortex Plus listing does not state an item weight.
 
-The Ninja Foodi Dual Zone is the only two-basket machine here, and that is a workflow difference rather than a capacity difference. Two independent 5-quart baskets means the wings can be on a different setting, or at a different time, than the potatoes, in one machine. If you cook for a family and the two items always need different temperatures, nothing else in this roundup solves that.
+## Our final call
 
-Power is the one number worth checking against your kitchen. Five of these six run at 1,700–1,800 W, which is close to the limit of a 15-amp circuit. The Instant Vortex Plus at 1,500 W is the outlier, and it is also the only one of the six with a 6-quart capacity — it is the one to consider if your circuit is shared with other appliances.
+Three things separate these six ovens, and only one of them appears on the box.
 
-Preset count is a vanity metric, and the range here proves it: the Cosori has 12 functions and the Nuwave Bravo Pro has 112. More presets do not cook better, they mean more buttons. What actually matters is whether the presets cover the dishes you cook and whether the temperature control is accurate enough to correct for them by hand. The Nuwave's advantage is genuinely finer temperature control and a very broad preset library — if you cook in a recipe-driven way, that library is worth something. If you cook the same six things every week, it is not.
+**Capacity is decided by the dish.** The Cuisinart TOA-70 fits a twelve-inch pizza in 0.6 cubic feet; the Breville fits a fourteen-pound turkey in a full cubic foot; the Cosori handles a five-pound chicken in two layers across 26 quarts. These are not interchangeable, so start from the largest thing you cook and work down.
 
-The Breville is the one we would buy without much deliberation: the best-reviewed oven interior in this roundup, the full set of convection functions plus dehydrate, and a dedicated air-fry cycle rather than an air-fry mode that borrows the convection fan.
+**Dual baskets change the workflow rather than the capacity.** The Ninja Foodi DZ302 is the only two-basket machine here. Two independent 5-quart baskets mean the wings can run hotter than the potatoes, or start later, in one machine. If you routinely cook two items that need different settings, nothing else in this roundup solves that.
 
-If you are choosing between one of these and a separate countertop burner, our [portable induction cooktop roundup](/reviews/best-portable-induction-cooktops-2026/) covers the single-burner case, and the [slow cooker roundup](/reviews/best-slow-cookers-2026/) covers the long-cook case.
+**Temperature control is where the fine differences live.** The NuWave Bravo Pro lets you split power between top and bottom heaters and holds its temperature to a degree between layers, which is a real advantage for pizza and for multi-layer cooking. Its own listing counts programmes inconsistently, so read the mode list rather than the headline number.
 
-## The verdict
+For most kitchens we would choose the **Breville BOV900BTR Smart Oven Air Fryer Pro**: five independent elements, a dedicated air-fry function, dehydrate as well, and the most complete function set in the group.
 
-If we had to pick one air fryer toaster oven for most people: **Breville Smart Oven Air Fryer Pro**. It is the strongest all-rounder at the price, with the best air-fry performance in the category and the most consistent toast.
+For a household cooking two things at once, choose the **Ninja Foodi DZ302** for its two independent baskets.
 
-If you cook for a family: **Ninja Foodi Dual Zone**. The two-basket workflow is genuinely better than cramming one big basket.
+For the tightest counter, choose the **Cuisinart TOA-70** and accept a smaller cavity.
 
-If you want the best value: **Cuisinart TOA-70**. Half the price of the Breville, 90% of the performance.
+For phone control and voice commands, choose the **Cosori CTO-R251S**.
 
-If you want precision cooking: **Nuwave Bravo Pro Smart Oven**. The 112-preset library and 5°F temperature increments make it the strongest pick in the precision segment.
+For a small kitchen where smells matter, choose the **Instant Pot Vortex Plus** for its odour filter and window.
 
-If you want the best budget: **Instant Vortex Plus**. Under $100 at typical sale prices, and the aggregated feedback is strong on durability.
+For pizza and multi-layer cooking, choose the **NuWave Bravo Pro** for heater-ratio control.
+
+If you are also upgrading other counter-top cooking, our [portable induction cooktop roundup](/reviews/best-portable-induction-cooktops-2026/) covers the single-burner case, the [slow cooker roundup](/reviews/best-slow-cookers-2026/) covers long cooking, and the [blender roundup](/reviews/best-blenders-2026/) covers what happens after the food is cooked. For the morning routine, our [coffee maker roundup](/reviews/best-coffee-makers-2026/) covers full-pot brewing.
 
 ## Sources cited in this article
 
-- Wirecutter / NYT — Best Air Fryer Toaster Oven (updated September 2026)
-- America's Test Kitchen — Best Air Fryers (2026 roundup)
-- Serious Eats — Best Air Fryers (reviewed 2025–2026)
-- Good Housekeeping — 7 Best Air Fryers of 2026, Tested by Our Cooking Experts
-- The Spruce Eats — Best Air Fryers for Small Kitchens (2026)
+- Wirecutter / The New York Times — air fryer and toaster oven testing
+- Serious Eats — air fryer and small-appliance reviews
+- America's Test Kitchen — air fryer roundup
+- Good Housekeeping — Kitchen & Cooking Lab air fryer reviews
+- The Spruce Eats — air fryer and small-kitchen appliance guides
 - [Breville product page](https://www.breville.com/)
 - [Ninja / SharkNinja product page](https://www.ninjakitchen.com/)
 - [Cuisinart product page](https://www.cuisinart.com/)
 - [Instant Brands product page](https://www.instantbrands.com/)
 - [Cosori product page](https://www.cosori.com/)
 - [Nuwave product page](https://www.nuwavenow.com/collections/air-fryers)
-- Amazon product listings and aggregated verified-buyer feedback (accessed September 2026)
-- r/airfryer community threads (accessed September 2026)
+- Amazon product listings and their aggregated verified-buyer ratings
 
 ---
 

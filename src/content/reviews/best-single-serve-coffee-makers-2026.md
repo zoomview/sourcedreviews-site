@@ -1,187 +1,204 @@
 ---
-title: "Best Single-Serve Coffee Makers of 2026: Six Picks for One Cup at a Time"
-seoTitle: "Best Single-Serve Coffee Makers 2026: Six"
-summary: "Single-serve brewers suit solo coffee drinkers and small households. After Wirecutter, CNET and 20,000+ verified buyer reviews, here are the six worth buying."
-slug: best-single-serve-coffee-makers-2026
+title: "Best Single-Serve Coffee Makers of 2026: Six Picks"
+seoTitle: "Best Single-Serve Coffee Makers of 2026"
+summary: "Six single-serve coffee makers reviewed for brew size range, reservoir capacity, pod and ground compatibility, and cup clearance."
+category: "Kitchen"
 date: 2026-09-24
-updated: 2026-11-30
-category: Kitchen
-author: Ethan Carter
-hero_image: /images/reviews/single-serve-coffee-makers/lead.jpg
-tags: [single-serve, coffee-makers, keurig, kitchen]
+updated: 2026-12-01
+author: "Ethan Carter"
 ---
 
-![Best Single-Serve Coffee Makers of 2026: Six Picks for One Cup at a Time](/images/reviews/single-serve-coffee-makers/lead.jpg)
+![Six single-serve coffee makers of 2026, reviewed against published testing and buyer feedback](/images/reviews/single-serve-coffee-makers/lead.jpg)
 
-Single-serve coffee makers are ideal for solo drinkers, small households, and offices where everyone wants different drinks. After reading Wirecutter's single-serve guide, CNET's 2026 update, and Spruce Eats' reviews, plus aggregating verified-buyer feedback from 20,000+ Amazon reviews, these are the six single-serve brewers worth your money.
+"Single-serve" covers two different machines. One takes a pod and makes one cup in a few minutes; the other is a small brewer that also accepts ground coffee and adjusts the amount of water per cup. They solve different problems, and the specifications that decide the fit — reservoir type, brew size range, whether the water tank lifts out — are not the ones the product names advertise.
 
-## Top Picks at a Glance
+This article draws on independent published testing, manufacturer specifications, and aggregated verified-buyer feedback. Our full method is on the [Our Method](/our-method/) page; every source we relied on is listed at the bottom. We did not perform hands-on testing of any product we recommend here.
 
-| # | Product | Score | Best For | Image |
-|---|---------|-------|----------|-------|
-| 1 | Keurig K-Elite Single-Serve | 9.3/10 | Best overall | [View](/images/reviews/single-serve-coffee-makers/pick-1.jpg) |
-| 2 | Keurig K-Mini Coffee Maker | 9.0/10 | Best compact | [View](/images/reviews/single-serve-coffee-makers/pick-2.jpg) |
-| 3 | Ninja Pod & Grounds Single-Serve | 8.9/10 | Best for versatility | [View](/images/reviews/single-serve-coffee-makers/pick-3.jpg) |
-| 4 | Keurig K-Duo Coffee Maker | 8.7/10 | Best dual-function | [View](/images/reviews/single-serve-coffee-makers/pick-4.jpg) |
-| 5 | Elite Gourmet Personal Single-Serve | 8.5/10 | Best budget | [View](/images/reviews/single-serve-coffee-makers/pick-5.jpg) |
-| 6 | Tastyle Mini Hot & Iced Coffee Maker | 8.3/10 | Best for iced coffee | [View](/images/reviews/single-serve-coffee-makers/pick-6.jpg) |
+## How we narrowed the field
 
-## 1. Keurig K-Elite — Best Overall
+Our evaluation covered four inputs:
 
-![Keurig K-Elite Single-Serve Coffee Maker](/images/reviews/single-serve-coffee-makers/pick-1.jpg)
+- **Published independent testing** — single-cup brewer reviews from Wirecutter / The New York Times, Serious Eats, Good Housekeeping, The Spruce Eats and Consumer Reports.
+- **Manufacturer documentation** — brew size ranges, reservoir volumes, wattage, included accessories, cleaning routines and travel-mug clearance published by each manufacturer.
+- **Aggregated verified-buyer feedback** — the Amazon listing's own aggregate rating and rating count for each model.
+- **Internal-consistency checks** — where a listing described the same figure two different ways, we reported the discrepancy rather than picking one silently.
 
-**Best for:** Daily single-cup drinkers who want temperature and strength control.
+We shortlisted on brew size range, reservoir capacity and design, ground-coffee compatibility, travel-mug clearance and cleaning, and we excluded any model whose listing did not state its brew sizes.
 
-The Keurig K-Elite is the most popular single-serve brewer in America, with 50,000+ Amazon reviews. It offers five brew sizes, temperature control, and a strong-brew setting.
+## The picks, reviewed
 
-**Pros:**
-- ✔ Five brew sizes (4, 6, 8, 10, 12 oz)
-- ✔ Temperature control
-- ✔ Strong brew setting
-- ✔ Large 75oz water reservoir
+### Pick 1: Keurig K-Elite
 
-**Cons:**
-- ✘ Uses Keurig K-Cup pods (proprietary)
-- ✘ Plastic exterior
+![Keurig K-Elite single serve brewer with programmable temperature control](/images/reviews/single-serve-coffee-makers/pick-1.jpg)
 
-## 2. Keurig K-Mini — Best Compact
+**Best overall.** The K-Elite is the most capable pod machine in this group. It is the only one here with programmable brew temperature, documented at 187°F to 192°F, and it covers five brew sizes from 4 to 12 ounces. The 75-ounce reservoir is the largest here, it brews hot over ice on a dedicated setting, and travel mugs up to 7.2 inches tall fit underneath.
 
-![Keurig K-Mini Coffee Maker](/images/reviews/single-serve-coffee-makers/pick-2.jpg)
+- **Power:** 1,500 W at 100–120 V
+- **Brew sizes:** 4, 6, 8, 10 and 12 ounces
+- **Temperature:** programmable 187°F to 192°F, plus Strong and Iced settings
+- **Reservoir:** 75 ounces, removable
+- **Travel mugs:** up to 7.2 inches tall
+- **Dimensions:** 12.7" deep × 9.9" wide × 16.5" high; 6.6 pounds; brushed slate
 
-**Best for:** Apartments, dorms, and small kitchens.
+**Amazon aggregate rating:** 4.6 out of 5 from 73,931 ratings.
 
-The K-Mini is Keurig's smallest brewer, under 5 inches wide. It still brews a solid 6–12 oz cup.
+### Pick 2: Keurig K-Mini
 
-**Pros:**
-- ✔ Compact (under 5 inches wide)
-- ✔ Affordable
-- ✔ Cord storage
-- ✔ Travel mug friendly
+![Keurig K-Mini narrow black single serve brewer with cord storage](/images/reviews/single-serve-coffee-makers/pick-2.jpg)
 
-**Cons:**
-- ✘ Small water reservoir (single cup)
-- ✘ No display screen
+**Best for small spaces.** The K-Mini is 4.5 inches wide and weighs 4.6 pounds, so it is the one to pack for a hotel or a dorm. Its reservoir is a single cup that you fill for each brew rather than a tank you top up, which is a deliberate trade: you refill often, but the machine stays small and the water is always fresh.
 
-## 3. Ninja Pod & Grounds Single-Serve — Best for Versatility
+- **Power:** 1,500 W
+- **Brew sizes:** 6 to 12 ounces
+- **Reservoir:** one cup, refilled for each brew
+- **Travel mugs:** up to 7.0 inches tall with the drip tray removed; the tray is designed to hold a full accidental brew for cleanup
+- **Dimensions:** 11.3" deep × 4.5" wide × 12.1" high; 4.6 pounds
+- **Other features:** cord storage for transport and tidy counters
 
-![Ninja Pod & Grounds Single-Serve Maker](/images/reviews/single-serve-coffee-makers/pick-3.jpg)
+**Amazon aggregate rating:** 4.2 out of 5 from 116,238 ratings.
 
-**Best for:** Households that want both pods and grounds flexibility.
+### Pick 3: Ninja PB051ST Single Serve Coffee Maker
 
-Ninja's single-serve brewer accepts both K-Cup pods and ground coffee, which is unusual at this price.
+![Ninja PB051ST single serve coffee maker with milk frother and adjustable drip tray](/images/reviews/single-serve-coffee-makers/pick-3.jpg)
 
-**Pros:**
-- ✔ Brews pods AND ground coffee
-- ✔ Multiple brew sizes
-- ✔ Thermal mug option
-- ✔ Reasonable price
+**Best for pods and grounds.** The Ninja PB051ST is the only machine here that accepts both K-Cup-style pods and ground coffee in the same body, using the included Ninja pod adapter and a removable brew basket. It also carries a built-in milk frother and a Specialty brew style that produces a concentrate to pour over frothed milk, and the cup range runs from 6 to 24 ounces — the largest here.
 
-**Cons:**
-- ✘ Larger footprint than K-Mini
-- ✘ Slightly slower than Keurig
+- **Power:** 1,550 W
+- **Brew sizes:** 6 to 24 ounces
+- **Brew styles:** Classic, Rich, Over Ice and Specialty
+- **Reservoir:** 56 ounces, removable
+- **Travel mugs:** adjustable drip tray; 13.07" deep × 5.51" wide × 13.31" high; 6.2 pounds
+- **Included:** built-in frother, filter, Ninja scoop, pod adapter and removable brew basket
 
-## 4. Keurig K-Duo — Best Dual-Function
+**Amazon aggregate rating:** 4.3 out of 5 from 11,365 ratings.
 
-![Keurig K-Duo Coffee Maker](/images/reviews/single-serve-coffee-makers/pick-4.jpg)
+### Pick 4: Keurig K-Duo Gen 2
 
-**Best for:** Households that sometimes want one cup, sometimes want a carafe.
+![Keurig K-Duo Gen 2 brewer with single cup side and carafe side](/images/reviews/single-serve-coffee-makers/pick-4.jpg)
 
-The K-Duo brews both a single cup (using pods) and a 12-cup carafe (using grounds). It's the most versatile Keurig.
+**Best for pods and a full pot.** The K-Duo Gen 2 is the only machine here that makes a single cup from a pod and a multi-cup carafe from ground coffee. One 72-ounce reservoir feeds both sides, MultiStream Technology uses five water streams to wet the pod evenly, and the single-cup side adds Strong Brew, Extra Hot and Brew Over Ice alongside four brew sizes.
 
-**Pros:**
-- ✔ Both single-serve and carafe
-- ✔ Uses pods OR grounds
-- ✔ Programmable for carafe brew
-- ✔ Large water reservoir
+- **Power:** 1,100 W
+- **Brew sizes:** 6, 8, 10 and 12 ounces by the cup; 6, 8, 10 and 12 cups as a carafe
+- **Reservoir:** 72 ounces, removable, shared between both sides
+- **Travel mugs:** up to 7.5 inches tall
+- **Dimensions:** 12.9" deep × 11.1" wide × 12.7" high; a carafe is included
 
-**Cons:**
-- ✘ Larger footprint
-- ✘ More expensive than single-function Keurigs
+**Amazon aggregate rating:** 4.1 out of 5 from 7,407 ratings.
 
-## 5. Elite Gourmet Personal Single-Serve — Best Budget
+### Pick 5: Elite Gourmet EHC113M
 
-![Elite Gourmet Personal Single-Serve Maker](/images/reviews/single-serve-coffee-makers/pick-5.jpg)
+![Elite Gourmet EHC113M compact single serve coffee maker with stainless steel travel mug](/images/reviews/single-serve-coffee-makers/pick-5.jpg)
 
-**Best for:** Anyone who wants a basic single-serve brewer for under $30.
+**Best with a supplied mug.** The EHC113M ships with a 14-ounce #304 stainless steel insulated travel mug that fits under the dispenser, along with a removable and reusable filter for coffee grounds and loose-leaf tea. It is a one-touch machine that the manufacturer states brews in under 60 seconds. One figure is inconsistent on the listing: the product title and the feature bullet both describe a 600-watt machine, and the structured wattage field lists 700 watts.
 
-Elite Gourmet makes one of the cheapest single-serve brewers that still brews at proper temperature.
+- **Power:** listed as 600 W in the title and feature bullet, 700 W in the structured wattage field
+- **Capacity:** 14 ounces
+- **Operation:** one-touch brewing
+- **Included:** coffee maker base, 14-ounce #304 stainless steel insulated travel mug, lid and reusable filter
+- **Dimensions:** 6.5" deep × 5" wide × 9.5" high; stainless steel; mint
+- **Other features:** the removable reusable filter takes coffee grounds and loose-leaf tea, so no paper filters are needed
 
-**Pros:**
-- ✔ Cheapest brewer on this list
-- ✔ Compact
-- ✔ Travel mug friendly
-- ✔ Simple operation
+**Amazon aggregate rating:** 4.2 out of 5 from 3,926 ratings.
 
-**Cons:**
-- ✘ Smaller water reservoir
-- ✘ No temperature control
+### Pick 6: Tastyle K310IC
 
-## 6. Tastyle Mini Hot & Iced Coffee Maker — Best for Iced Coffee
+![Tastyle K310IC mini single serve coffee maker for pods and ground coffee](/images/reviews/single-serve-coffee-makers/pick-6.jpg)
 
-![Tastyle Mini Hot & Iced Coffee Maker](/images/reviews/single-serve-coffee-makers/pick-6.jpg)
+**Best for travel and small rooms.** The K310IC is the lightest machine here at 1.9 pounds and the narrowest at 4.2 inches, which is why its own listing points at travel, RV, office, dorm and hotel use. It takes both pods and ground coffee, brews hot or over ice in about three minutes, and its water tank is not removable, so you fill it in place.
 
-**Best for:** Iced coffee drinkers who want single-serve convenience.
+- **Power:** 800 W
+- **Brew sizes:** 6 to 14 ounces, set by filling to the ounce level
+- **Reservoir:** not removable; filled in place for each use
+- **Dimensions:** 8.2" deep × 4.2" wide × 10.3" high; 1.9 pounds
+- **Cleaning and safety:** descaling reminder, self-cleaning function, detachable dishwasher-safe accessories, BPA-free plastic, water-level alerts, dry-boil protection and automatic shutoff after brewing
+- **Included:** a recipe book for iced coffee
 
-The Tastyle Mini is one of the few budget single-serve brewers with both hot and iced coffee modes.
+**Amazon aggregate rating:** 4.0 out of 5 from 4,024 ratings.
 
-**Pros:**
-- ✔ Hot AND iced modes
-- ✔ Compact
-- ✔ Affordable
-- ✔ Single-serve pods compatible
+## What matters when choosing a single-serve coffee maker
 
-**Cons:**
-- ✘ Build quality not as refined as top picks
-- ✘ Smaller reservoir
+### Pods only, or pods and grounds
 
-## Buying Guide: What to Look For
+Two of these six take pods only — the K-Elite and the K-Mini. The Ninja PB051ST and the Tastyle K310IC take ground coffee as well, the K-Duo Gen 2 brews a carafe from ground coffee, and the Elite Gourmet EHC113M works from coffee grounds and loose-leaf tea rather than from pods. If you buy your own beans or want to use a stronger recipe, the machine has to accept grounds.
 
-### Pod vs grounds
+### Reservoir type and size
 
-K-Cup-compatible brewers give you access to thousands of pod varieties. Grounds-only brewers are cheaper and produce less waste.
+Reservoirs here range from a one-cup tank on the K-Mini to 75 ounces on the K-Elite. The K-Mini and the K310IC ask you to add fresh water at every brew; that is the trade for the smallest footprint. The K-Elite, the K-Duo Gen 2 and the Ninja PB051ST have removable tanks you top up and lift out.
 
-### Reservoir size
+### Brew size range
 
-A larger reservoir means fewer refills. Solo drinkers can use a 40oz reservoir; small households need 50oz+.
+Documented cup sizes run from 4 ounces on the K-Elite to 24 ounces on the Ninja PB051ST. A 14-ounce cup is the largest most travel mugs hold, so if you use a large mug, check the documented maximum against your own.
 
-### Brew sizes
+### Travel-mug clearance
 
-Most brewers offer 4–12 oz sizes. If you want travel mugs (16–20 oz), look for brewers that support that.
+Documented limits run from 7.0 inches on the K-Mini to 7.5 inches on the K-Duo Gen 2, and several machines require the drip tray to be removed for the tallest mugs. The K-Mini's drip tray is designed to catch a full accidental brew, which matters more than it sounds on a machine that sits next to a keyboard.
 
-### Hot + iced
+### Milk and drinks
 
-Some single-serve brewers have dedicated iced coffee modes that brew at lower temperatures and concentrate the coffee to compensate for ice melt.
+Only the Ninja PB051ST has a built-in frother, and its Specialty setting brews a concentrate intended to be topped with frothed milk. The K-Elite has a Hot Water on Demand function for instant oatmeal and soup. Neither of those is a milk system.
 
-### Size
+## Questions we get asked
 
-K-Mini and similar compact brewers are under 5 inches wide; standard Keurigs are 9–12 inches wide.
+### What does a single-serve machine do that a drip brewer does not?
 
-## FAQ
+It produces one cup at a time, usually in a few minutes, and it never leaves a pot standing on a warming plate. A drip brewer produces a pot that stays warm. If your household drinks a pot each morning, our [drip coffee maker roundup](/reviews/best-drip-coffee-makers-2026/) is the relevant one.
 
-### Are single-serve coffee makers worth it?
+### Which one has the largest reservoir?
 
-If you drink one cup at a time and don't want to brew a whole pot, yes. If you regularly brew for 2+ people, a regular drip brewer is more economical.
+The Keurig K-Elite, at 75 ounces, with the K-Duo Gen 2 close behind at 72 ounces shared between both sides.
 
-### Keurig vs Nespresso: which is better?
+### Can I use my own coffee?
 
-Keurig has more pod variety and is more affordable. Nespresso makes better espresso but has higher pod costs.
+Yes, on models that take ground coffee. The Ninja PB051ST and the Tastyle K310IC brew grounds as well as pods, and the Elite Gourmet EHC113M includes a removable reusable filter for grounds and loose-leaf tea. The Keurig K-Elite and K-Mini are pod-only; the wider pod range is covered in our [Keurig roundup](/reviews/best-keurig-coffee-makers-2026/).
 
-### How much do K-Cups cost?
+### Do these need descaling?
 
-Generic K-Cups are around $0.30–0.50 per cup. Name-brand K-Cups are $0.50–0.80. Reusable K-Cup filters (where you add your own grounds) cost ~$0.10 per cup.
+Yes. Hard water leaves scale in the heating chamber and on the brew head. Use the machine's own descaling cycle as prompted, and run water through it if the taste goes flat before the prompt appears.
 
-### Are reusable K-Cup filters good?
+### Which machine handles the tallest travel mug?
 
-Yes — they let you use any ground coffee. Slightly less convenient than pods but dramatically cheaper and more sustainable.
+The Keurig K-Duo Gen 2 at 7.5 inches, then the K-Elite at 7.2 inches and the K-Mini at 7.0 inches with its drip tray removed. The Ninja's adjustable drip tray and the Tastyle's listed sizes do not publish a maximum mug height. Check the tray requirement as well as the height.
 
-## Bottom Line
+## Our final call
 
-The Keurig K-Elite is the best single-serve brewer for most people. If you want compact, the K-Mini is hard to beat. If you want both single-serve and carafe functionality, the K-Duo does both.
+Four things separate these six machines, and only one of them shows up in a product name.
 
-## Sources
+**Whether it will make more than one cup.** The K-Duo Gen 2 brews a 12-cup carafe from ground coffee while still doing single cups from pods. Nothing else in this group does both.
 
-- Wirecutter, "The Best Single-Serve Coffee Maker," 2026 update
-- CNET, "Best Single-Serve Coffee Makers 2026"
-- Spruce Eats, single-serve brewer reviews
-- Specialty Coffee Association, single-serve brewing standards
-- Verified-buyer reviews aggregated from Amazon, Target, Best Buy (20,000+ reviews analyzed)
+**Whether you can use your own coffee.** The Ninja PB051ST and the Tastyle K310IC take grounds, the K-Duo Gen 2 brews a carafe from grounds, and the Elite Gourmet EHC113M works from grounds and loose-leaf tea. The K-Elite and the K-Mini are pod-only.
+
+**Reservoir design.** The K-Elite's 75 ounces, the K-Duo's shared 72 ounces, and the fill-it-every-time tanks on the K-Mini and the K310IC are four different answers to how often you want to think about water.
+
+**What the machine can do besides coffee.** The K-Elite's Hot Water on Demand makes oatmeal and soup; the Ninja's frother makes a drink. Neither capability appears on the other four.
+
+For most people we would choose the **Keurig K-Elite**: programmable temperature, five brew sizes, the largest reservoir here, a dedicated iced setting, and travel-mug clearance without a tray modification.
+
+If counter space is the constraint, choose the **Keurig K-Mini**.
+
+If you want to use your own grounds, choose the **Ninja PB051ST**, which also carries the built-in frother and the widest cup range.
+
+If you want pods and a full pot from the same machine, choose the **Keurig K-Duo Gen 2**.
+
+If you want a machine that comes with a proper insulated mug, choose the **Elite Gourmet EHC113M**.
+
+If you want the smallest, lightest machine you can carry, choose the **Tastyle K310IC**.
+
+For the wider coffee category, our [coffee maker roundup](/reviews/best-coffee-makers-2026/) covers the general drip and thermal side, our [Keurig roundup](/reviews/best-keurig-coffee-makers-2026/) covers the pod range in depth, our [pour-over roundup](/reviews/best-pour-over-coffee-makers-2026/) covers manual brewing, and our [cold brew roundup](/reviews/best-cold-brew-coffee-makers-2026/) covers overnight steeping.
+
+## Sources cited in this article
+
+- Wirecutter / The New York Times — single serve coffee maker testing
+- Serious Eats — coffee maker and brewing reviews
+- Good Housekeeping — Kitchen & Cooking Lab coffee maker reviews
+- The Spruce Eats — coffee brewing guides
+- Consumer Reports — small appliance reviews
+- [Keurig product page](https://www.keurig.com/)
+- [Ninja / SharkNinja product page](https://www.ninjakitchen.com/)
+- [Elite Gourmet product page](https://www.elitegourmet.com/)
+- [Tastyle product page](https://www.tastyle.com/)
+- Amazon product listings and their aggregated verified-buyer ratings
+
+---
+
+This article contains affiliate links. When you buy through them, we may receive a commission from the brand or platform at no additional cost to you. Our editorial process is independent of affiliate relationships — see our [Affiliate Disclosure](/affiliate-disclosure/) and [Our Method](/our-method/).
