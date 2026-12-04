@@ -53,9 +53,9 @@ So: if you want a natural feather-and-down topper, this is not one, whatever the
 
 ## "Extra thick" without a number
 
-The quilting is drawn consistently across the face images — wide wavy channels running in staggered rows — with a diamond grid on the cutaway's underside, which is the face that meets the mattress and a normal place for a different stitch. The pocket inset shows a tighter two-by-two square, which is the one detail that does not match. What none of these is, though, is a photograph of a delivered unit: the fireplace scene is plainly composited, and the hand in the material close-up has six fingers with nails in the wrong places. It is generated marketing art — competent, but not evidence of what arrives in the box.
+The quilting is drawn consistently across the face images: large rounded puffs in staggered rows, with a diamond grid on the cutaway's underside — the face that meets the mattress, and a normal place for a different stitch. The pocket inset shows a tighter two-by-two square, which is the one detail that does not match. What none of these is, though, is a photograph of a delivered unit: the fireplace scene is plainly composited, and the hand in the material close-up has six fingers with nails in the wrong places. It is generated marketing art — competent, but not evidence of what arrives in the box.
 
-What the channels do tell you is where the fill is held. Channel quilting lets fill shift sideways within each channel, which feels soft and pillowy but can thin at the edges over time; a tighter square or diamond grid anchors fill in smaller pockets and holds loft more evenly, at the cost of a flatter, more padded-pad feel. Treat "cloud-like" as an adjective, not a specification.
+What the quilting does tell you is where the fill is held. Large puffs anchor the fill in defined pockets, which holds loft fairly evenly but reads more like a padded mattress pad than a loose cloud; a channel quilt would let fill shift sideways and feel softer, at the cost of thinning at the edges. Treat "cloud-like" as an adjective, not a specification.
 
 ## Getting it out of the box is a two-step process
 
