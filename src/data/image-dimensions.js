@@ -1737,6 +1737,62 @@ export default {
     "height": 1500,
     "width": 1500
   },
+  "/images/reviews/wolfbox-g840s-mirror-dash-cam/hero.jpg": {
+    "height": 1331,
+    "width": 1478
+  },
+  "/images/reviews/wolfbox-g840s-mirror-dash-cam/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/wolfbox-g840s-mirror-dash-cam/video-steamreviews.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/wolfbox-g840s-mirror-dash-cam/video-vortex-radar.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/wolfbox-mf200-air-duster/hero.jpg": {
+    "height": 1500,
+    "width": 1464
+  },
+  "/images/reviews/wolfbox-mf200-air-duster/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/wolfbox-mf200-air-duster/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/wolfbox-mf200-air-duster/pick-2.jpg": {
+    "height": 625,
+    "width": 1464
+  },
+  "/images/reviews/wolfbox-mf200-air-duster/video-handy-homestead.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/wolfbox-mv24a-jump-starter/hero.jpg": {
+    "height": 1449,
+    "width": 1500
+  },
+  "/images/reviews/wolfbox-mv24a-jump-starter/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/wolfbox-mv24a-jump-starter/pick-1.jpg": {
+    "height": 625,
+    "width": 1464
+  },
+  "/images/reviews/wolfbox-mv24a-jump-starter/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/wolfbox-mv24a-jump-starter/video-silver-cymbal.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/og/best-air-fryer-toaster-oven-combos-2026.png": {
     "width": 1200,
     "height": 630
@@ -1934,6 +1990,18 @@ export default {
     "height": 630
   },
   "/og/ulike-reglow-lite-led-mask-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/wolfbox-g840s-mirror-dash-cam-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/wolfbox-mf200-air-duster-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/wolfbox-mv24a-jump-starter-review.png": {
     "width": 1200,
     "height": 630
   },

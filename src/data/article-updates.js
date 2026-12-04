@@ -53,4 +53,7 @@ export default {
   "ulike-air-10-razor-bundle-review": "2026-12-02T00:00:00.000Z",
   "ulike-air-10-review": "2026-12-02T00:00:00.000Z",
   "ulike-reglow-lite-led-mask-review": "2026-12-02T00:00:00.000Z"
+  "wolfbox-g840s-mirror-dash-cam-review": "2026-12-04T00:00:00.000Z",
+  "wolfbox-mf200-air-duster-review": "2026-12-04T00:00:00.000Z",
+  "wolfbox-mv24a-jump-starter-review": "2026-12-04T00:00:00.000Z",
 };

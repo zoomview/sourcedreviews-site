@@ -491,6 +491,27 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"wolfbox-g840s-mirror-dash-cam-review.md": {
+	id: "wolfbox-g840s-mirror-dash-cam-review.md";
+  slug: "wolfbox-g840s-mirror-dash-cam-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"wolfbox-mf200-air-duster-review.md": {
+	id: "wolfbox-mf200-air-duster-review.md";
+  slug: "wolfbox-mf200-air-duster-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"wolfbox-mv24a-jump-starter-review.md": {
+	id: "wolfbox-mv24a-jump-starter-review.md";
+  slug: "wolfbox-mv24a-jump-starter-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 };
 
 	};

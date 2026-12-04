@@ -71,6 +71,10 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   // CYMULA sherpa mattress topper (2 — Queen 60x80 + Full 54x75)
   'cymula-sherpa-mattress-topper-queen-review': 'cymula-sherpa-mattress-topper-queen',
   'cymula-sherpa-mattress-topper-full-review': 'cymula-sherpa-mattress-topper-full',
+  // WOLFBOX car kit (3 — G840S mirror dash cam + MV24A jump starter + MF200 air duster)
+  'wolfbox-g840s-mirror-dash-cam-review': 'wolfbox-g840s-mirror-dash-cam',
+  'wolfbox-mv24a-jump-starter-review': 'wolfbox-mv24a-jump-starter',
+  'wolfbox-mf200-air-duster-review': 'wolfbox-mf200-air-duster',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */
