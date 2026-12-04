@@ -198,9 +198,40 @@ npm run refresh-dates  → 已执行；生成文件的 diff 已收窄至只含�
 
 生成文件 diff 收窄说明：`refresh-dates` 曾把 5 篇与本任务无关的 roundup 及 10 个分类页的日期一并刷新（那些 roundup 是今天早些时候另一次提交改的，日期表当时没刷新）。为遵守「只提交本次任务文件」，已把 `src/data/article-updates.js` 与 `src/data/page-updates.js` 回退到 HEAD，只手工加入本任务两条 Timeline 记录，再重建 sitemap，最终 diff 只含本任务内容。
 
+### 生产环境实测（2026-12-04）
+
+提交 `4316f5f` 后由 Cloudflare Pages 自动部署。轮询确认：前 3 次两条 URL 返回 404，第 4 次（约部署后 1 分钟）转为 200。
+
+```
+GET /reviews/timeline-mitopure-urolithin-a-softgels-review/   200   64,210 bytes
+GET /reviews/timeline-mitopure-urolithin-a-gummies-review/     200   64,603 bytes
+GET /sitemap.xml                                               200   12,424 bytes（含 2 条新 URL）
+GET /og/timeline-mitopure-urolithin-a-softgels-review.png      200   217,380 bytes
+GET /og/timeline-mitopure-urolithin-a-gummies-review.png       200   184,712 bytes
+GET /images/reviews/timeline-mitopure-softgels/lead.jpg         200    54,576 bytes
+GET /images/reviews/timeline-mitopure-gummies/lead.jpg          200    48,701 bytes
+```
+
+生产 HTML 与本地 `dist/` 产物逐项一致：各 1 条 affiliate 披露、2 个 `<a class="cta">` 且顺序为「单品在前、品牌在后」、互链指向对方文章、`yt-facade` 1 处、`youtube.com/embed` iframe 0 处、JSON-LD 含 Article / BreadcrumbList / WebPage / WebSite / Organization / Person / ImageObject、`Our score` 缺席。零泄漏复查（生产页实抓）：`$` 0 次、`amazon.com` 0 次、`amzn.to` 0 次、ASIN 样式串 0 个、库存/奖项话术 0 处。正文中 `Zhao` 9 次、`Whitfield` 4 次、`Acevedo` 4 次、`da Costa Pinaffi-Langley` 2 次、DOI 尾号 `38047` 2 次；错误说法 "No trial enrolled trained athletes" 0 次。
+
 ---
 
-## 11. 本次事实修正清单（QA 发现 → 处理）
+## 11. GSC 索引请求（2026-12-04）
+
+属性：`https://sourcedreviews.com/`（域名级）。沿用站内既有批量脚本 `.scratch/gscbatch9.ps1`。
+
+| # | URL | 提交前状态 | 结果 | 新 opaque id |
+|---|---|---|---|---|
+| 1 | `/reviews/timeline-mitopure-urolithin-a-softgels-review/` | `notindexed` | **REQUESTED**（`state=requested`） | `nAzucYZKsUvh6y9f4QhmNg` |
+| 2 | `/reviews/timeline-mitopure-urolithin-a-gummies-review/` | `notindexed` | **REQUESTED**（`state=requested`） | `3moF2wwDnatpAPdR46VK9A` |
+
+两条 URL 均取得完整索引请求证据：地址栏铸出**新的** opaque id（与上一条不同）、抓取页面正文含目标 slug、绿色「已请求编入索引」横幅、状态读回 `requested`。提交前状态为 `notindexed` 而非「未收录/无法抓取」，说明 GSC 已经抓到这两个新页面。
+
+日志：`.scratch/gsc-timeline.log`；截图与页面正文：`.scratch/shots/timeline/`；提交清单：`.scratch/gsc-urls-timeline.txt`。
+
+---
+
+## 12. 本次事实修正清单（QA 发现 → 处理）
 
 | # | 初稿问题 | 处理 |
 |---|---|---|
@@ -218,7 +249,7 @@ npm run refresh-dates  → 已执行；生成文件的 diff 已收窄至只含�
 
 ---
 
-## 12. 未解决项
+## 13. 未解决项
 
 1. **「8 周 / 15%」图形的原始出处仍无法确定**。已排除所有可及全文；只能确认它与任何一篇已发表试验都对不上。两篇正文按「manufacturer claim」处理并说明差异。
 2. **Andreux 2019 的具体分组与样本分配**无法独立确认——摘要披露剂量、周期、安全性与生物标志物终点，Europe PMC 记录不含全文（DOI 全文为订阅制）。正文因此不使用任何分组数字。
