@@ -353,6 +353,46 @@ export default {
     "height": 1500,
     "width": 1068
   },
+  "/images/reviews/cymula-sherpa-mattress-topper-full/hero.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/cymula-sherpa-mattress-topper-full/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/cymula-sherpa-mattress-topper-full/pick-1.jpg": {
+    "height": 410,
+    "width": 594
+  },
+  "/images/reviews/cymula-sherpa-mattress-topper-full/pick-2.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/cymula-sherpa-mattress-topper-full/pick-3.jpg": {
+    "height": 659,
+    "width": 1254
+  },
+  "/images/reviews/cymula-sherpa-mattress-topper-queen/hero.jpg": {
+    "height": 1254,
+    "width": 1254
+  },
+  "/images/reviews/cymula-sherpa-mattress-topper-queen/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/cymula-sherpa-mattress-topper-queen/pick-1.jpg": {
+    "height": 1500,
+    "width": 1483
+  },
+  "/images/reviews/cymula-sherpa-mattress-topper-queen/pick-2.jpg": {
+    "height": 1188,
+    "width": 1214
+  },
+  "/images/reviews/cymula-sherpa-mattress-topper-queen/pick-3.jpg": {
+    "height": 1254,
+    "width": 1254
+  },
   "/images/reviews/drip-coffee-makers/hero.jpg": {
     "height": 2000,
     "width": 2000
@@ -1790,6 +1830,14 @@ export default {
     "height": 630
   },
   "/og/best-tcl-tablets-2026.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/cymula-sherpa-mattress-topper-full-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/cymula-sherpa-mattress-topper-queen-review.png": {
     "width": 1200,
     "height": 630
   },

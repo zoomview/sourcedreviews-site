@@ -68,6 +68,9 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   // Timeline Mitopure Urolithin A (2 — softgel pouch + gummy pouch)
   'timeline-mitopure-urolithin-a-softgels-review': 'timeline-mitopure-softgels',
   'timeline-mitopure-urolithin-a-gummies-review': 'timeline-mitopure-gummies',
+  // CYMULA sherpa mattress topper (2 — Queen 60x80 + Full 54x75)
+  'cymula-sherpa-mattress-topper-queen-review': 'cymula-sherpa-mattress-topper-queen',
+  'cymula-sherpa-mattress-topper-full-review': 'cymula-sherpa-mattress-topper-full',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */

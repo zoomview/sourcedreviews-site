@@ -27,6 +27,8 @@ export default {
   "best-standing-desks-2026": "2026-12-01T00:00:00.000Z",
   "best-steak-knife-set-2026": "2026-11-30T00:00:00.000Z",
   "best-tcl-tablets-2026": "2026-11-30T00:00:00.000Z",
+  "cymula-sherpa-mattress-topper-full-review": "2026-12-04T00:00:00.000Z",
+  "cymula-sherpa-mattress-topper-queen-review": "2026-12-04T00:00:00.000Z",
   "goldenmate-1000va-ups-review": "2026-12-02T00:00:00.000Z",
   "goldenmate-1500va-wall-mount-ups-review": "2026-12-02T00:00:00.000Z",
   "grownsy-baby-food-maker-review": "2026-12-02T00:00:00.000Z",

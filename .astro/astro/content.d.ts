@@ -309,6 +309,20 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"cymula-sherpa-mattress-topper-full-review.md": {
+	id: "cymula-sherpa-mattress-topper-full-review.md";
+  slug: "cymula-sherpa-mattress-topper-full-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"cymula-sherpa-mattress-topper-queen-review.md": {
+	id: "cymula-sherpa-mattress-topper-queen-review.md";
+  slug: "cymula-sherpa-mattress-topper-queen-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "goldenmate-1000va-ups-review.md": {
 	id: "goldenmate-1000va-ups-review.md";
   slug: "goldenmate-1000va-ups-review";
