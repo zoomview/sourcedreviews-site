@@ -41,6 +41,8 @@ export default {
   "seed-ds-01-30-day-refill-review": "2026-12-02T00:00:00.000Z",
   "seed-ds-01-60-day-refill-review": "2026-12-02T00:00:00.000Z",
   "shark-flexstyle-hd430-review": "2026-12-02T00:00:00.000Z",
+  "timeline-mitopure-urolithin-a-gummies-review": "2026-12-04T00:00:00.000Z",
+  "timeline-mitopure-urolithin-a-softgels-review": "2026-12-04T00:00:00.000Z",
   "tcl-nxtpaper-14-review": "2026-12-02T00:00:00.000Z",
   "tcl-tab-10-gen-4-review": "2026-12-02T00:00:00.000Z",
   "tcl-tab-a1-plus-review": "2026-12-02T00:00:00.000Z",

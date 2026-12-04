@@ -65,6 +65,9 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   // GOLDENMATE UPS (2 — tower 1000VA/800W + wall-mount 1500VA/1000W)
   'goldenmate-1000va-ups-review': 'goldenmate-1000va-ups',
   'goldenmate-1500va-wall-mount-ups-review': 'goldenmate-1500va-wall-mount-ups',
+  // Timeline Mitopure Urolithin A (2 — softgel pouch + gummy pouch)
+  'timeline-mitopure-urolithin-a-softgels-review': 'timeline-mitopure-softgels',
+  'timeline-mitopure-urolithin-a-gummies-review': 'timeline-mitopure-gummies',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */

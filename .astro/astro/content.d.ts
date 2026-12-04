@@ -435,6 +435,20 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"timeline-mitopure-urolithin-a-gummies-review.md": {
+	id: "timeline-mitopure-urolithin-a-gummies-review.md";
+  slug: "timeline-mitopure-urolithin-a-gummies-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"timeline-mitopure-urolithin-a-softgels-review.md": {
+	id: "timeline-mitopure-urolithin-a-softgels-review.md";
+  slug: "timeline-mitopure-urolithin-a-softgels-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "ulike-air-10-deluxe-review.md": {
 	id: "ulike-air-10-deluxe-review.md";
   slug: "ulike-air-10-deluxe-review";

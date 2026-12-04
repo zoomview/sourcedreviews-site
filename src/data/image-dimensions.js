@@ -1529,6 +1529,62 @@ export default {
     "height": 913,
     "width": 1600
   },
+  "/images/reviews/timeline-mitopure-gummies/hero.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/timeline-mitopure-gummies/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/timeline-mitopure-gummies/pick-1.jpg": {
+    "height": 1484,
+    "width": 1500
+  },
+  "/images/reviews/timeline-mitopure-gummies/pick-2.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/timeline-mitopure-gummies/pick-3.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/timeline-mitopure-gummies/pick-4.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/timeline-mitopure-gummies/video-shervin-shares.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/timeline-mitopure-softgels/hero.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/timeline-mitopure-softgels/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/timeline-mitopure-softgels/pick-1.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/timeline-mitopure-softgels/pick-2.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/timeline-mitopure-softgels/pick-3.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/timeline-mitopure-softgels/pick-4.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/timeline-mitopure-softgels/video-joe-cannon.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/ulike-air-10/hero.jpg": {
     "height": 1500,
     "width": 1463
@@ -1806,6 +1862,14 @@ export default {
     "height": 630
   },
   "/og/tcl-tab-a1-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/timeline-mitopure-urolithin-a-gummies-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/timeline-mitopure-urolithin-a-softgels-review.png": {
     "width": 1200,
     "height": 630
   },
