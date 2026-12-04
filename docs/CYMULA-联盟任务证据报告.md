@@ -187,9 +187,35 @@ npm run build  → 成功
 
 生成文件处理：`refresh-dates` 会把与本任务无关的 roundup 与分类页日期一并刷新，因此未整跑；只手工向 `src/data/article-updates.js` 插入本任务两条记录（`cymula-sherpa-mattress-topper-*-review` → `2026-12-04`），再重建 sitemap，使 diff 只含本任务内容。
 
+### 生产环境实测（2026-12-04）
+
+提交 `7436e9a` / `9543540` 后由 Cloudflare Pages 自动部署。轮询确认：前 3 次两条 URL 返回 404，第 4 次（约部署后 1 分钟）转为 200，并已确认最新措辞（`large rounded puffs`）已在生产 HTML 中生效。
+
+```
+GET /reviews/cymula-sherpa-mattress-topper-queen-review/   200
+GET /reviews/cymula-sherpa-mattress-topper-full-review/    200
+```
+
+生产 HTML 与本地 `dist/` 逐项一致：各 1 条披露、2 个 `<a class="cta">`（单品在前、品牌在后）、互链指向对方尺码、`yt-facade` 与 `youtube.com/embed` 均为 0、JSON-LD 含 Article / BreadcrumbList / WebPage / WebSite / Organization / Person / ImageObject、`Our score` 缺席。零泄漏复查（生产页实抓）：`$` 0 次、`amazon.com` 0 次、ASIN 样式串 0 个、库存/奖项话术 0 处。
+
 ---
 
-## 11. 未解决项
+## 11. GSC 索引请求（2026-12-04）
+
+属性：`https://sourcedreviews.com/`（域名级）。沿用站内既有批量脚本 `.scratch/gscbatch9.ps1`。
+
+| # | URL | 提交前状态 | 结果 | 新 opaque id |
+|---|---|---|---|---|
+| 1 | `/reviews/cymula-sherpa-mattress-topper-queen-review/` | `notindexed` | **REQUESTED** | `3d-18V6Olww-TopD4M6qSQ` |
+| 2 | `/reviews/cymula-sherpa-mattress-topper-full-review/` | `notindexed` | **REQUESTED** | `i4EfmHEAkXxPwnx8Urji8w` |
+
+两条均取得完整证据：地址栏铸出**新的** opaque id（与上一条不同）、页面正文含目标 slug、绿色「已请求编入索引」横幅、状态读回 `requested`。提交前状态为 `notindexed`，说明 GSC 已抓到这两个新页面。
+
+日志：`.scratch/gsc-cymula.log`；截图与正文：`.scratch/shots/cymula/`；提交清单：`.scratch/gsc-urls-cymula.txt`。
+
+---
+
+## 12. 未解决项
 
 1. **厚度无法确认**。listing 全页没有英寸数，也没有填充克重，因此文章只能说「extra thick 是形容词」，无法给出可比数值。
 2. **面料成分百分比缺失**。cover 的纤维构成未公布，无法判断是否为纯聚酯。
