@@ -261,6 +261,66 @@ export default {
     "height": 1051,
     "width": 997
   },
+  "/images/reviews/chef-iq-sense-1-probe/hero.jpg": {
+    "height": 1500,
+    "width": 1317
+  },
+  "/images/reviews/chef-iq-sense-1-probe/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/chef-iq-sense-1-probe/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/chef-iq-sense-1-probe/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/chef-iq-sense-1-probe/video-review.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/chef-iq-sense-2-probe/hero.jpg": {
+    "height": 1500,
+    "width": 1324
+  },
+  "/images/reviews/chef-iq-sense-2-probe/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/chef-iq-sense-2-probe/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/chef-iq-sense-2-probe/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/chef-iq-sense-2-probe/video-review.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/chef-iq-sense-4-probe/hero.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/chef-iq-sense-4-probe/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/chef-iq-sense-4-probe/pick-1.jpg": {
+    "height": 486,
+    "width": 459
+  },
+  "/images/reviews/chef-iq-sense-4-probe/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/chef-iq-sense-4-probe/video-ballistic-bbq.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/coffee-makers/hero.jpg": {
     "height": 1040,
     "width": 1040
@@ -1934,6 +1994,18 @@ export default {
     "height": 630
   },
   "/og/best-tcl-tablets-2026.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/chef-iq-sense-1-probe-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/chef-iq-sense-2-probe-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/chef-iq-sense-4-probe-review.png": {
     "width": 1200,
     "height": 630
   },

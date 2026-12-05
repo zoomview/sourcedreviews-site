@@ -309,6 +309,27 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"chef-iq-sense-1-probe-review.md": {
+	id: "chef-iq-sense-1-probe-review.md";
+  slug: "chef-iq-sense-1-probe-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"chef-iq-sense-2-probe-review.md": {
+	id: "chef-iq-sense-2-probe-review.md";
+  slug: "chef-iq-sense-2-probe-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"chef-iq-sense-4-probe-review.md": {
+	id: "chef-iq-sense-4-probe-review.md";
+  slug: "chef-iq-sense-4-probe-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "cymula-sherpa-mattress-topper-full-review.md": {
 	id: "cymula-sherpa-mattress-topper-full-review.md";
   slug: "cymula-sherpa-mattress-topper-full-review";

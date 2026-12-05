@@ -79,6 +79,10 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   'shokz-openrun-mini-review': 'shokz-openrun-mini',
   'shokz-openrun-pro-review': 'shokz-openrun-pro',
   'shokz-openfit-pro-review': 'shokz-openfit-pro',
+  // CHEF iQ Sense wireless thermometer (3 — 1 / 2 / 4 probes)
+  'chef-iq-sense-1-probe-review': 'chef-iq-sense-1-probe',
+  'chef-iq-sense-2-probe-review': 'chef-iq-sense-2-probe',
+  'chef-iq-sense-4-probe-review': 'chef-iq-sense-4-probe',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */
