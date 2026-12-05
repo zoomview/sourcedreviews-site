@@ -33,7 +33,7 @@ We reviewed this by reading the listing in full, including the specification tab
 | Included | 4 probes, hub |
 | Ratings on the listing | 2,289 |
 
-![CHEF iQ Sense product image showing the thermometer hub and probes](/images/reviews/chef-iq-sense-4-probe/pick-1.jpg)
+![Manufacturer graphic titled Ultimate Accuracy showing a steak with five sensor callouts and the line five self-calibrating sensors](/images/reviews/chef-iq-sense-4-probe/pick-1.jpg)
 
 The sensor count is worth explaining, because "5 sensors" is the headline and it is easy to misread. Each probe carries **four internal temperature sensors** placed along its length, so the reading does not depend on exactly where the tip sits in the meat. The fifth sensor is **ambient** — it measures the temperature inside your grill, oven or smoker rather than inside the food.
 
@@ -58,7 +58,7 @@ If that is not your cooking, four probes is three probes too many, and this is n
   <p class="yt-facade__meta"><strong>Ballistic BBQ</strong> — "Ribeye Steak On The Grill! | Chef IQ Smart Thermometer Review", YouTube. A grilling channel testing the thermometer on steak. The video loads from YouTube only when you press play.</p>
 </div>
 
-![Manufacturer graphic showing how the CHEF iQ Sense measures temperature through the cook](/images/reviews/chef-iq-sense-4-probe/pick-2.jpg)
+![Manufacturer graphic titled Cook Smarter showing the probe case, a probe and the app, captioned wireless smart thermometer with unlimited range](/images/reviews/chef-iq-sense-4-probe/pick-2.jpg)
 
 ## "Unlimited range" means your WiFi, not the world
 
