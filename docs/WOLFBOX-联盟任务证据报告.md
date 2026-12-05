@@ -160,18 +160,35 @@ npm run build → 成功，三个新路由生成
 
 ---
 
-## 10. GSC 索引请求状态（部分完成）
+## 10. GSC 索引请求状态与每日配额（2026-12-05 更新）
 
 属性：`https://sourcedreviews.com/`（域名级）。
 
-| # | URL | 结果 | 说明 |
-|---|---|---|---|
-| 1 | `/reviews/wolfbox-g840s-mirror-dash-cam-review/` | **REQUESTED** | 绿色横幅 + `state=requested`，opaque id `MxJmL62AAeZHf6dTlxlgSQ` |
-| 2 | `/reviews/wolfbox-mv24a-jump-starter-review/` | **未确认** | 检查页已载入（id `6K4LVfpuElOHU1teEeO4Hg`），页内显示「请求编入索引 / 再次提交请求」，但自动化读取状态时返回 `NEEDS_CHECK` |
-| 3 | `/reviews/wolfbox-mf200-air-duster-review/` | **未确认** | 检查页已载入（id `pvXr842-1-xZuvsrdb2QJA`），点击阶段返回 `FAIL_NAV` |
+| # | URL | 结果 |
+|---|---|---|
+| 1 | `/reviews/wolfbox-g840s-mirror-dash-cam-review/` | **REQUESTED**，绿色横幅，opaque id `MxJmL62AAeZHf6dTlxlgSQ` |
+| 2 | `/reviews/wolfbox-mv24a-jump-starter-review/` | 未成功：检查页可载入、点击到位，但 Google 返回临时错误，重试后配额用尽 |
+| 3 | `/reviews/wolfbox-mf200-air-duster-review/` | 同上 |
 
-三次重试均失败，原因是**浏览器自动化脚本的坐标按 1561×2190 的窗口标定，而当前显示器只能把窗口给到约 1095 高**：脚本点击「收起搜索框」时坐标落在空处，反复 `EXP=1` → `FAIL_NAV`。改用 mcp 元素定位通道后，GSC 的左侧导航被识别为 blocking modal，所有点击均返回 `blocked_by_modal`。
+**窗口几何已经修正到位**（这一点此前判断有误，现更正）：Chrome 原先为 3747×2160，按标定调到 **1561×2190，实测 `GEOMETRY_OK`**（`.scratch/gscwin.ps1 -Resize`）。修正后脚本能正常导航、测量并点击到「请求编入索引」，不再出现坐标落空。
 
-三条 URL 均已在 `public/sitemap.xml` 中且生产可访问，Google 会依据 sitemap 自行抓取；但第 2、3 条的「主动请求编入索引」这一动作本身尚未确认成功，需要在窗口几何正常的会话里补做。
+真正的阻塞有两层，都不是本地的：
 
-日志：`.scratch/gsc-wolfbox.log`、`.scratch/gsc-wolfbox2.log`、`.scratch/gsc-wolfbox3.log`。
+1. 点击后 Google 返回弹窗「糟糕！出了点问题 —— 提交您的索引编制请求时出现了问题。请稍后重试。」（截图 `.scratch/shots/wolfbox4/*.post.png`）。这是服务端临时错误。
+2. 反复重试触发了 GSC 每日配额：「抱歉！我们无法处理这项请求，因为您今天已经超出了每日配额。请明天再尝试提交此网址。」
+
+当天配额消耗：CYMULA 两条 + WOLFBOX G840S 一条 + MV24A/MF200 的多次重试。配额按自然日重置，**明天可补提交这两条**。
+
+---
+
+## 11. 站点地图状态（已更新，且 GSC 已登记）
+
+| 项 | 值 |
+|---|---|
+| 本地 `public/sitemap.xml` | 含 3 条 wolfbox，`lastmod 2026-12-04` |
+| 生产 `https://sourcedreviews.com/sitemap.xml` | **69 条 URL**（其中 54 条 review），近 5 篇新页面全部在内 |
+| 是否随文章一起提交 | 是，在 `dac880b` 中一并更新 |
+| GSC 登记状态 | 已登记 `/sitemap.xml`，类型「站点地图」，上次读取 **2026年12月1日**，状态「成功」，已提交网址 **59** |
+| 差异原因 | GSC 上次读取是 12 月 1 日（59 条），早于这 5 篇新页面上线，所以检查页显示「未检测到任何引荐站点地图」 |
+
+结论：sitemap 文件本身已更新、线上可访问、GSC 也已登记，只是 **GSC 尚未重新读取**。等它下次读取即可；两条没提交成功的 URL 在 sitemap 里，不需要额外操作也会被发现。
