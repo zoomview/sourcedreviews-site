@@ -218,6 +218,13 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"best-housewarming-gifts-2026.md": {
+	id: "best-housewarming-gifts-2026.md";
+  slug: "best-housewarming-gifts-2026";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "best-humidifiers-2026.md": {
 	id: "best-humidifiers-2026.md";
   slug: "best-humidifiers-2026";

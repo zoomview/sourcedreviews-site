@@ -777,6 +777,14 @@ export default {
     "height": 360,
     "width": 640
   },
+  "/images/reviews/housewarming-gifts/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/housewarming-gifts/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
   "/images/reviews/humidifiers/hero.jpg": {
     "height": 1500,
     "width": 1142
@@ -2062,6 +2070,10 @@ export default {
     "height": 630
   },
   "/og/best-gaming-chairs-for-heavy-people-2026.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/best-housewarming-gifts-2026.png": {
     "width": 1200,
     "height": 630
   },

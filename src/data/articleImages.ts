@@ -93,6 +93,8 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   'dr-matthew-prebiotics-probiotics-review': 'dr-matthew-prebiotics-probiotics',
   'dr-matthew-magnesium-sleep-powder-review': 'dr-matthew-magnesium-sleep-powder',
   'dr-matthew-cortisol-support-women-review': 'dr-matthew-cortisol-support-women',
+  // Gifts section — the housewarming guide reuses product imagery inline
+  'best-housewarming-gifts-2026': 'housewarming-gifts',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */
