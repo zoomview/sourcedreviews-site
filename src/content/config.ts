@@ -6,6 +6,12 @@ const reviews = defineCollection({
     title: z.string(),
     summary: z.string(),
     category: z.string(),
+    // Optional secondary sections this article also belongs to. The primary
+    // `category` above still decides the breadcrumb, the JSON-LD articleSection
+    // and the author/category badge; `alsoIn` only makes the article appear in
+    // additional category pages, so a buying guide can live under Kitchen and
+    // still be collected in Blog without losing its product category.
+    alsoIn: z.array(z.string()).optional(),
     date: z.date(),
     // Optional editorial revision date. When absent the build falls back to the
     // article's last git commit, so dateModified always reflects a real edit

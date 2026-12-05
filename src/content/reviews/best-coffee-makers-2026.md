@@ -3,6 +3,7 @@ title: "Best Coffee Makers of 2026: Five Picks Reviewed"
 seoTitle: "Best Coffee Makers of 2026: Five Picks"
 summary: "Five drip coffee makers reviewed for brew temperature, carafe type, capacity, programmability and cleaning design."
 category: "Kitchen"
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-01
 author: "Ethan Carter"

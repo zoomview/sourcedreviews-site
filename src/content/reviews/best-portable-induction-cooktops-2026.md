@@ -3,6 +3,7 @@ title: "Best Portable Induction Cooktops of 2026: Five Picks"
 seoTitle: "Best Portable Induction Cooktops of 2026"
 summary: "Five portable induction cooktops assessed on wattage, temperature steps, pan detection, probe control and cookware limits."
 category: "Kitchen"
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-01
 author: "Daniel Reeves"

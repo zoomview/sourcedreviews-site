@@ -3,6 +3,7 @@ title: "Best Gaming Chairs for Heavy People of 2026: Five Picks"
 seoTitle: "Best Gaming Chairs for Heavy People 2026"
 summary: "Five heavy-duty gaming chairs with documented weight ratings, frame materials, cushion widths, recline ranges and gas-lift classes."
 category: "Tech"
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-01
 author: "Ryan Mitchell"

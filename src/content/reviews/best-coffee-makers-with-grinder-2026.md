@@ -3,6 +3,7 @@ title: "Best Coffee Makers with Grinder of 2026: Six Grind and Brew Picks"
 seoTitle: "Best Coffee Maker with Grinder of 2026: Six Picks"
 summary: "Six coffee makers with built-in grinders compared on grind settings, brew capacity, carafe type and espresso capability."
 category: "Kitchen"
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-04
 author: "Ethan Carter"

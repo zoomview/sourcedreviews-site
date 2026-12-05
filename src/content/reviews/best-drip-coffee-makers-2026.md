@@ -3,6 +3,7 @@ title: "Best Drip Coffee Makers of 2026: Six Picks for Daily Brewing"
 seoTitle: "Best Drip Coffee Makers of 2026: Six Picks"
 summary: "Six drip brewers assessed on brew temperature, carafe type, programmability, capacity, reservoir access and cleaning routines."
 category: "Kitchen"
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-01
 author: "Ethan Carter"

@@ -60,6 +60,12 @@ export const CATEGORIES: Category[] = [
     name: 'Blog',
     slug: 'blog',
     description: 'Buying guides, comparison pieces, and editorial commentary.',
+    // The generic "<Name> Reviews" pattern would render this as "Blog Reviews",
+    // which does not describe what the section holds: multi-product roundups,
+    // not single-product reviews.
+    seoTitle: 'Buying Guides and Comparisons',
+    seoDescription:
+      'Buying guides and comparison pieces across kitchen, home, tech and supplements — the roundups that weigh several products against each other rather than reviewing one.',
   },
 ];
 

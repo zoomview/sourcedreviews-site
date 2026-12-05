@@ -3,6 +3,7 @@ title: "Best Single-Serve Coffee Makers of 2026: Six Picks"
 seoTitle: "Best Single-Serve Coffee Makers of 2026"
 summary: "Six single-serve coffee makers reviewed for brew size range, reservoir capacity, pod and ground compatibility, and cup clearance."
 category: "Kitchen"
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-01
 author: "Ethan Carter"

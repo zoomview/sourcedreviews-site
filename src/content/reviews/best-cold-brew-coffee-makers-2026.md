@@ -3,6 +3,7 @@ title: "Best Cold Brew Coffee Makers of 2026: Six Picks Compared"
 seoTitle: "Best Cold Brew Coffee Makers of 2026: Six Picks"
 summary: "Six cold brew makers compared on capacity, filter type, concentrate strength, storage and cleaning, from one-quart pitchers to a 1.5-litre carafe."
 category: "Kitchen"
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-04
 author: "Ethan Carter"

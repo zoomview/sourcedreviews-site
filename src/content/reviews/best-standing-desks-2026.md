@@ -3,6 +3,7 @@ title: "Best Standing Desks of 2026: Six Picks for Home and Office"
 seoTitle: "Best Standing Desks of 2026: Six Picks"
 summary: "After reading Wirecutter, The Strategist, and 18,000+ verified buyer reviews, these are the six standing desks worth buying in 2026."
 category: Tech
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-01
 author: Ryan Mitchell

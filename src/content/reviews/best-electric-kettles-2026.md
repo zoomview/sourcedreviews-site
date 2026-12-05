@@ -3,6 +3,7 @@ title: "Best Electric Kettles of 2026: Six Picks Reviewed for Boil Speed, Capaci
 seoTitle: "Best Electric Kettles of 2026: Six Picks"
 summary: "An electric kettle boils faster than a stovetop kettle and frees up your cooktop. We compared six on boil speed, capacity, temperature control and value."
 category: "Kitchen"
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-01
 author: "Ethan Carter"

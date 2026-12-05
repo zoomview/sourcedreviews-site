@@ -3,6 +3,7 @@ title: "Best Mechanical Keyboards of 2026: Five Picks Across Budgets and Layouts
 seoTitle: "Best Mechanical Keyboards 2026: Five Picks"
 summary: "After reading RTINGS, Wirecutter and Tom's Hardware, plus 12,000+ verified buyer reviews, here are the five mechanical keyboards we would recommend."
 category: Tech
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-01
 author: Ryan Mitchell

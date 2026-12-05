@@ -3,6 +3,7 @@ title: "Best Pour Over Coffee Makers of 2026: Six Picks, Manual and Automatic"
 seoTitle: "Best Pour Over Coffee Makers of 2026: Six Picks"
 summary: "Six pour-over makers compared on filter type, carafe material, capacity and control, from the Chemex Classic to the automatic OXO Auto Drip."
 category: "Kitchen"
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-04
 author: "Ethan Carter"

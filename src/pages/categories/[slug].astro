@@ -11,7 +11,7 @@ export async function getStaticPaths() {
   // Articles are filtered into the matching category by frontmatter `category` name.
   return CATEGORIES.map(cat => {
     const items = articles
-      .filter(a => a.data.category === cat.name)
+      .filter(a => a.data.category === cat.name || (a.data.alsoIn ?? []).includes(cat.name))
       .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
     return {

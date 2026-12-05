@@ -3,6 +3,7 @@ title: "Best Carving Knife and Fork Sets of 2026: Ten Picks Compared"
 seoTitle: "Best Carving Knife and Fork Sets of 2026: Ten Picks"
 summary: "Ten carving knife and fork sets compared on blade length, edge type, steel, fork design and storage, from two-piece sets to a BBQ kit."
 category: "Kitchen"
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-04
 author: "Ethan Carter"

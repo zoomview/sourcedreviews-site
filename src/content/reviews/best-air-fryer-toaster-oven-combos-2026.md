@@ -3,6 +3,7 @@ title: "Best Air Fryer Toaster Oven Combos of 2026: Six Picks"
 seoTitle: "Best Air Fryer Toaster Oven Combos of 2026"
 summary: "Six countertop ovens that toast, bake and air-fry, selected from published testing, manufacturer specifications and aggregated buyer feedback."
 category: "Kitchen"
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-01
 author: "Daniel Reeves"

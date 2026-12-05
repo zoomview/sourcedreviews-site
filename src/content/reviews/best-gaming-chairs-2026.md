@@ -3,6 +3,7 @@ title: "Best Gaming Chairs of 2026: Five Picks for Long Sessions"
 seoTitle: "Best Gaming Chairs of 2026: Five Picks"
 summary: "Five gaming chairs reviewed for cushion construction, lumbar support, recline range, armrest adjustment, frame material and weight ratings."
 category: "Tech"
+alsoIn: ["Blog"]
 date: 2026-09-24
 updated: 2026-12-01
 author: "Ryan Mitchell"
