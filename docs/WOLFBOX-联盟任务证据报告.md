@@ -138,3 +138,40 @@ npm run build → 成功，三个新路由生成
 1. **星级均值未取到**。三款的评分条数（15,111 / 2,557 / 1,516）已核实，但页面星级数值未在抓取结果中稳定呈现，因此正文只写评分条数，不写「几点几星」，避免编造。
 2. 三款的五点描述仅取到部分条目（Amazon 对本机 curl 现已全面返回 500），正文所用规格均来自已抓到的 listing 字段与规格表，未补写未验证的卖点。
 3. G840S 仅取到 1 张主图，未取得完整图库，因此该篇媒体为 hero + 2 条视频，未强凑图片。
+
+---
+
+## 9. 发布后的故障与修复：一次差点静默失败的部署
+
+第一次推送（`dac880b`）后，三条 URL 持续 404 达四分钟以上，而上一轮已上线的 CYMULA 页面仍正常 200，说明站点本身没挂、只是这次构建产物没上去。
+
+根因：向 `src/data/article-updates.js` 插入三条 wolfbox 记录时，**前一行的末尾本来没有逗号**（它是原文件的最后一项），插入后语法变成非法 JS：
+
+```js
+"ulike-reglow-lite-led-mask-review": "2026-12-02T00:00:00.000Z"   ← 缺逗号
+"wolfbox-g840s-mirror-dash-cam-review": "2026-12-04T00:00:00.000Z",
+```
+
+`node --check` 直接报 `SyntaxError: Unexpected string`。Cloudflare 构建因此失败，部署没有产出，所以一直是 404。
+
+修复：补上逗号（提交 `e63edb4`），本地 `node --check` 通过后再推送。重新部署后第 4 次轮询（约 1 分钟内）三页转 200。
+
+**教训**：这类「生成文件手工插入」的操作，插入点前一行是否有尾逗号必须显式检查；本地只跑 `npm run build` 不够——那次构建恰好没有被 grep 到输出，看起来像成功。正确做法是先 `node --check` 再 build。
+
+---
+
+## 10. GSC 索引请求状态（部分完成）
+
+属性：`https://sourcedreviews.com/`（域名级）。
+
+| # | URL | 结果 | 说明 |
+|---|---|---|---|
+| 1 | `/reviews/wolfbox-g840s-mirror-dash-cam-review/` | **REQUESTED** | 绿色横幅 + `state=requested`，opaque id `MxJmL62AAeZHf6dTlxlgSQ` |
+| 2 | `/reviews/wolfbox-mv24a-jump-starter-review/` | **未确认** | 检查页已载入（id `6K4LVfpuElOHU1teEeO4Hg`），页内显示「请求编入索引 / 再次提交请求」，但自动化读取状态时返回 `NEEDS_CHECK` |
+| 3 | `/reviews/wolfbox-mf200-air-duster-review/` | **未确认** | 检查页已载入（id `pvXr842-1-xZuvsrdb2QJA`），点击阶段返回 `FAIL_NAV` |
+
+三次重试均失败，原因是**浏览器自动化脚本的坐标按 1561×2190 的窗口标定，而当前显示器只能把窗口给到约 1095 高**：脚本点击「收起搜索框」时坐标落在空处，反复 `EXP=1` → `FAIL_NAV`。改用 mcp 元素定位通道后，GSC 的左侧导航被识别为 blocking modal，所有点击均返回 `blocked_by_modal`。
+
+三条 URL 均已在 `public/sitemap.xml` 中且生产可访问，Google 会依据 sitemap 自行抓取；但第 2、3 条的「主动请求编入索引」这一动作本身尚未确认成功，需要在窗口几何正常的会话里补做。
+
+日志：`.scratch/gsc-wolfbox.log`、`.scratch/gsc-wolfbox2.log`、`.scratch/gsc-wolfbox3.log`。
