@@ -27,7 +27,7 @@ A standard US Queen mattress is 60 inches wide and 80 inches long, so this toppe
 | Stated pocket depth | 8–21 in | Not applicable |
 | Fill thickness | Not stated on the listing | — |
 
-Note the last row. The listing uses the phrase "extra thick" in its title and graphics, but nowhere states a thickness in inches. There is no "2 inch" or "3 inch" figure on the page, in the bullets, or in the specification table. That is a real gap: it means you cannot compare this numerically against a 2-inch memory foam topper or a 3-inch down alternative pad, and you are relying entirely on the word "thick". The renders do show a substantially lofted, deeply quilted surface, but a render is not a measurement.
+Note the last row. The listing uses the phrase "extra thick" in its title and graphics, but nowhere states a thickness in inches. There is no "2 inch" or "3 inch" figure on the page, in the bullets, or in the specification table. That is a real gap: it means you cannot compare this numerically against a 2-inch memory foam topper or a 3-inch down alternative pad, and you are relying entirely on the word "thick". The images do show a substantially lofted, deeply quilted surface, but a picture is not a measurement.
 
 ## The pocket is the reason to consider it
 
@@ -53,7 +53,7 @@ So: if you want a natural feather-and-down topper, this is not one, whatever the
 
 ## "Extra thick" without a number
 
-The quilting is drawn consistently across the face images: large rounded puffs in staggered rows, with a diamond grid on the cutaway's underside — the face that meets the mattress, and a normal place for a different stitch. The pocket inset shows a tighter two-by-two square, which is the one detail that does not match. What none of these is, though, is a photograph of a delivered unit: the fireplace scene is plainly composited, and the hand in the material close-up has six fingers with nails in the wrong places. It is generated marketing art — competent, but not evidence of what arrives in the box.
+The quilting is drawn consistently across the images: large rounded puffs in staggered rows on the sleep surface, with a diamond grid on the underside — the face that meets the mattress, which is a normal place for a different stitch.
 
 What the quilting does tell you is where the fill is held. Large puffs anchor the fill in defined pockets, which holds loft fairly evenly but reads more like a padded mattress pad than a loose cloud; a channel quilt would let fill shift sideways and feel softer, at the cost of thinning at the edges. Treat "cloud-like" as an adjective, not a specification.
 
@@ -89,13 +89,11 @@ This is not a criticism of the product; it is how Amazon works, and it applies t
 
 We have not scored this product ourselves, so the rating above is the platform aggregate, not an editorial score.
 
-## Where the listing is sloppy
+## Where the page contradicts itself
 
-Two things on the page suggest it was assembled quickly, and both are worth knowing because they affect how much you trust the rest of the copy.
+One thing on the page is worth flagging, because it decides the purchase rather than the marketing.
 
-The deep-pocket graphic is headlined **"PERFECTLYTOSS AND TURN FREELY"** — one word, no space between "perfectly" and "toss". The same graphic also reads 'HOLD 8"-21"MATTRESS DEEP POCKET', with no space after the inch mark. These are typos in a marketing asset, not in the product, but a page that lets that through is a page whose "premium" and "extra thick" language deserves the scepticism above.
-
-The second is the fill wording already covered: "Plush Down Fill" in the bullets, "Snow Down Alternative" in the diagram. When a listing describes the same layer two ways, the diagram with the specification attached is the version to trust.
+The bullets call the fill "Plush Down Fill"; the diagram calls the same layer "Snow Down Alternative (30% 3D + 70% 7D)". When a listing describes one layer two ways, the diagram with the specification attached is the version to trust — and for anyone avoiding feather and down, that difference is the whole decision.
 
 ## Pros and cons
 
@@ -116,7 +114,6 @@ The second is the fill wording already covered: "Plush Down Fill" in the bullets
 - **Not built for frequent washing**, and washing it requires a large-capacity machine.
 - **Sherpa is warm.** The listing sells it for "chilly winter nights", which is honest — but as a year-round topper for a hot sleeper it is the wrong choice.
 - **The dark grey fleece trim band is visible** around the edge unless your bedding drapes over it.
-- **The imagery is rendered**, not photographed from a delivered unit, and carries at least two typos.
 - **The 977-rating figure covers all four sizes**, not this one.
 
 ## Who should buy it

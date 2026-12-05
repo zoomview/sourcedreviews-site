@@ -53,11 +53,11 @@ For a guest room this distinction is more practical than it sounds. If the room 
 
 The word "thick" appears repeatedly — in the title, in the fill name, in the phrase "extra thick" — and a measurement appears nowhere. There is no 2-inch or 3-inch figure, no loft height, no fill weight.
 
-That is a real buying problem, because thickness is the number you would use to decide between this and a 2-inch memory foam pad. The renders show a generously lofted, deeply quilted surface, and the cutaway shows three distinct layers, but a render is an illustration of intent, not a specification. Treat "extra thick" as a marketing adjective until Amazon's question section or the reviews give you a real measurement.
+That is a real buying problem, because thickness is the number you would use to decide between this and a 2-inch memory foam pad. The images show a generously lofted, deeply quilted surface, and the cutaway shows three distinct layers, but a picture is not a specification. Treat "extra thick" as a marketing adjective until Amazon's question section or the reviews give you a real measurement.
 
 ![Manufacturer close-up of a hand pressing into the white sherpa fleece surface, captioned Premium Sherpa Material, with three small icons for softness, touch and breathability](/images/reviews/cymula-sherpa-mattress-topper-full/pick-2.jpg)
 
-The surface itself is sherpa fleece — a deep pile that reads as cloud-like in the listing's renders. One caveat on that close-up: it is generated art, and the hand in it has six fingers. CYMULA markets the surface for "chilly winter nights", which is the honest use case. In a guest room that is often exactly right: guests are cold, guest rooms are under-heated, and a warm surface reads as generous. In a room used year-round by someone who sleeps hot, it is the wrong material regardless of how good the quilting is.
+The surface itself is sherpa fleece — a deep pile that reads as cloud-like in the listing's images. CYMULA markets the surface for "chilly winter nights", which is the honest use case. In a guest room that is often exactly right: guests are cold, guest rooms are under-heated, and a warm surface reads as generous. In a room used year-round by someone who sleeps hot, it is the wrong material regardless of how good the quilting is.
 
 ## Unboxing, fluffing, and a care routine stricter than most
 
@@ -93,9 +93,11 @@ So the number tells you how buyers of the range feel, not how 977 owners of a 54
 
 We have not scored this product ourselves, so the rating above is the platform aggregate, not an editorial score.
 
-## Where the page is careless
+## Where the page contradicts itself
 
-The deep-pocket graphic is headlined **"PERFECTLYTOSS AND TURN FREELY"**, with "perfectly" and "toss" run together as one word, and the line above the sleep diagrams reads 'HOLD 8"-21"MATTRESS DEEP POCKET' with the inch mark jammed against "MATTRESS". These are typos in marketing artwork rather than defects in the product, and they are minor. But they are the same page that calls its fill two different things, so the overall lesson is consistent: trust the diagram with the specification attached, and treat the adjectives as adjectives.
+One thing on the page is worth flagging, because it decides the purchase rather than the marketing.
+
+The bullets call the fill "Plush Down Fill"; the diagram calls the same layer "Snow Down Alternative (30% 3D + 70% 7D)". When a listing describes one layer two ways, the diagram with the specification attached is the version to trust — and for anyone avoiding feather and down, that difference is the whole decision.
 
 ## Pros and cons
 
@@ -116,7 +118,6 @@ The deep-pocket graphic is headlined **"PERFECTLYTOSS AND TURN FREELY"**, with "
 - **Not designed for frequent washing**, and washing needs a large-capacity machine.
 - **Sherpa is warm by design**, which is wrong for a hot sleeper or a year-round topper.
 - **The dark grey fleece side band is visible** unless bedding covers it.
-- **Imagery is rendered rather than photographed**, and contains at least two typographic errors.
 - **The rating is pooled across all four sizes**, so it is not Full-specific.
 - **Bunched surplus skirt on thin mattresses**, the unavoidable consequence of a 21-inch pocket on an 8-inch bed.
 
