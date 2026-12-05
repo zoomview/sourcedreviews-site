@@ -75,6 +75,10 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   'wolfbox-g840s-mirror-dash-cam-review': 'wolfbox-g840s-mirror-dash-cam',
   'wolfbox-mv24a-jump-starter-review': 'wolfbox-mv24a-jump-starter',
   'wolfbox-mf200-air-duster-review': 'wolfbox-mf200-air-duster',
+  // SHOKZ open-ear audio (3 — OpenRun Mini + OpenRun Pro + OpenFit Pro)
+  'shokz-openrun-mini-review': 'shokz-openrun-mini',
+  'shokz-openrun-pro-review': 'shokz-openrun-pro',
+  'shokz-openfit-pro-review': 'shokz-openfit-pro',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */

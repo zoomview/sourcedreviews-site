@@ -1201,6 +1201,54 @@ export default {
     "height": 1500,
     "width": 679
   },
+  "/images/reviews/shokz-openfit-pro/hero.jpg": {
+    "height": 1500,
+    "width": 1011
+  },
+  "/images/reviews/shokz-openfit-pro/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/shokz-openfit-pro/video-audio-engineer.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/shokz-openrun-mini/hero.jpg": {
+    "height": 327,
+    "width": 700
+  },
+  "/images/reviews/shokz-openrun-mini/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/shokz-openrun-mini/video-size-guide.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/shokz-openrun-mini/video-trailsage.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/shokz-openrun-pro/hero.jpg": {
+    "height": 499,
+    "width": 1114
+  },
+  "/images/reviews/shokz-openrun-pro/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/shokz-openrun-pro/pick-1.jpg": {
+    "height": 600,
+    "width": 800
+  },
+  "/images/reviews/shokz-openrun-pro/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/shokz-openrun-pro/video-desfit.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/single-serve-coffee-makers/hero.jpg": {
     "height": 2000,
     "width": 2000
@@ -1950,6 +1998,18 @@ export default {
     "height": 630
   },
   "/og/shark-flexstyle-hd430-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/shokz-openfit-pro-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/shokz-openrun-mini-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/shokz-openrun-pro-review.png": {
     "width": 1200,
     "height": 630
   },

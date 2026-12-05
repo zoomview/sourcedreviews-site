@@ -421,6 +421,27 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"shokz-openfit-pro-review.md": {
+	id: "shokz-openfit-pro-review.md";
+  slug: "shokz-openfit-pro-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"shokz-openrun-mini-review.md": {
+	id: "shokz-openrun-mini-review.md";
+  slug: "shokz-openrun-mini-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"shokz-openrun-pro-review.md": {
+	id: "shokz-openrun-pro-review.md";
+  slug: "shokz-openrun-pro-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "tcl-nxtpaper-14-review.md": {
 	id: "tcl-nxtpaper-14-review.md";
   slug: "tcl-nxtpaper-14-review";
