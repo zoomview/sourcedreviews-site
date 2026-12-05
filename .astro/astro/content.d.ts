@@ -505,6 +505,20 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"tineco-floor-one-s6-master-review.md": {
+	id: "tineco-floor-one-s6-master-review.md";
+  slug: "tineco-floor-one-s6-master-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"tineco-floor-one-stretch-s6-review.md": {
+	id: "tineco-floor-one-stretch-s6-review.md";
+  slug: "tineco-floor-one-stretch-s6-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "ulike-air-10-deluxe-review.md": {
 	id: "ulike-air-10-deluxe-review.md";
   slug: "ulike-air-10-deluxe-review";

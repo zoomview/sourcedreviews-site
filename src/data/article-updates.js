@@ -55,6 +55,8 @@ export default {
   "tcl-tab-10-gen-4-review": "2026-12-02T00:00:00.000Z",
   "tcl-tab-a1-plus-review": "2026-12-02T00:00:00.000Z",
   "tcl-tab-a1-review": "2026-12-02T00:00:00.000Z",
+  "tineco-floor-one-s6-master-review": "2026-12-05T00:00:00.000Z",
+  "tineco-floor-one-stretch-s6-review": "2026-12-05T00:00:00.000Z",
   "ulike-air-10-deluxe-review": "2026-12-02T00:00:00.000Z",
   "ulike-air-10-razor-bundle-review": "2026-12-02T00:00:00.000Z",
   "ulike-air-10-review": "2026-12-02T00:00:00.000Z",

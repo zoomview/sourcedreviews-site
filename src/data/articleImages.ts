@@ -83,6 +83,9 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   'chef-iq-sense-1-probe-review': 'chef-iq-sense-1-probe',
   'chef-iq-sense-2-probe-review': 'chef-iq-sense-2-probe',
   'chef-iq-sense-4-probe-review': 'chef-iq-sense-4-probe',
+  // Tineco wet-dry vacuums (2 — Stretch S6 + S6 Master)
+  'tineco-floor-one-stretch-s6-review': 'tineco-stretch-s6',
+  'tineco-floor-one-s6-master-review': 'tineco-s6-master',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */

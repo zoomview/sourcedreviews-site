@@ -302,16 +302,16 @@ export default {
     "width": 1280
   },
   "/images/reviews/chef-iq-sense-4-probe/hero.jpg": {
-    "height": 600,
-    "width": 1464
+    "height": 486,
+    "width": 459
   },
   "/images/reviews/chef-iq-sense-4-probe/lead.jpg": {
     "height": 900,
     "width": 1600
   },
   "/images/reviews/chef-iq-sense-4-probe/pick-1.jpg": {
-    "height": 486,
-    "width": 459
+    "height": 600,
+    "width": 1464
   },
   "/images/reviews/chef-iq-sense-4-probe/pick-2.jpg": {
     "height": 600,
@@ -1733,6 +1733,46 @@ export default {
     "height": 720,
     "width": 1280
   },
+  "/images/reviews/tineco-s6-master/hero.jpg": {
+    "height": 1500,
+    "width": 1240
+  },
+  "/images/reviews/tineco-s6-master/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/tineco-s6-master/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/tineco-s6-master/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/tineco-s6-master/video-s6-review.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/tineco-stretch-s6/hero.jpg": {
+    "height": 1500,
+    "width": 1408
+  },
+  "/images/reviews/tineco-stretch-s6/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/tineco-stretch-s6/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/tineco-stretch-s6/video-erin-lawrence.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/tineco-stretch-s6/video-french-glow.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/ulike-air-10/hero.jpg": {
     "height": 1500,
     "width": 1463
@@ -2106,6 +2146,14 @@ export default {
     "height": 630
   },
   "/og/timeline-mitopure-urolithin-a-softgels-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/tineco-floor-one-s6-master-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/tineco-floor-one-stretch-s6-review.png": {
     "width": 1200,
     "height": 630
   },
