@@ -51,16 +51,10 @@ That covers a surprising amount of real cooking: two steaks at different donenes
 
 Four probes is for a different scale of cooking — a smoker with several shoulders, a holiday kitchen running two ovens. Most people do not cook that way most of the time, and the extra probes bring a bigger price and a bigger case to store.
 
-<div class="yt-facade" data-video-id="u8q3ccCGx6o" data-video-title="Chef iQ Smart Thermometer Review">
-  <div class="yt-facade__media">
-    <img class="yt-facade__thumb" src="/images/reviews/chef-iq-sense-2-probe/video-review.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="YouTube thumbnail for a Chef iQ smart thermometer review">
-    <button class="yt-facade__button" type="button" aria-label="Play the Chef iQ smart thermometer review on YouTube">
-      <span class="yt-facade__icon" aria-hidden="true"></span>
-      <span class="yt-facade__label">Watch on YouTube</span>
-    </button>
-  </div>
   <p class="yt-facade__meta"><strong>Let's talk about it</strong> — "Chef iQ Smart Thermometer Review!", YouTube. The video loads from YouTube only when you press play.</p>
 </div>
+
+![Manufacturer graphic from the CHEF iQ Sense listing](/images/reviews/chef-iq-sense-2-probe/pick-2.jpg)
 
 ## The app is the interface
 
@@ -69,6 +63,15 @@ There is no display on the hub. Temperatures, the ambient reading, flip reminder
 That is fine if you always have a phone to hand, and it is a genuine limitation if you do not. A thermometer with a physical readout keeps working when your phone is charging in another room. This one does not.
 
 The WiFi link is what makes the app useful at distance: the probes talk to the hub locally and the hub joins your network, so you can watch the cook from inside the house instead of standing next to the grill. "Unlimited range" means exactly that — as far as your WiFi reaches — not literally unlimited.
+
+<div class="yt-facade" data-video-id="u8q3ccCGx6o" data-video-title="Chef iQ Smart Thermometer Review">
+  <div class="yt-facade__media">
+    <img class="yt-facade__thumb" src="/images/reviews/chef-iq-sense-2-probe/video-review.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="YouTube thumbnail for a Chef iQ smart thermometer review">
+    <button class="yt-facade__button" type="button" aria-label="Play the Chef iQ smart thermometer review on YouTube">
+      <span class="yt-facade__icon" aria-hidden="true"></span>
+      <span class="yt-facade__label">Watch on YouTube</span>
+    </button>
+  </div>
 
 ## The trade-offs
 
@@ -83,8 +86,6 @@ The WiFi link is what makes the app useful at distance: the probes talk to the h
 **1000°F is a tolerance, not a target.** It tells you the hardware survives a hot grill; it does not tell you what to cook to.
 
 **You still need a plan for the second probe.** If you only ever cook one thing, the extra probe is spare rather than useful.
-
-![Manufacturer graphic from the CHEF iQ Sense listing](/images/reviews/chef-iq-sense-2-probe/pick-2.jpg)
 
 ## Who should buy it
 

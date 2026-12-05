@@ -58,6 +58,8 @@ If that is not your cooking, four probes is three probes too many, and this is n
   <p class="yt-facade__meta"><strong>Ballistic BBQ</strong> — "Ribeye Steak On The Grill! | Chef IQ Smart Thermometer Review", YouTube. A grilling channel testing the thermometer on steak. The video loads from YouTube only when you press play.</p>
 </div>
 
+![Manufacturer graphic showing how the CHEF iQ Sense measures temperature through the cook](/images/reviews/chef-iq-sense-4-probe/pick-2.jpg)
+
 ## "Unlimited range" means your WiFi, not the world
 
 The listing says "WiFi unlimited range", and the honest reading is: the hub connects to your home WiFi, so the app works anywhere your phone has internet. That is a real improvement over Bluetooth, which drops at roughly 10 metres and through a wall.
@@ -83,8 +85,6 @@ That is worth weighing. A thermometer with a physical display keeps working when
 **The 2,289 ratings are shared.** This listing, the two-probe version and the one-probe version sit under one parent, so the rating figure covers all three. It is not 2,289 buyers of the four-probe pack.
 
 **You are paying for probes you may not use.** If you cook one protein at a time, the extra probes sit in the drawer.
-
-![Manufacturer graphic showing how the CHEF iQ Sense measures temperature through the cook](/images/reviews/chef-iq-sense-4-probe/pick-2.jpg)
 
 ## Who should buy it
 

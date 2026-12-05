@@ -50,16 +50,10 @@ The probe here carries the same **four internal temperature sensors** as the pro
 
 So the honest comparison is: same measurement quality, fewer simultaneous readings. If you cook one thing at a time, you lose nothing.
 
-<div class="yt-facade" data-video-id="bD6hc8HN6EM" data-video-title="CHEF iQ Sense Smart Wireless Meat Thermometer REVIEW - Smoked Roast Beef">
-  <div class="yt-facade__media">
-    <img class="yt-facade__thumb" src="/images/reviews/chef-iq-sense-1-probe/video-review.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="YouTube thumbnail for a CHEF iQ Sense review cooking smoked roast beef">
-    <button class="yt-facade__button" type="button" aria-label="Play the CHEF iQ Sense smoked roast beef review on YouTube">
-      <span class="yt-facade__icon" aria-hidden="true"></span>
-      <span class="yt-facade__label">Watch on YouTube</span>
-    </button>
-  </div>
   <p class="yt-facade__meta"><strong>Dad Got This</strong> — "CHEF iQ Sense Smart Wireless Meat Thermometer REVIEW | Smoked Roast Beef!", YouTube. A long cook on a smoker, which is the use case where a wireless probe earns its keep. The video loads from YouTube only when you press play.</p>
 </div>
+
+![Manufacturer graphic from the CHEF iQ Sense listing showing how the probe tracks internal temperature](/images/reviews/chef-iq-sense-1-probe/pick-2.jpg)
 
 ## Where one probe runs out
 
@@ -68,6 +62,15 @@ The limitation is not accuracy, it is parallel cooking.
 One probe means one temperature at a time. If you are reverse-searing two steaks to different doneness, or running a chicken and a joint in the same oven, you will be moving the probe between them and guessing at the second. That is exactly the situation the two-probe version exists for.
 
 There is a middle path some people take: buy the one-probe pack now, and if you find yourself wanting a second reading, buy the two-probe version later and keep the single as a spare. That is a reasonable way to avoid over-buying, as long as you are honest that it costs more in total than choosing correctly the first time.
+
+<div class="yt-facade" data-video-id="bD6hc8HN6EM" data-video-title="CHEF iQ Sense Smart Wireless Meat Thermometer REVIEW - Smoked Roast Beef">
+  <div class="yt-facade__media">
+    <img class="yt-facade__thumb" src="/images/reviews/chef-iq-sense-1-probe/video-review.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="YouTube thumbnail for a CHEF iQ Sense review cooking smoked roast beef">
+    <button class="yt-facade__button" type="button" aria-label="Play the CHEF iQ Sense smoked roast beef review on YouTube">
+      <span class="yt-facade__icon" aria-hidden="true"></span>
+      <span class="yt-facade__label">Watch on YouTube</span>
+    </button>
+  </div>
 
 ## The trade-offs
 
@@ -84,8 +87,6 @@ There is a middle path some people take: buy the one-probe pack now, and if you 
 **The 2,289 ratings are pooled.** This figure covers the one-, two- and four-probe listings together, so it is not 2,289 buyers of the single-probe pack.
 
 **1000°F is a tolerance, not a target.** It says the probe survives a hot grill.
-
-![Manufacturer graphic from the CHEF iQ Sense listing showing how the probe tracks internal temperature](/images/reviews/chef-iq-sense-1-probe/pick-2.jpg)
 
 ## Who should buy it
 
