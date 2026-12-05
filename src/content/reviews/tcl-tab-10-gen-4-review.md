@@ -54,9 +54,9 @@ A 10.1-inch IPS panel at 1920 by 1200 in a 16:10 shape is a sensible spec for th
 
 But there is a genuine gap in the specification, and it is worth naming rather than glossing over: neither TCL's product page nor the Amazon listing publishes a refresh rate for this model. The two A1 tablets in this range state theirs plainly — 120Hz and an adaptive 90Hz — so the absence here reads as a deliberate omission rather than an oversight. It also means you cannot know whether you are getting 60Hz or something higher, and if you are used to a 90Hz or 120Hz panel elsewhere, the scrolling on this tablet may look less smooth than you expect.
 
-![TCL TAB 10 Gen 4 graphic showing the 6000mAh battery and a note that fast charging up to 18W requires a compatible PD charger that is not included](/images/reviews/tcl-tab-10-gen-4/pick-2.jpg)
-
 ## The MediaTek chip and the 6,000mAh battery are where the compromises are
+
+![TCL TAB 10 Gen 4 graphic showing the 6000mAh battery and a note that fast charging up to 18W requires a compatible PD charger that is not included](/images/reviews/tcl-tab-10-gen-4/pick-2.jpg)
 
 The MT8786V is the least powerful processor across these three tablets, and TCL frames NXTURBO as much around power consumption and system efficiency as around raw speed — which is a reasonable way to describe a chip whose job is running a reader, a video player, and a browser without draining the battery by lunch.
 
@@ -72,9 +72,9 @@ This is the clearest line between the TAB 10 Gen 4 and the two A1 models. The A1
 
 That is a deliberate trade rather than a failure. The reasoning holds together: for a child, a launcher with a curated set of categories, a parent-facing control panel, and a reading mode that is easier on the eyes is worth more than a set of AI writing tools aimed at a working adult. It also means this tablet will age differently from its siblings — Android 15 is one version behind the Android 16 on the A1 models, and support windows for the two are likely to differ.
 
-![TCL TAB 10 Gen 4 graphic showing the instant face unlock feature with a tablet held in front of a user](/images/reviews/tcl-tab-10-gen-4/pick-4.jpg)
-
 ## Face unlock, cameras, and the parent-facing software
+
+![TCL TAB 10 Gen 4 graphic showing the instant face unlock feature with a tablet held in front of a user](/images/reviews/tcl-tab-10-gen-4/pick-4.jpg)
 
 The front camera is 5MP and the rear camera is 8MP, and the tablet can unlock from the front-facing camera rather than asking a child to remember a PIN or a pattern. For a device that lives on a coffee table and belongs to a six-year-old, that is a meaningful convenience for whoever is the parent.
 

@@ -43,13 +43,13 @@ Everything else about the A1 Plus is either adequate or, in a couple of specific
 
 The color figure is the one that matters most, and it is the one that would have been trimmed first in a cheaper design. 100% sRGB coverage means the reds, greens, and blues are accurate against the standard rather than approximated. Techaeris confirmed DC dimming, meaning the panel holds brightness steady rather than pulsing to control it — the detail that separates a screen you can read in a dark room from one you cannot. TCL also puts the display through TÜV Rheinland's hardware-level low blue light certification, which addresses the same concern from the other direction.
 
-![TCL TAB A1 Plus performance graphic showing the Snapdragon 4 Gen 2 processor and LPDDR5 memory](/images/reviews/tcl-tab-a1-plus/pick-2.jpg)
-
 The 3:2 aspect ratio is worth pausing on, because it is the most consequential difference from the other tablets in this range and it is not a spec sheet item. A 3:2 screen is closer to the proportions of a printed page, which makes it noticeably more comfortable for reading documents, textbooks, and long articles. The 16:10 screens in the rest of TCL's range are wider, which suits video better and books worse.
 
 ## Performance is where the published reviews split
 
 The Snapdragon 4 Gen 2 is a 2023-vintage chip built on 4nm silicon, paired with Adreno 613 graphics and LPDDR5 memory. Every published review of this tablet acknowledges that it is not a fast processor. What they disagree about is how much that matters.
+
+![TCL TAB A1 Plus performance graphic showing the Snapdragon 4 Gen 2 processor and LPDDR5 memory](/images/reviews/tcl-tab-a1-plus/pick-2.jpg)
 
 Techaeris rated the tablet 9.0 out of 10 and observed the Adreno 613 dropping frames on demanding 3D workloads. In other words, the tablet handles reading, video, browsing, and the writing tools without trouble, and struggles specifically with graphics-heavy games. WIRED reached the same conclusion from the other direction, calling it a good everyday tablet and explicitly not a gaming machine.
 
@@ -67,11 +67,11 @@ TCL ships the A1 Plus with Gemini, Circle to Search, Writing Assist, Text Assist
 
 The multitasking layer is more conventional and just as useful. Split-screen, floating windows, Extend Mode, and Mirror Mode cover the practical cases: taking notes during a lecture, keeping a meeting app visible while checking a document, and using the tablet as a second display for a computer. PCMag listed the AI suite among the tablet's genuine strengths, which is not a small thing in a budget product.
 
+![TCL TAB A1 Plus multitasking graphic showing split screen, floating windows, Extend Mode, and Mirror Mode](/images/reviews/tcl-tab-a1-plus/pick-5.jpg)
+
 ## Battery, storage, and the parts nobody mentions
 
 The 8,000mAh cell with 20W charging is the strongest battery specification in TCL's tablet range, and both A1 models share it. As noted above, PCMag's experience of the endurance was below average. Storage is 128GB internally with a microSD slot that accepts cards up to 2TB, and a 256GB version of the tablet exists in the range.
-
-![TCL TAB A1 Plus multitasking graphic showing split screen, floating windows, Extend Mode, and Mirror Mode](/images/reviews/tcl-tab-a1-plus/pick-5.jpg)
 
 ![TCL TAB A1 Plus charging graphic showing the 8000mAh battery and 20W fast charging](/images/reviews/tcl-tab-a1-plus/pick-6.jpg)
 

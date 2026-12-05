@@ -51,11 +51,11 @@ An adaptive 90Hz panel at 2.1K resolution on an 11-inch screen is a strong combi
 
 The brightness figure is where care is required. The Amazon listing advertises 650 nits, which is a peak number and the best the screen will do. The Gadgeteer, in its comparison of the standard A1 against the paper-display NxTPAPER version, reports TCL rates the standard A1 at 500 nits typical. Both numbers are describing the same panel: 500 nits is what you should expect in ordinary use, and 650 nits is what it reaches under the right conditions. If you are buying for use near a window, judge the 500 and treat the 650 as a bonus.
 
-![TCL TAB A1 processor graphic showing the MediaTek Helio G100 chip with NXTURBO optimization and Android 16](/images/reviews/tcl-tab-a1/pick-2.jpg)
-
 Notebookcheck's launch coverage of the A1 and the A1 NxTPAPER described the pair as affordable 11-inch tablets built around a 90Hz display, an 8,000mAh battery, and the Helio G100 — with the NxTPAPER model adding a paper-like screen and a bundled stylus. That framing is accurate for the standard A1 as well: this is a tablet positioned around the display and the battery rather than around processing power.
 
 ## The Helio G100 is the reason this tablet is affordable
+
+![TCL TAB A1 processor graphic showing the MediaTek Helio G100 chip with NXTURBO optimization and Android 16](/images/reviews/tcl-tab-a1/pick-2.jpg)
 
 The MediaTek Helio G100 is a 6nm octa-core chip, and TCL pairs it with NXTURBO, its hardware-software optimization layer for smoother multitasking, faster app response, and better efficiency. In practice this is a chip built for the job of running reading apps, video, a browser, and the writing tools — not for games.
 
@@ -79,8 +79,6 @@ The multitasking layer is worth a mention because it is what makes an 11-inch An
 
 TCL's T-Pen 2 stylus registers 4,096 levels of pressure, and it is a genuinely good stylus for note-taking. It is also not in the box with this tablet. It ships with the separate NxTPAPER edition of the A1, which is the version with the paper-like matte display, and it is sold on its own for the standard A1 — the tablet's own marketing graphic says so explicitly. If you want a tablet that ships with a pen as standard, the model we cover that does is the [TCL NXTPAPER 14](/reviews/tcl-nxtpaper-14-review/), a 14.3-inch reading and handwriting tablet with a 4,096-level T-PEN in the box.
 
-![TCL TAB A1 battery graphic showing the 8000mAh cell](/images/reviews/tcl-tab-a1/pick-6.jpg)
-
 If note-taking with a stylus is a core requirement, buy the NxTPAPER version instead. If you want a stylus with the conventional display, budget for it separately.
 
 ## Cameras, build, and battery
@@ -90,6 +88,8 @@ The 5MP front camera is centered on the long edge, which is the correct placemen
 ![TCL TAB A1 camera graphic showing the 5MP front and 8MP rear cameras](/images/reviews/tcl-tab-a1/cameras.jpg)
 
 The 8,000mAh battery and 20W charging are identical to the A1 Plus, which makes them the strongest battery specification in TCL's tablet range. Whether that translates into all-day endurance is less certain for this model than for the bigger one: the A1 Plus received published hands-on battery testing that came out below average despite a cell of the same size, and we have no comparable hands-on data for the A1. We would expect a similar outcome and would not promise otherwise.
+
+![TCL TAB A1 battery graphic showing the 8000mAh cell](/images/reviews/tcl-tab-a1/pick-6.jpg)
 
 ![TCL TAB A1 dimensions graphic showing 0.24 inch thickness, 9.41 by 6.11 inches, 0.95 pounds, and the box contents including a USB-C cable and user manual](/images/reviews/tcl-tab-a1/dimensions.jpg)
 
