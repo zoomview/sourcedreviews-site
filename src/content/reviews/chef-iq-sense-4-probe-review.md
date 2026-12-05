@@ -47,8 +47,6 @@ A two-zone grill with a chicken on one side and steaks on the other. A smoker wi
 
 If that is not your cooking, four probes is three probes too many, and this is not the version to buy.
 
-![Manufacturer graphic showing how the CHEF iQ Sense measures temperature through the cook](/images/reviews/chef-iq-sense-4-probe/pick-2.jpg)
-
 <div class="yt-facade" data-video-id="zA8nLa4IQJU" data-video-title="Ribeye Steak On The Grill! Chef IQ Smart Thermometer Review">
   <div class="yt-facade__media">
     <img class="yt-facade__thumb" src="/images/reviews/chef-iq-sense-4-probe/video-ballistic-bbq.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="YouTube thumbnail for a Ballistic BBQ review of the Chef iQ smart thermometer">
@@ -85,6 +83,8 @@ That is worth weighing. A thermometer with a physical display keeps working when
 **The 2,289 ratings are shared.** This listing, the two-probe version and the one-probe version sit under one parent, so the rating figure covers all three. It is not 2,289 buyers of the four-probe pack.
 
 **You are paying for probes you may not use.** If you cook one protein at a time, the extra probes sit in the drawer.
+
+![Manufacturer graphic showing how the CHEF iQ Sense measures temperature through the cook](/images/reviews/chef-iq-sense-4-probe/pick-2.jpg)
 
 ## Who should buy it
 

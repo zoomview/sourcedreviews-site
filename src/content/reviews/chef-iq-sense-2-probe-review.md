@@ -51,8 +51,6 @@ That covers a surprising amount of real cooking: two steaks at different donenes
 
 Four probes is for a different scale of cooking — a smoker with several shoulders, a holiday kitchen running two ovens. Most people do not cook that way most of the time, and the extra probes bring a bigger price and a bigger case to store.
 
-![Manufacturer graphic from the CHEF iQ Sense listing](/images/reviews/chef-iq-sense-2-probe/pick-2.jpg)
-
 <div class="yt-facade" data-video-id="u8q3ccCGx6o" data-video-title="Chef iQ Smart Thermometer Review">
   <div class="yt-facade__media">
     <img class="yt-facade__thumb" src="/images/reviews/chef-iq-sense-2-probe/video-review.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="YouTube thumbnail for a Chef iQ smart thermometer review">
@@ -85,6 +83,8 @@ The WiFi link is what makes the app useful at distance: the probes talk to the h
 **1000°F is a tolerance, not a target.** It tells you the hardware survives a hot grill; it does not tell you what to cook to.
 
 **You still need a plan for the second probe.** If you only ever cook one thing, the extra probe is spare rather than useful.
+
+![Manufacturer graphic from the CHEF iQ Sense listing](/images/reviews/chef-iq-sense-2-probe/pick-2.jpg)
 
 ## Who should buy it
 
