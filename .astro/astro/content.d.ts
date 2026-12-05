@@ -344,6 +344,27 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"dr-matthew-cortisol-support-women-review.md": {
+	id: "dr-matthew-cortisol-support-women-review.md";
+  slug: "dr-matthew-cortisol-support-women-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"dr-matthew-magnesium-sleep-powder-review.md": {
+	id: "dr-matthew-magnesium-sleep-powder-review.md";
+  slug: "dr-matthew-magnesium-sleep-powder-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"dr-matthew-prebiotics-probiotics-review.md": {
+	id: "dr-matthew-prebiotics-probiotics-review.md";
+  slug: "dr-matthew-prebiotics-probiotics-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "goldenmate-1000va-ups-review.md": {
 	id: "goldenmate-1000va-ups-review.md";
   slug: "goldenmate-1000va-ups-review";

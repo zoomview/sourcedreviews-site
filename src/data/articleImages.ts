@@ -89,6 +89,10 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   // Organics Ocean supplements (2 — D3+K2 + black seed oil)
   'organics-ocean-better-d3-k2-review': 'organics-ocean-better-d3-k2',
   'organics-ocean-better-black-seed-oil-review': 'organics-ocean-better-black-seed-oil',
+  // Dr. Matthew supplements (3 — probiotics + magnesium sleep + cortisol)
+  'dr-matthew-prebiotics-probiotics-review': 'dr-matthew-prebiotics-probiotics',
+  'dr-matthew-magnesium-sleep-powder-review': 'dr-matthew-magnesium-sleep-powder',
+  'dr-matthew-cortisol-support-women-review': 'dr-matthew-cortisol-support-women',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */

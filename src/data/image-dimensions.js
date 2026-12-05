@@ -453,6 +453,50 @@ export default {
     "height": 1254,
     "width": 1254
   },
+  "/images/reviews/dr-matthew-cortisol-support-women/hero.jpg": {
+    "height": 1416,
+    "width": 1500
+  },
+  "/images/reviews/dr-matthew-cortisol-support-women/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/dr-matthew-cortisol-support-women/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dr-matthew-cortisol-support-women/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dr-matthew-magnesium-sleep-powder/hero.jpg": {
+    "height": 1006,
+    "width": 988
+  },
+  "/images/reviews/dr-matthew-magnesium-sleep-powder/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/dr-matthew-magnesium-sleep-powder/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dr-matthew-prebiotics-probiotics/hero.jpg": {
+    "height": 1234,
+    "width": 1256
+  },
+  "/images/reviews/dr-matthew-prebiotics-probiotics/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/dr-matthew-prebiotics-probiotics/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dr-matthew-prebiotics-probiotics/video-probiotics-guide.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/drip-coffee-makers/hero.jpg": {
     "height": 2000,
     "width": 2000
@@ -2090,6 +2134,18 @@ export default {
     "height": 630
   },
   "/og/cymula-sherpa-mattress-topper-queen-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/dr-matthew-cortisol-support-women-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/dr-matthew-magnesium-sleep-powder-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/dr-matthew-prebiotics-probiotics-review.png": {
     "width": 1200,
     "height": 630
   },
