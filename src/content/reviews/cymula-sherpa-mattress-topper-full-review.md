@@ -55,9 +55,9 @@ The word "thick" appears repeatedly — in the title, in the fill name, in the p
 
 That is a real buying problem, because thickness is the number you would use to decide between this and a 2-inch memory foam pad. The images show a generously lofted, deeply quilted surface, and the cutaway shows three distinct layers, but a picture is not a specification. Treat "extra thick" as a marketing adjective until Amazon's question section or the reviews give you a real measurement.
 
-![Manufacturer close-up of a hand pressing into the white sherpa fleece surface, captioned Premium Sherpa Material, with three small icons for softness, touch and breathability](/images/reviews/cymula-sherpa-mattress-topper-full/pick-2.jpg)
-
 The surface itself is sherpa fleece — a deep pile that reads as cloud-like in the listing's images. CYMULA markets the surface for "chilly winter nights", which is the honest use case. In a guest room that is often exactly right: guests are cold, guest rooms are under-heated, and a warm surface reads as generous. In a room used year-round by someone who sleeps hot, it is the wrong material regardless of how good the quilting is.
+
+![Manufacturer close-up of a hand pressing into the white sherpa fleece surface, captioned Premium Sherpa Material, with three small icons for softness, touch and breathability](/images/reviews/cymula-sherpa-mattress-topper-full/pick-2.jpg)
 
 ## Unboxing, fluffing, and a care routine stricter than most
 

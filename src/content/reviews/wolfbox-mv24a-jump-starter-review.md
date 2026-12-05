@@ -32,7 +32,7 @@ We reviewed this by reading the listing in full, reading its specification table
 
 The form factor is the strongest part of the pitch. It is small enough to live under a seat and light enough to carry, which matters more than any specification — a jump pack in your garage is a jump pack you do not have when you need it.
 
-![WOLFBOX MV24A jump starter shown with its jumper cables and compressor hose](/images/reviews/wolfbox-mv24a-jump-starter/pick-1.jpg)
+![Manufacturer graphic showing the three steps to jump start a car: attach the clamps, check the indicator turns green, start the vehicle](/images/reviews/wolfbox-mv24a-jump-starter/pick-2.jpg)
 
 ## The 4000A number is peak, not what your starter draws
 
@@ -57,8 +57,6 @@ Lithium packs also self-discharge and dislike being stored empty or at temperatu
 The practical limitation is duty cycle. Small compressors heat up and need to rest, and the listing does not publish a duty cycle figure. If you are inflating one tyre that is low, you will not notice. If you are inflating four from flat, you may.
 
 One genuine advantage of the combined unit: the pressure readout and auto-stop are usually integrated, so you set a target and it stops there. That is a real quality-of-life improvement over a cheap inflator with an analogue gauge you have to watch.
-
-![Close-up of the WOLFBOX jump starter clamp and cable arrangement](/images/reviews/wolfbox-mv24a-jump-starter/pick-2.jpg)
 
 ## What the independent test showed
 

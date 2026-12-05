@@ -53,8 +53,6 @@ That said, the brushless motor and the three-speed control are the right ingredi
 
 The brushes are the part buyers underestimate. Air moves loose dust; it does not remove the film that has bonded to a fan blade. A brush plus air does.
 
-![WOLFBOX MF200 air duster shown in use around computer and household equipment](/images/reviews/wolfbox-mf200-air-duster/pick-2.jpg)
-
 ## What the independent test showed
 
 <div class="yt-facade" data-video-id="cxjM6jJdgPk" data-video-title="The WOLFBOX MF200 Just Fixed Everything We Didn't Like About the MF100">

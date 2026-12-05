@@ -54,14 +54,6 @@ The two independent videos below both address it directly. The short one explain
 
 The practical test is not complicated: measure around your head where the band would sit, and compare it against the size guidance. What you are trying to avoid is the failure mode that ruins bone conduction — a band that is loose enough to slide, because once the transducers drift off the cheekbone you lose both volume and bass, and you end up turning the volume up to compensate, which is exactly what the open-ear design was supposed to prevent.
 
-<div class="yt-facade" data-video-id="SFpMt2xM_Fk" data-video-title="Shokz OpenRun Mini are shockingly good bone conduction headphones for runners and cyclists">
-  <div class="yt-facade__media">
-    <img class="yt-facade__thumb" src="/images/reviews/shokz-openrun-mini/video-trailsage.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="YouTube thumbnail for a TrailSage review of the Shokz OpenRun Mini">
-    <button class="yt-facade__button" type="button" aria-label="Play the TrailSage Shokz OpenRun Mini review on YouTube">
-      <span class="yt-facade__icon" aria-hidden="true"></span>
-      <span class="yt-facade__label">Watch on YouTube</span>
-    </button>
-  </div>
   <p class="yt-facade__meta"><strong>TrailSage</strong> — "Shokz OpenRun Mini are shockingly good bone conduction headphones for runners and cyclists", published November 2022. A long-term review from a running channel. The video loads from YouTube only when you press play.</p>
 </div>
 
@@ -74,6 +66,15 @@ It is worth being clear about the trade, because buyers often expect these to so
 **Bass is limited by physics.** A transducer vibrating your cheekbone cannot move air the way a sealed earbud can. Speech and podcasts come through clearly, which is what most runners actually listen to. Music with a heavy low end will sound thin compared to any in-ear.
 
 **Volume has to compete with the world.** Because nothing seals your ear, you will run the volume higher outdoors than indoors, and at high volume these can be audible to people standing near you. That is a real consideration on a quiet train.
+
+<div class="yt-facade" data-video-id="SFpMt2xM_Fk" data-video-title="Shokz OpenRun Mini are shockingly good bone conduction headphones for runners and cyclists">
+  <div class="yt-facade__media">
+    <img class="yt-facade__thumb" src="/images/reviews/shokz-openrun-mini/video-trailsage.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="YouTube thumbnail for a TrailSage review of the Shokz OpenRun Mini">
+    <button class="yt-facade__button" type="button" aria-label="Play the TrailSage Shokz OpenRun Mini review on YouTube">
+      <span class="yt-facade__icon" aria-hidden="true"></span>
+      <span class="yt-facade__label">Watch on YouTube</span>
+    </button>
+  </div>
 
 ## The trade-offs
 

@@ -51,8 +51,6 @@ The honest way to read "rich bass" on a bone conduction headphone is relative: i
 
 The 8.5 ohm impedance figure in the specification table is unusually low for headphones, and it is part of how the driver is driven harder for low-end output.
 
-![Manufacturer feature image from the SHOKZ OpenRun Pro listing](/images/reviews/shokz-openrun-pro/pick-2.jpg)
-
 <div class="yt-facade" data-video-id="M3xrcsCGnSY" data-video-title="Shokz OpenRun Pro Review - Bone conduction headphones that sound good">
   <div class="yt-facade__media">
     <img class="yt-facade__thumb" src="/images/reviews/shokz-openrun-pro/video-desfit.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="YouTube thumbnail for the DesFit review of the Shokz OpenRun Pro">
@@ -85,6 +83,8 @@ If you are comparing prices across listings and one looks conspicuously cheaper,
 **Standard or Mini.** Both exist for this model. Same fit logic as the rest of the range: measure, do not guess.
 
 **Volume leaks at high settings.** Open-ear means people near you can hear it when you turn it up outdoors.
+
+![Manufacturer graphic titled Open-Ear Comfort showing athletes wearing the headphones during workouts](/images/reviews/shokz-openrun-pro/pick-2.jpg)
 
 ## Who should buy it
 

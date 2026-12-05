@@ -39,8 +39,6 @@ Practically, that range cuts both ways. On a deep mattress, a 21-inch pocket mea
 
 That graphic is where the pocket claim is made, and it is worth reading the label literally: the deep pocket is stated as 8 to 21 inches, with no narrower range given for the Queen than for the other sizes.
 
-![Manufacturer cutaway diagram of the topper showing three layers: a thicker sherpa fleece cover, a synthetic snow down alternative fill labelled 30% 3D and 70% 7D, and an 8 to 21 inch deep pocket](/images/reviews/cymula-sherpa-mattress-topper-queen/pick-2.jpg)
-
 ## What the filling actually is
 
 This is where the listing contradicts itself, and it is worth being precise about it.
@@ -50,6 +48,8 @@ The bullet points say the topper "uses Plush Down Fill beneath its quilted surfa
 Down alternative means synthetic. In this case the graphic specifies a blend of 3-denier and 7-denier fibre. Denier is a measure of fibre thickness, and a 30/70 mix of finer and coarser fibre is a standard way to get a fill that feels soft on the surface while retaining some spring — finer fibres give the soft hand, coarser ones resist collapsing. That is general textile practice, not a tested claim about this topper, because no test data is published.
 
 So: if you want a natural feather-and-down topper, this is not one, whatever the bullet says. If you specifically want to avoid feather and down — allergies, asthma, vegan households — the synthetic fill is likely what you want, and the graphic is the reliable statement rather than the bullet. The listing never gives a fill weight in grams or ounces, and never gives a cover fibre content percentage, so neither the loft nor the shell can be assessed numerically.
+
+![Manufacturer cutaway diagram of the topper showing three layers: a thicker sherpa fleece cover, a synthetic snow down alternative fill labelled 30% 3D and 70% 7D, and an 8 to 21 inch deep pocket](/images/reviews/cymula-sherpa-mattress-topper-queen/pick-2.jpg)
 
 ## "Extra thick" without a number
 
