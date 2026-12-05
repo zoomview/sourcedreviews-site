@@ -39,6 +39,8 @@ export default {
   "grownsy-easeclean-pro-bottle-washer-review": "2026-12-02T00:00:00.000Z",
   "merach-q1s-rowing-machine-review": "2026-12-03T00:00:00.000Z",
   "merach-under-desk-elliptical-review": "2026-12-03T00:00:00.000Z",
+  "organics-ocean-better-black-seed-oil-review": "2026-12-05T00:00:00.000Z",
+  "organics-ocean-better-d3-k2-review": "2026-12-05T00:00:00.000Z",
   "resilia-aged-garlic-softgels-review": "2026-12-02T00:00:00.000Z",
   "resilia-ceylon-cinnamon-review": "2026-12-02T00:00:00.000Z",
   "resilia-oil-of-oregano-softgels-review": "2026-12-02T00:00:00.000Z",

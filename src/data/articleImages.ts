@@ -86,6 +86,9 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   // Tineco wet-dry vacuums (2 — Stretch S6 + S6 Master)
   'tineco-floor-one-stretch-s6-review': 'tineco-stretch-s6',
   'tineco-floor-one-s6-master-review': 'tineco-s6-master',
+  // Organics Ocean supplements (2 — D3+K2 + black seed oil)
+  'organics-ocean-better-d3-k2-review': 'organics-ocean-better-d3-k2',
+  'organics-ocean-better-black-seed-oil-review': 'organics-ocean-better-black-seed-oil',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */

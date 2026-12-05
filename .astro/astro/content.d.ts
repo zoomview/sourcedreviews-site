@@ -393,6 +393,20 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"organics-ocean-better-black-seed-oil-review.md": {
+	id: "organics-ocean-better-black-seed-oil-review.md";
+  slug: "organics-ocean-better-black-seed-oil-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"organics-ocean-better-d3-k2-review.md": {
+	id: "organics-ocean-better-d3-k2-review.md";
+  slug: "organics-ocean-better-d3-k2-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "resilia-aged-garlic-softgels-review.md": {
 	id: "resilia-aged-garlic-softgels-review.md";
   slug: "resilia-aged-garlic-softgels-review";

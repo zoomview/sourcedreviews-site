@@ -913,6 +913,42 @@ export default {
     "height": 720,
     "width": 1280
   },
+  "/images/reviews/organics-ocean-better-black-seed-oil/hero.jpg": {
+    "height": 1421,
+    "width": 1036
+  },
+  "/images/reviews/organics-ocean-better-black-seed-oil/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/organics-ocean-better-black-seed-oil/pick-1.jpg": {
+    "height": 1364,
+    "width": 1822
+  },
+  "/images/reviews/organics-ocean-better-black-seed-oil/video-bethany.jpg": {
+    "height": 480,
+    "width": 640
+  },
+  "/images/reviews/organics-ocean-better-d3-k2/hero.jpg": {
+    "height": 1421,
+    "width": 1036
+  },
+  "/images/reviews/organics-ocean-better-d3-k2/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/organics-ocean-better-d3-k2/pick-1.jpg": {
+    "height": 1364,
+    "width": 1822
+  },
+  "/images/reviews/organics-ocean-better-d3-k2/video-brandon.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/organics-ocean-better-d3-k2/video-successjax.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/portable-induction/hero.jpg": {
     "height": 1600,
     "width": 1600
@@ -2082,6 +2118,14 @@ export default {
     "height": 630
   },
   "/og/merach-under-desk-elliptical-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/organics-ocean-better-black-seed-oil-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/organics-ocean-better-d3-k2-review.png": {
     "width": 1200,
     "height": 630
   },
