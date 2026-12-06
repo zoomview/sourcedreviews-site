@@ -95,6 +95,9 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   'dr-matthew-cortisol-support-women-review': 'dr-matthew-cortisol-support-women',
   // Gifts section — the housewarming guide reuses product imagery inline
   'best-housewarming-gifts-2026': 'housewarming-gifts',
+  // SURI toothbrushes (2 — Pro + Core)
+  'suri-pro-sonic-electric-toothbrush-review': 'suri-pro-toothbrush',
+  'suri-core-sonic-electric-toothbrush-review': 'suri-core-toothbrush',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */

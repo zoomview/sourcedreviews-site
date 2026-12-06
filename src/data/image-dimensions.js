@@ -1573,6 +1573,62 @@ export default {
     "height": 1500,
     "width": 1446
   },
+  "/images/reviews/suri-core-toothbrush/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/suri-core-toothbrush/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/suri-core-toothbrush/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/suri-core-toothbrush/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/suri-core-toothbrush/pick-3.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/suri-core-toothbrush/pick-4.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/suri-core-toothbrush/video-review.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/suri-pro-toothbrush/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/suri-pro-toothbrush/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/suri-pro-toothbrush/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/suri-pro-toothbrush/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/suri-pro-toothbrush/pick-3.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/suri-pro-toothbrush/pick-4.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/suri-pro-toothbrush/video-review.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/tcl-nxtpaper-14/hero.jpg": {
     "height": 1600,
     "width": 1600

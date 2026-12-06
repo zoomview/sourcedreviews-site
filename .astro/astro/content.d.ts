@@ -505,6 +505,20 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"suri-core-sonic-electric-toothbrush-review.md": {
+	id: "suri-core-sonic-electric-toothbrush-review.md";
+  slug: "suri-core-sonic-electric-toothbrush-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"suri-pro-sonic-electric-toothbrush-review.md": {
+	id: "suri-pro-sonic-electric-toothbrush-review.md";
+  slug: "suri-pro-sonic-electric-toothbrush-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "tcl-nxtpaper-14-review.md": {
 	id: "tcl-nxtpaper-14-review.md";
   slug: "tcl-nxtpaper-14-review";
