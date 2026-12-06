@@ -28,8 +28,6 @@ We reviewed this by reading the listing in full and watching two independent vid
 | Sourcing stated | American D3, Italian K2 |
 | Ratings on the listing | 2,298 |
 
-![Organics Ocean Better D3+K2 label showing the ocean brand mark, the American D3 and Italian K2 line, and the 30 softgel count](/images/reviews/organics-ocean-better-d3-k2/pick-1.jpg)
-
 The two numbers worth understanding are 3,000 IU and 50 mcg, because they sit at particular points on the scale.
 
 **3,000 IU is a high-but-not-extreme daily dose.** For context, the standard recommended intake for adults is around 600–800 IU, and the tolerable upper limit set for adults is 4,000 IU. So this sits above the recommendation and below the ceiling. That is a deliberate choice by the manufacturer: it is the kind of dose someone takes when a blood test has come back low, and it is more than someone with a normal level needs for maintenance. If you have not had your level measured, that is the conversation to have before choosing a 3,000 IU product rather than a 1,000 IU one.
@@ -73,6 +71,8 @@ Both videos below are about this exact capsule. They are small channels rather t
 ## What the listing does not tell you
 
 **There is no visible Supplement Facts panel in the listing imagery we could read.** That means the 3,000 IU and 50 mcg figures come from the product title, not from a photographed panel. Before ordering, check the panel image on the live listing to confirm the per-softgel amounts and the "other ingredients" line.
+
+![Organics Ocean Better D3+K2 label showing the ocean brand mark, the American D3 and Italian K2 line, and the 30 softgel count](/images/reviews/organics-ocean-better-d3-k2/pick-1.jpg)
 
 **"No synthetic fillers" is not the same as a short ingredient list.** It tells you what is absent, not what the softgel shell is made of. If you react to a specific excipient, read the full panel.
 
