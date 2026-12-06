@@ -497,6 +497,78 @@ export default {
     "height": 720,
     "width": 1280
   },
+  "/images/reviews/dreo-360-space-heater-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/dreo-360-space-heater-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/dreo-360-space-heater-review/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dreo-360-space-heater-review/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dreo-360-space-heater-review/pick-3.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dreo-360-space-heater-review/pick-4.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dreo-360-space-heater-review/video-review.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/dreo-baristamaker-nano-milk-frother-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/dreo-baristamaker-nano-milk-frother-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/dreo-baristamaker-nano-milk-frother-review/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dreo-baristamaker-nano-milk-frother-review/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dreo-baristamaker-nano-milk-frother-review/pick-3.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dreo-hm311-humidifier-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/dreo-hm311-humidifier-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/dreo-hm311-humidifier-review/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dreo-hm311-humidifier-review/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dreo-hm311-humidifier-review/pick-3.jpg": {
+    "height": 625,
+    "width": 1464
+  },
+  "/images/reviews/dreo-hm311-humidifier-review/video-review.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/drip-coffee-makers/hero.jpg": {
     "height": 2000,
     "width": 2000
@@ -2290,6 +2362,14 @@ export default {
     "height": 630
   },
   "/og/shokz-openrun-pro-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/suri-core-sonic-electric-toothbrush-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/suri-pro-sonic-electric-toothbrush-review.png": {
     "width": 1200,
     "height": 630
   },

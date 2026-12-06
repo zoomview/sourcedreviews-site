@@ -372,6 +372,27 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"dreo-360-space-heater-review.md": {
+	id: "dreo-360-space-heater-review.md";
+  slug: "dreo-360-space-heater-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"dreo-baristamaker-nano-milk-frother-review.md": {
+	id: "dreo-baristamaker-nano-milk-frother-review.md";
+  slug: "dreo-baristamaker-nano-milk-frother-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"dreo-hm311-humidifier-review.md": {
+	id: "dreo-hm311-humidifier-review.md";
+  slug: "dreo-hm311-humidifier-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "goldenmate-1000va-ups-review.md": {
 	id: "goldenmate-1000va-ups-review.md";
   slug: "goldenmate-1000va-ups-review";

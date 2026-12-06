@@ -98,6 +98,10 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   // SURI toothbrushes (2 — Pro + Core)
   'suri-pro-sonic-electric-toothbrush-review': 'suri-pro-toothbrush',
   'suri-core-sonic-electric-toothbrush-review': 'suri-core-toothbrush',
+  // DREO home comfort (3 — humidifier / milk frother / heater)
+  'dreo-hm311-humidifier-review': 'dreo-hm311-humidifier-review',
+  'dreo-baristamaker-nano-milk-frother-review': 'dreo-baristamaker-nano-milk-frother-review',
+  'dreo-360-space-heater-review': 'dreo-360-space-heater-review',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */
