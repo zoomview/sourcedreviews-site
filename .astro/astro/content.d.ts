@@ -596,6 +596,20 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"trybello-hair-growth-shampoo-review.md": {
+	id: "trybello-hair-growth-shampoo-review.md";
+  slug: "trybello-hair-growth-shampoo-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"trybello-hair-helper-spray-review.md": {
+	id: "trybello-hair-helper-spray-review.md";
+  slug: "trybello-hair-helper-spray-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "ulike-air-10-deluxe-review.md": {
 	id: "ulike-air-10-deluxe-review.md";
   slug: "ulike-air-10-deluxe-review";

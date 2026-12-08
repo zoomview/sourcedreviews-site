@@ -1989,6 +1989,54 @@ export default {
     "height": 720,
     "width": 1280
   },
+  "/images/reviews/trybello-hair-growth-shampoo-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/trybello-hair-growth-shampoo-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/trybello-hair-growth-shampoo-review/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/trybello-hair-growth-shampoo-review/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/trybello-hair-growth-shampoo-review/pick-3.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/trybello-hair-helper-spray-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/trybello-hair-helper-spray-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/trybello-hair-helper-spray-review/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/trybello-hair-helper-spray-review/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/trybello-hair-helper-spray-review/pick-3.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/trybello-hair-helper-spray-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/trybello-hair-helper-spray-review/video-2.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/ulike-air-10/hero.jpg": {
     "height": 1500,
     "width": 1463
@@ -2286,6 +2334,18 @@ export default {
     "height": 630
   },
   "/og/dr-matthew-prebiotics-probiotics-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/dreo-360-space-heater-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/dreo-baristamaker-nano-milk-frother-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/dreo-hm311-humidifier-review.png": {
     "width": 1200,
     "height": 630
   },
