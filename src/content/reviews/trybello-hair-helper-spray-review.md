@@ -85,6 +85,8 @@ There is also a practical point the panel does not make: a leave-in spray with c
 
 ![A woman holding the Trybello Hair Helper Spray beside a panel listing the product's claims: all-natural ingredients, paraben and silicone free, 120-day growth, up to 12% fuller hair, non-greasy, strengthens follicles, thousands of satisfied customers and a US-based startup](/images/reviews/trybello-hair-helper-spray-review/pick-3.jpg)
 
+One practical note on the format: 1.7 fl oz of a leave-in spray goes further than the same volume of a serum, because you are misting the scalp rather than coating the length. Used daily on a part line or a thinning crown, the bottle is the 120 days the panel claims. Used across the whole head, it will not be — and the 120-day figure assumes a targeted application, which is also how the product is designed to be used.
+
 ## A second look, using it in practice
 
 The second review is a demonstration of how the spray is actually applied — parting the hair, spraying at the scalp rather than the lengths, and massaging it in. That is the detail the listing does not show clearly, and it is where most people get leave-in scalp products wrong.
