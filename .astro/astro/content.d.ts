@@ -428,6 +428,13 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"manspot-groin-body-hair-trimmer-review.md": {
+	id: "manspot-groin-body-hair-trimmer-review.md";
+  slug: "manspot-groin-body-hair-trimmer-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "merach-q1s-rowing-machine-review.md": {
 	id: "merach-q1s-rowing-machine-review.md";
   slug: "merach-q1s-rowing-machine-review";

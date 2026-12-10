@@ -921,6 +921,30 @@ export default {
     "height": 2000,
     "width": 2000
   },
+  "/images/reviews/manspot-groin-body-hair-trimmer-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/manspot-groin-body-hair-trimmer-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/manspot-groin-body-hair-trimmer-review/pick-1.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/manspot-groin-body-hair-trimmer-review/pick-2.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/manspot-groin-body-hair-trimmer-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/manspot-groin-body-hair-trimmer-review/video-2.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/mechanical-keyboards/hero.jpg": {
     "height": 1045,
     "width": 1500
@@ -2462,6 +2486,14 @@ export default {
     "height": 630
   },
   "/og/tineco-floor-one-stretch-s6-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/trybello-hair-growth-shampoo-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/trybello-hair-helper-spray-review.png": {
     "width": 1200,
     "height": 630
   },
