@@ -449,6 +449,20 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"miko-shiatsu-foot-massager-air-compression-review.md": {
+	id: "miko-shiatsu-foot-massager-air-compression-review.md";
+  slug: "miko-shiatsu-foot-massager-air-compression-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"miko-shiatsu-foot-massager-deep-kneading-review.md": {
+	id: "miko-shiatsu-foot-massager-deep-kneading-review.md";
+  slug: "miko-shiatsu-foot-massager-deep-kneading-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "organics-ocean-better-black-seed-oil-review.md": {
 	id: "organics-ocean-better-black-seed-oil-review.md";
   slug: "organics-ocean-better-black-seed-oil-review";

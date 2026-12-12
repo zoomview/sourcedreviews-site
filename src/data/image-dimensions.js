@@ -1061,6 +1061,42 @@ export default {
     "height": 720,
     "width": 1280
   },
+  "/images/reviews/miko-shiatsu-foot-massager-air-compression-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/miko-shiatsu-foot-massager-air-compression-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/miko-shiatsu-foot-massager-air-compression-review/pick-1.jpg": {
+    "height": 600,
+    "width": 970
+  },
+  "/images/reviews/miko-shiatsu-foot-massager-air-compression-review/pick-2.jpg": {
+    "height": 300,
+    "width": 970
+  },
+  "/images/reviews/miko-shiatsu-foot-massager-air-compression-review/video-review.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/miko-shiatsu-foot-massager-deep-kneading-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/miko-shiatsu-foot-massager-deep-kneading-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/miko-shiatsu-foot-massager-deep-kneading-review/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/miko-shiatsu-foot-massager-deep-kneading-review/video-review.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/organics-ocean-better-black-seed-oil/hero.jpg": {
     "height": 1421,
     "width": 1036
@@ -2390,6 +2426,10 @@ export default {
     "height": 630
   },
   "/og/grownsy-easeclean-pro-bottle-washer-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/manspot-groin-body-hair-trimmer-review.png": {
     "width": 1200,
     "height": 630
   },

@@ -107,6 +107,9 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   'trybello-hair-growth-shampoo-review': 'trybello-hair-growth-shampoo-review',
   // MANSPOT body trimmer (1 combined piece covering both colourways)
   'manspot-groin-body-hair-trimmer-review': 'manspot-groin-body-hair-trimmer-review',
+  // MIKO foot massagers (2 — air compression + deep kneading)
+  'miko-shiatsu-foot-massager-air-compression-review': 'miko-shiatsu-foot-massager-air-compression-review',
+  'miko-shiatsu-foot-massager-deep-kneading-review': 'miko-shiatsu-foot-massager-deep-kneading-review',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */
