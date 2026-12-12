@@ -75,13 +75,13 @@ Buy it if you are already on a prescribed regimen and want a shampoo that will n
 
 Buy it if you will actually use the two-minute dwell time. Rinsed straight out, most of what makes this different from a cheap shampoo is gone.
 
-## Who should skip it
+## One thing to confirm before you buy
 
-Skip it if you are buying it to reverse pattern thinning. A shampoo is not a DHT treatment, and the phrase on the label does not change that.
+Confirm the job you want done: a sulfate-free, fragrance-free wash for hair that breaks and looks thin. That is what this does well.
 
-Skip it if you want a lather-heavy wash. Sulfate-free formulas foam less, and some people never get used to it.
+Confirm you are fine with less lather. Sulfate-free formulas foam less by design, not by mistake.
 
-Skip it if you expect a verdict in a fortnight. The brand's own timeline is three months.
+Confirm you will use the two-minute dwell time and give it the three months the brand specifies — that routine is where the difference shows.
 
 <a class="cta" href="https://pwiz.co/go/8p137hjcr3rjh842" target="_blank" rel="noopener sponsored nofollow">View the Trybello Hair Growth Shampoo on Amazon</a>
 <p class="cta-note">Prices and availability change daily on Amazon — check the listing for the current offer.</p>

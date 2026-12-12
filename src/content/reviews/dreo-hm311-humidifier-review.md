@@ -81,13 +81,13 @@ Buy it if the room is a bedroom or a nursery. The 28 dB quiet mode and the BPA-f
 
 Buy it if you want a nightlight built in rather than a separate plug-in.
 
-## Who should skip it
+## One thing to confirm before you buy
 
-Skip it if you are trying to humidify an open-plan floor. Three hundred square feet is a room, not a house — for a larger space you need a bigger unit or two of these.
+Confirm the space is a room rather than a floor. Three hundred square feet covers a bedroom or a nursery comfortably.
 
-Skip it if you want warm mist. This is a cool-mist ultrasonic design.
+Confirm you want cool mist — that is the design here.
 
-Skip it if you will not descale it. Any ultrasonic humidifier left with hard water in the tank will eventually mist that residue into the room.
+Confirm you will descale it. The top-fill opening makes that a five-minute job rather than a reason to put it off.
 
 <a class="cta" href="https://pwiz.co/go/xnxyz2tc4vxwcymv" target="_blank" rel="noopener sponsored nofollow">View the DREO HM311 4L Humidifier on Amazon</a>
 <p class="cta-note">Prices and availability change daily on Amazon — check the listing for the current offer.</p>

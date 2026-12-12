@@ -92,13 +92,13 @@ Buy it if you are moving off a manual brush. The Core is deliberately pitched as
 
 Buy it if you want plant-based heads and a recyclable body at the lower end of the range.
 
-## Who should skip it
+## One thing to confirm before you buy
 
-Skip it if you want the metal body, the UV-C case or the extra heads. That is the Pro, and the gap is finish rather than cleaning.
+Confirm you are happy with a plastic body and a head cover rather than aluminium and a UV-C case. That is the whole difference from the Pro.
 
-Skip it if you want app connectivity or brushing scores. Neither SURI brush has an app.
+Confirm you do not need app connectivity. Neither SURI brush has one.
 
-Skip it if you need a dentist-grade clean. This is a consumer sonic brush and no substitute for a hygienist.
+Confirm you are buying a consumer sonic brush. It is the daily tool between hygienist visits, not a replacement for them.
 
 <a class="cta" href="https://pwiz.co/go/rf9t0tvpnh44tcys" target="_blank" rel="noopener sponsored nofollow">View the SURI Core Sonic Electric Toothbrush on Amazon</a>
 <p class="cta-note">Prices and availability change daily on Amazon — check the listing for the current offer.</p>

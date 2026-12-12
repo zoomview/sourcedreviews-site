@@ -94,13 +94,13 @@ Buy it if you need to sleep with heat on. The 25 dB quiet mode is the reason to 
 
 Buy it if it is going in a room with children or pets. The tip-over cutoff and child lock are genuine additions.
 
-## Who should skip it
+## One thing to confirm before you buy
 
-Skip it if you want to heat one person in one chair. A directional heater concentrates the same wattage into a smaller area and will feel warmer.
+Confirm more than one person shares the room. The 360° pattern is the whole point, and it pays off when the seating is arranged around the heater.
 
-Skip it if the room is large or poorly insulated. 1,500 watts covers 160 to 270 square feet; beyond that you need more heaters, not a bigger claim.
+Confirm the room is within 160 to 270 square feet — the range 1,500 watts covers well.
 
-Skip it if you want a silent heater. Nothing with a fan is silent, and 25 dB is the quiet mode, not every mode.
+Confirm 25 dB is quiet enough for you. That is the quiet mode; on full output any fan heater is audible.
 
 <a class="cta" href="https://pwiz.co/go/b44561gxr915r5t5" target="_blank" rel="noopener sponsored nofollow">View the DREO 360° Whole Room Heater on Amazon</a>
 <p class="cta-note">Prices and availability change daily on Amazon — check the listing for the current offer.</p>

@@ -77,13 +77,13 @@ Buy it if you want to change settings without bending down. The remote is the di
 
 Buy it if you are a size 12 or under, and want both kneading and compression in one machine.
 
-## Who should skip it
+## One thing to confirm before you buy
 
-Skip it if your problem is a tight arch and nothing else. A kneading-only machine concentrates force where you want it.
+Confirm you are buying for tired, swollen feet rather than one tight spot. Compression reaches the whole foot, which is exactly the job this machine is built for.
 
-Skip it if you have diabetic neuropathy or poor circulation without asking a clinician first. Compression and heat both affect blood flow, and "start at level one" is genuine advice rather than marketing caution.
+If you have diabetic neuropathy or reduced sensation, confirm the heat and pressure settings with a clinician first — then start at level one.
 
-Skip it if you are above a men's 12. Look at the size-15 model instead.
+Confirm your size. This fits up to a men's 12; Miko's size-15 model is the one to look at if you are above that.
 
 <a class="cta" href="https://pwiz.co/go/x5zgyz9rpnnkqgqz" target="_blank" rel="noopener sponsored nofollow">View the MIKO Shiatsu Foot Massager with Air Compression on Amazon</a>
 <p class="cta-note">Prices and availability change daily on Amazon — check the listing for the current offer.</p>

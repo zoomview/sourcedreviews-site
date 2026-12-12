@@ -105,13 +105,13 @@ Buy it if you want to trim in the shower. IPX7 and wet-or-dry use is the differe
 
 Buy the green version if you have sensitive skin or have reacted to metal blades. Otherwise the black one is the same machine.
 
-## Who should skip it
+## One thing to confirm before you buy
 
-Skip it if you want a razor-close shave. A trimmer with a guard leaves stubble by design; going to the bare blade gets closer but never as close as a razor.
+Confirm you want a stubble-length trim rather than a shave. The four guards exist to land you on a length you chose; a razor is a different tool for a different result.
 
-Skip it if you want one tool for beard and body. Beard trimmers are shaped for a jawline; this is shaped for everything else.
+Confirm you are buying it for the body rather than for a beard. The rounded teeth are shaped for skin that folds, which is the reason it does not nick.
 
-Skip it if you want a fixed-length solution. Four guards is flexible, but if you already know your length, a single-guard tool is simpler.
+Confirm your length. If you already know your number, start on that guard and work down — the other three are there for the areas you have not tried yet.
 
 ## The bottom line
 

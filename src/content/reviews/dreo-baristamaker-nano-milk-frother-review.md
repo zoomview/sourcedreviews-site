@@ -70,13 +70,13 @@ Buy it if you drink one or two milk drinks a day. A handheld frother is quicker 
 
 Buy it if you want to try latte art without buying an espresso machine.
 
-## Who should skip it
+## One thing to confirm before you buy
 
-Skip it if you expect it to heat the milk. It froths; the microwave heats.
+Confirm the workflow: microwave the milk, then froth in the same jug. That is the routine this is built around.
 
-Skip it if you want the texture of a professional steam wand. A whisk cannot give you the same control over aeration.
+Confirm you want microfoam for latte art. A whisk gives a coarser texture than a steam wand — a different result, not a worse one.
 
-Skip it if you make four drinks at once. Handheld frothers are a one-cup tool.
+Confirm one or two drinks at a time. It is a one-cup tool, and that is the point.
 
 <a class="cta" href="https://pwiz.co/go/0kerxneps35612br" target="_blank" rel="noopener sponsored nofollow">View the DREO BaristaMaker Nano Milk Frother on Amazon</a>
 <p class="cta-note">Prices and availability change daily on Amazon — check the listing for the current offer.</p>

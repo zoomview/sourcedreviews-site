@@ -93,13 +93,13 @@ Buy it if the object matters to you. An aluminium handle that still looks new af
 
 Buy it if you travel and want the case and the mount rather than a plastic cap and a zip bag.
 
-## Who should skip it
+## One thing to confirm before you buy
 
-Skip it if you are buying your first electric brush. The Core does the cleaning job for less, and the differences are refinements rather than capabilities.
+Confirm you want the finish as well as the clean. The aluminium body, the UV-C case and the extra head are what the premium over the Core buys.
 
-Skip it if you want an app. There is no app, no brushing score and no Bluetooth — this is a deliberately simple device.
+Confirm you do not need an app. There is no Bluetooth and no brushing score — this is deliberately simple.
 
-Skip it if you need a dentist-grade cleaning assessment. This is a consumer sonic brush; it is not a substitute for a hygienist.
+Confirm you are buying a consumer sonic brush. It is the daily tool between hygienist visits, not a replacement for them.
 
 <a class="cta" href="https://pwiz.co/go/q8ba3qf1cf9w0164" target="_blank" rel="noopener sponsored nofollow">View the SURI Pro Sonic Electric Toothbrush on Amazon</a>
 <p class="cta-note">Prices and availability change daily on Amazon — check the listing for the current offer.</p>

@@ -110,13 +110,13 @@ Buy it if you already have a diagnosis and a regimen, and want something to supp
 
 Buy it if a non-greasy, fragrance-light spray suits your hair type — the formula is built to disappear rather than sit on the scalp.
 
-## Who should skip it
+## One thing to confirm before you buy
 
-Skip it if you are buying it as a DHT blocker in the medical sense. A cosmetic spray is not finasteride, and no over-the-counter spray is.
+Confirm what you are buying: a leave-in scalp serum with caffeine, biotin and castor oil. It is a cosmetic, and a well-specified one for scalp condition.
 
-Skip it if your hair loss is recent, patchy or accompanied by scalp inflammation or shedding in handfuls. Those need a clinician, not a serum.
+If your shedding is recent, patchy, or comes with scalp inflammation, see a clinician alongside it — the spray works with that routine, not instead of it.
 
-Skip it if you expect a result in weeks. Anything in this category is a months-long experiment, and the brand's own supply figure is 120 days.
+Confirm you will give it the full 120 days the bottle covers. Anything in this category is a months-long routine.
 
 <a class="cta" href="https://pwiz.co/go/p8rgp7e4cez6b6j3" target="_blank" rel="noopener sponsored nofollow">View the Trybello Hair Helper Spray on Amazon</a>
 <p class="cta-note">Prices and availability change daily on Amazon — check the listing for the current offer.</p>

@@ -74,13 +74,13 @@ Buy it if your problem is a tight arch or sole rather than swelling. Kneading is
 
 Buy it if you want heat without paying for air chambers and a remote.
 
-## Who should skip it
+## One thing to confirm before you buy
 
-Skip it if your feet swell. Compression is the mechanism for swelling, and this machine does not have it.
+Confirm your complaint is a tight arch or sole rather than swelling. Kneading is what this machine does, and it does it properly.
 
-Skip it if you want to change settings from the sofa. There is no remote here.
+Confirm you are happy setting it at the unit. There is no remote, which is part of why it costs less than the air-compression model.
 
-Skip it if you have diabetic neuropathy and have not asked a clinician about heat and pressure on your feet. The listing names diabetic users as a target group; that is marketing, not a clearance.
+If you have diabetic neuropathy, confirm heat and pressure with a clinician first, then start on the lowest setting.
 
 <a class="cta" href="https://pwiz.co/go/m6mmgm7rymdjarde" target="_blank" rel="noopener sponsored nofollow">View the Miko Shiatsu Foot Massager with Deep Kneading on Amazon</a>
 <p class="cta-note">Prices and availability change daily on Amazon — check the listing for the current offer.</p>
