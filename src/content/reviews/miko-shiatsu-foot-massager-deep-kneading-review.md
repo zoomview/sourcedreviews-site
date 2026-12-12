@@ -1,6 +1,6 @@
 ---
 title: "Miko Shiatsu Foot Massager Review: Deep Kneading With Heat, and a Rare Size 15 Fit"
-seoTitle: "Miko Shiatsu Foot Massager Review"
+seoTitle: "Miko Deep-Kneading Foot Massager Review"
 summary: "A deep-kneading Shiatsu foot massager with heat, sized for a men's 15 — the largest fit in this category and the reason many people end up here. Here is what kneading does that air compression does not, and what to check before buying a foot massager if your feet are large."
 category: "Health & Supplements"
 date: 2026-12-12

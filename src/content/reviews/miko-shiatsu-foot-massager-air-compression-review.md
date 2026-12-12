@@ -1,6 +1,6 @@
 ---
 title: "MIKO Shiatsu Foot Massager Review: Air Compression, Heat and Five Pressure Levels"
-seoTitle: "MIKO Shiatsu Foot Massager Review"
+seoTitle: "MIKO Air-Compression Foot Massager Review"
 summary: "An air-compression foot massager with Shiatsu rollers, heat, five pressure levels and three modes, controlled by a wireless remote and sized for a men's 12. Here is what the squeezing mechanism actually does, and who it suits better than a kneading-only machine."
 category: "Health & Supplements"
 date: 2026-12-12
