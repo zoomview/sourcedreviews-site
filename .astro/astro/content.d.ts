@@ -169,6 +169,13 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"chef-iq-smart-pressure-cooker-review.md": {
+	id: "chef-iq-smart-pressure-cooker-review.md";
+  slug: "chef-iq-smart-pressure-cooker-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "cymula-sherpa-mattress-topper-full-review.md": {
 	id: "cymula-sherpa-mattress-topper-full-review.md";
   slug: "cymula-sherpa-mattress-topper-full-review";

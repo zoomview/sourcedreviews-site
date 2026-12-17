@@ -321,6 +321,42 @@ export default {
     "height": 720,
     "width": 1280
   },
+  "/images/reviews/chef-iq-smart-pressure-cooker-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/chef-iq-smart-pressure-cooker-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/chef-iq-smart-pressure-cooker-review/pick-1.jpg": {
+    "height": 1500,
+    "width": 1499
+  },
+  "/images/reviews/chef-iq-smart-pressure-cooker-review/pick-2.jpg": {
+    "height": 1500,
+    "width": 897
+  },
+  "/images/reviews/chef-iq-smart-pressure-cooker-review/pick-3.jpg": {
+    "height": 1500,
+    "width": 1234
+  },
+  "/images/reviews/chef-iq-smart-pressure-cooker-review/pick-4.jpg": {
+    "height": 1500,
+    "width": 1235
+  },
+  "/images/reviews/chef-iq-smart-pressure-cooker-review/pick-5.jpg": {
+    "height": 1500,
+    "width": 1117
+  },
+  "/images/reviews/chef-iq-smart-pressure-cooker-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/chef-iq-smart-pressure-cooker-review/video-2.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/coffee-makers/hero.jpg": {
     "height": 1040,
     "width": 1040
