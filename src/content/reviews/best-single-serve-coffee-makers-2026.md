@@ -143,7 +143,7 @@ Only the Ninja PB051ST has a built-in frother, and its Specialty setting brews a
 
 ### What does a single-serve machine do that a drip brewer does not?
 
-It produces one cup at a time, usually in a few minutes, and it never leaves a pot standing on a warming plate. A drip brewer produces a pot that stays warm. If your household drinks a pot each morning, our [drip coffee maker roundup](/reviews/best-drip-coffee-makers-2026/) is the relevant one.
+It produces one cup at a time, usually in a few minutes, and it never leaves a pot standing on a warming plate. A drip brewer produces a pot that stays warm. If your household drinks a pot each morning, our [drip coffee maker roundup](/reviews/best-coffee-makers-2026/) is the relevant one.
 
 ### Which one has the largest reservoir?
 

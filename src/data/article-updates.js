@@ -10,7 +10,6 @@ export default {
   "best-coffee-makers-2026": "2026-12-01T00:00:00.000Z",
   "best-coffee-makers-with-grinder-2026": "2026-11-30T00:00:00.000Z",
   "best-cold-brew-coffee-makers-2026": "2026-11-30T00:00:00.000Z",
-  "best-drip-coffee-makers-2026": "2026-12-01T00:00:00.000Z",
   "best-electric-kettles-2026": "2026-12-01T00:00:00.000Z",
   "best-gaming-chairs-2026": "2026-12-01T00:00:00.000Z",
   "best-gaming-chairs-for-heavy-people-2026": "2026-12-01T00:00:00.000Z",

@@ -2353,10 +2353,6 @@ export default {
     "width": 1200,
     "height": 630
   },
-  "/og/best-drip-coffee-makers-2026.png": {
-    "width": 1200,
-    "height": 630
-  },
   "/og/best-electric-kettles-2026.png": {
     "width": 1200,
     "height": 630

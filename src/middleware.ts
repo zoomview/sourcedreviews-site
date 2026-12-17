@@ -24,6 +24,9 @@ const LEGACY_REVIEW_REDIRECTS: Record<string, string> = {
   '/reviews/best-gaming-chairs-for-streamers-2026': '/reviews/best-gaming-chairs-2026/',
   '/reviews/best-gaming-chairs-under-100-2026': '/reviews/best-gaming-chairs-2026/',
   '/reviews/best-gaming-chairs-under-150-2026': '/reviews/best-gaming-chairs-2026/',
+  // Merged into the main coffee-maker guide (Dec 2026): two of the six drip
+  // picks were already in the main guide and the other four moved into it.
+  '/reviews/best-drip-coffee-makers-2026': '/reviews/best-coffee-makers-2026/',
 };
 
 /**

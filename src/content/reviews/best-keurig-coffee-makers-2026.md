@@ -124,7 +124,7 @@ The K-Elite is the only machine here that documents a programmable brew temperat
 
 ### Single cup or single cup and carafe
 
-The K-Duo Gen 2 is the only machine in this group that brews a carafe, and it does so from ground coffee rather than from pods. If your household drinks a pot most mornings, that changes which machine fits the routine; our [drip coffee maker roundup](/reviews/best-drip-coffee-makers-2026/) covers that case.
+The K-Duo Gen 2 is the only machine in this group that brews a carafe, and it does so from ground coffee rather than from pods. If your household drinks a pot most mornings, that changes which machine fits the routine; our [drip coffee maker roundup](/reviews/best-coffee-makers-2026/) covers that case.
 
 ### Travel-mug clearance
 
@@ -178,7 +178,7 @@ If you need pods and a carafe, choose the **Keurig K-Duo Gen 2**.
 
 If space is the constraint, choose the **Keurig K-Mini Mate**.
 
-If you want a machine that also handles ground coffee, our [single-serve roundup](/reviews/best-single-serve-coffee-makers-2026/) covers the machines built for that, the [drip roundup](/reviews/best-drip-coffee-makers-2026/) covers full pots, the [pour-over roundup](/reviews/best-pour-over-coffee-makers-2026/) covers manual brewing, and the [cold brew roundup](/reviews/best-cold-brew-coffee-makers-2026/) covers overnight steeping.
+If you want a machine that also handles ground coffee, our [single-serve roundup](/reviews/best-single-serve-coffee-makers-2026/) covers the machines built for that, the [drip roundup](/reviews/best-coffee-makers-2026/) covers full pots, the [pour-over roundup](/reviews/best-pour-over-coffee-makers-2026/) covers manual brewing, and the [cold brew roundup](/reviews/best-cold-brew-coffee-makers-2026/) covers overnight steeping.
 
 ## Sources cited in this article
 

@@ -190,13 +190,6 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
-"best-drip-coffee-makers-2026.md": {
-	id: "best-drip-coffee-makers-2026.md";
-  slug: "best-drip-coffee-makers-2026";
-  body: string;
-  collection: "reviews";
-  data: InferEntrySchema<"reviews">
-} & { render(): Render[".md"] };
 "best-electric-kettles-2026.md": {
 	id: "best-electric-kettles-2026.md";
   slug: "best-electric-kettles-2026";

@@ -20,7 +20,6 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   'best-mechanical-keyboards-2026': 'mechanical-keyboards',
   // Coffee makers (7)
   'best-coffee-makers-2026': 'coffee-makers',
-  'best-drip-coffee-makers-2026': 'drip-coffee-makers',
   'best-pour-over-coffee-makers-2026': 'pour-over-coffee-makers',
   'best-cold-brew-coffee-makers-2026': 'cold-brew-coffee-makers',
   'best-single-serve-coffee-makers-2026': 'single-serve-coffee-makers',

@@ -225,7 +225,7 @@ For a full six-cup batch, choose the **Primula Burke Deluxe 1.6 Quart**.
 
 For the strongest concentrate, choose the **OXO Cold Brew Concentrate Maker**.
 
-If cold brew is not what you are after, our [drip coffee maker roundup](/reviews/best-drip-coffee-makers-2026/) covers full-pot brewers, the [pour-over roundup](/reviews/best-pour-over-coffee-makers-2026/) covers manual drippers, the [single-serve roundup](/reviews/best-single-serve-coffee-makers-2026/) covers pod machines, and the [coffee maker with grinder roundup](/reviews/best-coffee-makers-with-grinder-2026/) covers machines that grind and brew in one step.
+If cold brew is not what you are after, our [drip coffee maker roundup](/reviews/best-coffee-makers-2026/) covers full-pot brewers, the [pour-over roundup](/reviews/best-pour-over-coffee-makers-2026/) covers manual drippers, the [single-serve roundup](/reviews/best-single-serve-coffee-makers-2026/) covers pod machines, and the [coffee maker with grinder roundup](/reviews/best-coffee-makers-with-grinder-2026/) covers machines that grind and brew in one step.
 
 ## Sources cited in this article
 

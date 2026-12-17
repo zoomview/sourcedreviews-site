@@ -207,7 +207,7 @@ For a black-and-silver body, choose the **Cuisinart DGB-400**.
 
 For the most explicit grind adjustment, and with the caveat above about its rating, choose the **Gevi 10-Cup Grind-And-Brew**.
 
-If you would rather split the functions, our [drip coffee maker roundup](/reviews/best-drip-coffee-makers-2026/) covers full-pot brewers, the [single-serve roundup](/reviews/best-single-serve-coffee-makers-2026/) covers pod machines, the [pour-over roundup](/reviews/best-pour-over-coffee-makers-2026/) covers manual brewing, and the [cold brew roundup](/reviews/best-cold-brew-coffee-makers-2026/) covers overnight steeping. If you want the full picture across drip formats, our [coffee maker roundup](/reviews/best-coffee-makers-2026/) is the starting point.
+If you would rather split the functions, our [drip coffee maker roundup](/reviews/best-coffee-makers-2026/) covers full-pot brewers, the [single-serve roundup](/reviews/best-single-serve-coffee-makers-2026/) covers pod machines, the [pour-over roundup](/reviews/best-pour-over-coffee-makers-2026/) covers manual brewing, and the [cold brew roundup](/reviews/best-cold-brew-coffee-makers-2026/) covers overnight steeping. If you want the full picture across drip formats, our [coffee maker roundup](/reviews/best-coffee-makers-2026/) is the starting point.
 
 ## Sources cited in this article
 

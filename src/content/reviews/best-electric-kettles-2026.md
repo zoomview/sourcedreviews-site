@@ -221,7 +221,7 @@ The wattage spread here is narrow — 1,000 W to 1,500 W — and it barely chang
 - **Boil-only, fast, cheapest** — the Hamilton Beach 1.7 L.
 - **Maximum control, willing to pay for it** — the Breville IQ, with a gooseneck, four temperature presets and the most refined build in the group.
 
-Kettles pair naturally with the rest of a morning coffee setup: our [pour-over coffee maker roundup](/reviews/best-pour-over-coffee-makers-2026/) covers the filter side, and the [drip coffee maker roundup](/reviews/best-drip-coffee-makers-2026/) covers the batch-brewing side.
+Kettles pair naturally with the rest of a morning coffee setup: our [pour-over coffee maker roundup](/reviews/best-pour-over-coffee-makers-2026/) covers the filter side, and the [drip coffee maker roundup](/reviews/best-coffee-makers-2026/) covers the batch-brewing side.
 
 ## Which electric kettle is right for you
 

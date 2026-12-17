@@ -204,7 +204,7 @@ For a paperless manual setup with a grippy base, choose the **Bean Envy 5-Cup**.
 
 For mornings when you want coffee without thinking, choose the **OXO Auto Drip**.
 
-For the opposite of pour-over entirely, our [drip coffee maker roundup](/reviews/best-drip-coffee-makers-2026/) covers full-pot brewers, the [single-serve roundup](/reviews/best-single-serve-coffee-makers-2026/) covers pod machines, the [cold brew roundup](/reviews/best-cold-brew-coffee-makers-2026/) covers overnight steeping, and the [coffee maker with grinder roundup](/reviews/best-coffee-makers-with-grinder-2026/) covers machines that grind and brew in one step.
+For the opposite of pour-over entirely, our [drip coffee maker roundup](/reviews/best-coffee-makers-2026/) covers full-pot brewers, the [single-serve roundup](/reviews/best-single-serve-coffee-makers-2026/) covers pod machines, the [cold brew roundup](/reviews/best-cold-brew-coffee-makers-2026/) covers overnight steeping, and the [coffee maker with grinder roundup](/reviews/best-coffee-makers-with-grinder-2026/) covers machines that grind and brew in one step.
 
 ## Sources cited in this article
 
