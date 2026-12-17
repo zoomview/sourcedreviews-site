@@ -75,7 +75,7 @@ We shortlisted on frame material, cushion construction, recline range, armrest a
 
 ![Homall faux leather gaming chair with footrest and headrest](/images/reviews/gaming-chairs/pick-4.jpg)
 
-**Best for recline range.** The Homall reclines from 90° to 160°, second only to the Dowinx LS-6689's 165°, and the widest of the original five, which makes it the one to choose if you sit back to watch between matches rather than staying upright. The frame is alloy steel with the seat back and seat cushion joined by a back steel plate, and the seat uses high-density sponge wrapped in elastic PU leather.
+**Best for recline — standard size.** The Homall reclines from 90° to 160°, the widest range among the five standard chairs, which makes it the one to choose if you sit back to watch between matches rather than staying upright. The frame is alloy steel with the seat back and seat cushion joined by a back steel plate, and the seat uses high-density sponge wrapped in elastic PU leather.
 
 - **Weight rating:** 300 pounds
 - **Adjustment:** seat height 14.3 to 17.5 inches, adjustable with the wrenches supplied; backrest 90° to 160°
@@ -141,7 +141,7 @@ We shortlisted on frame material, cushion construction, recline range, armrest a
 - **Construction:** multi-layered PVC synthetic leather over a metal frame and wheelbase; angled seat edges; 74 pounds
 - **Dimensions:** 29.55" deep × 30.54" wide × 57.1" high
 
-**Amazon aggregate rating:** 4.3 out of 5 from 733 ratings. At 74 pounds it is the heaviest documented item weight of the five, which makes it the least convenient to move between rooms.
+**Amazon aggregate rating:** 4.3 out of 5 from 733 ratings. At 74 pounds it is the heaviest documented item weight of the eight, which makes it the least convenient to move between rooms.
 ## What matters when choosing a gaming chair
 
 ### Weight rating and frame material
@@ -192,7 +192,7 @@ Three things separate these eight chairs, and only one of them shows up in a pro
 
 **How the frame is built.** The Dowinx LS-6657D uses FSC-certified wood, the Razer Iskur V2 X and GTRACING GT099 use metal frames, and the Homall uses an alloy steel frame with a steel plate joining the seat and back. The Homall's listing states that this back-plate connection method is strong.
 
-**How the cushion is built.** The Dowinx's independently pocketed springs, the Razer's contoured high-density foam, the GTRACING's molded foam, the Homall's high-density sponge and the BestOffice's thick cushioning are five different constructions. A spring cushion and a foam cushion behave differently under load, so pick the one that matches how you sit.
+**How the cushion is built.** The Dowinx's independently pocketed springs, the Razer's contoured high-density foam, the GTRACING's molded foam, the Homall's high-density sponge and the BestOffice's thick cushioning are five different constructions — the three heavy-duty picks add cold-cured foam on the Dowinx LS-6689, high-density foam on the Razer Iskur XL and foam on the AKRacing Masters Series Max. A spring cushion and a foam cushion behave differently under load, so pick the one that matches how you sit.
 
 **How much of the chair you can adjust.** The GTRACING GT099 offers height, armrest position and tilt tension; the Razer Iskur V2 X offers height, armrest position and recline angle; the Dowinx LS-6657D documents its adjustment on the headrest and the lumbar support.
 
