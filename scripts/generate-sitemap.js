@@ -56,6 +56,19 @@ for (const f of articleFiles) {
   const fmMatch = content.match(/^---\r?\n([\s\S]*?)\r?\n---/);
   const catMatch = fmMatch && fmMatch[1].match(/^category:\s*["']?(.+?)["']?\s*$/m);
   if (catMatch) categoriesWithReviews.add(catMatch[1].trim());
+  // Cross-listed categories (alsoIn) count as holding reviews too — the Blog
+  // hub is populated entirely by best-* guides that carry alsoIn: ["Blog"],
+  // so reading only `category` left /categories/blog/ out of the sitemap.
+  const alsoMatch = fmMatch && fmMatch[1].match(/^alsoIn:\s*(\[[^\]]*\])/m);
+  if (alsoMatch) {
+    try {
+      for (const name of JSON.parse(alsoMatch[1].replace(/'/g, '"'))) {
+        categoriesWithReviews.add(String(name).trim());
+      }
+    } catch {
+      // ignore malformed alsoIn
+    }
+  }
 }
 
 const categoryPages = [
