@@ -2209,6 +2209,58 @@ export default {
     "height": 1500,
     "width": 1500
   },
+  "/images/reviews/vimerson-health-glucosamine-chondroitin-msm-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/vimerson-health-glucosamine-chondroitin-msm-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/vimerson-health-glucosamine-chondroitin-msm-review/pick-1.jpg": {
+    "height": 1223,
+    "width": 1254
+  },
+  "/images/reviews/vimerson-health-glucosamine-chondroitin-msm-review/pick-2.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/vimerson-health-glucosamine-chondroitin-msm-review/pick-3.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/vimerson-health-glucosamine-chondroitin-msm-review/pick-4.jpg": {
+    "height": 1454,
+    "width": 1500
+  },
+  "/images/reviews/vimerson-health-multivitamin-for-men-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/vimerson-health-multivitamin-for-men-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/vimerson-health-multivitamin-for-men-review/pick-1.jpg": {
+    "height": 1254,
+    "width": 1254
+  },
+  "/images/reviews/vimerson-health-multivitamin-for-men-review/pick-2.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/vimerson-health-multivitamin-for-men-review/pick-3.jpg": {
+    "height": 1412,
+    "width": 1500
+  },
+  "/images/reviews/vimerson-health-multivitamin-for-men-review/pick-4.jpg": {
+    "height": 1500,
+    "width": 1500
+  },
+  "/images/reviews/vimerson-health-multivitamin-for-men-review/pick-5.jpg": {
+    "height": 1450,
+    "width": 1500
+  },
   "/images/reviews/wolfbox-g840s-mirror-dash-cam/hero.jpg": {
     "height": 1331,
     "width": 1478
@@ -2438,6 +2490,14 @@ export default {
     "height": 630
   },
   "/og/merach-under-desk-elliptical-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/miko-shiatsu-foot-massager-air-compression-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/miko-shiatsu-foot-massager-deep-kneading-review.png": {
     "width": 1200,
     "height": 630
   },

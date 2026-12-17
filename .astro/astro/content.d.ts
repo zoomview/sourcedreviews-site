@@ -659,6 +659,20 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"vimerson-health-glucosamine-chondroitin-msm-review.md": {
+	id: "vimerson-health-glucosamine-chondroitin-msm-review.md";
+  slug: "vimerson-health-glucosamine-chondroitin-msm-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"vimerson-health-multivitamin-for-men-review.md": {
+	id: "vimerson-health-multivitamin-for-men-review.md";
+  slug: "vimerson-health-multivitamin-for-men-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "wolfbox-g840s-mirror-dash-cam-review.md": {
 	id: "wolfbox-g840s-mirror-dash-cam-review.md";
   slug: "wolfbox-g840s-mirror-dash-cam-review";

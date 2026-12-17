@@ -110,6 +110,9 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   // MIKO foot massagers (2 — air compression + deep kneading)
   'miko-shiatsu-foot-massager-air-compression-review': 'miko-shiatsu-foot-massager-air-compression-review',
   'miko-shiatsu-foot-massager-deep-kneading-review': 'miko-shiatsu-foot-massager-deep-kneading-review',
+  // Vimerson Health (2 — glucosamine + men's multivitamin)
+  'vimerson-health-glucosamine-chondroitin-msm-review': 'vimerson-health-glucosamine-chondroitin-msm-review',
+  'vimerson-health-multivitamin-for-men-review': 'vimerson-health-multivitamin-for-men-review',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */
