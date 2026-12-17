@@ -1,40 +1,17 @@
 // slug -> image directory under public/images/reviews/.
 // The mapping is explicit because it cannot be derived from the slug
-// ("best-air-fryer-toaster-oven-combos-2026" -> "air-fryer-toaster-oven",
-//  "best-portable-induction-cooktops-2026" -> "portable-induction", ...).
 //
 // Every directory ships lead.jpg (1600x900 lossless composite used for cards,
 // article lead image and preloads) and hero.jpg (the original OG master).
 
 export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   // Original 9
-  'best-air-fryer-toaster-oven-combos-2026': 'air-fryer-toaster-oven',
-  'best-portable-induction-cooktops-2026': 'portable-induction',
-  'best-slow-cookers-2026': 'slow-cookers',
-  'best-humidifiers-2026': 'humidifiers',
-  'best-electric-kettles-2026': 'electric-kettles',
-  'best-space-heaters-2026': 'space-heaters',
-  'best-air-purifiers-2026': 'air-purifiers',
-  'best-blenders-2026': 'blenders',
-  'best-robot-vacuums-2026': 'robot-vacuums',
-  'best-mechanical-keyboards-2026': 'mechanical-keyboards',
   // Coffee makers (7)
-  'best-coffee-makers-2026': 'coffee-makers',
-  'best-pour-over-coffee-makers-2026': 'pour-over-coffee-makers',
-  'best-cold-brew-coffee-makers-2026': 'cold-brew-coffee-makers',
-  'best-single-serve-coffee-makers-2026': 'single-serve-coffee-makers',
-  'best-coffee-makers-with-grinder-2026': 'coffee-makers-with-grinder',
   // Gaming chairs (2 — main + heavy-people variant; other 5 variants removed as duplicates)
-  'best-gaming-chairs-2026': 'gaming-chairs',
   // Other (3)
-  'best-standing-desks-2026': 'standing-desks',
-  'best-steak-knife-set-2026': 'steak-knife-set',
-  'best-carving-knife-and-fork-2026': 'carving-knife-and-fork',
   // Shark (2)
-  'best-shark-vacuums-2026': 'shark-vacuums',
   'shark-flexstyle-hd430-review': 'shark-flexstyle',
   // TCL tablets (4)
-  'best-tcl-tablets-2026': 'tcl-tablets',
   'tcl-tab-a1-plus-review': 'tcl-tab-a1-plus',
   'tcl-tab-a1-review': 'tcl-tab-a1',
   'tcl-tab-10-gen-4-review': 'tcl-tab-10-gen-4',
