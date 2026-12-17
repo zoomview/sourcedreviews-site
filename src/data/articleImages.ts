@@ -27,7 +27,6 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   'best-coffee-makers-with-grinder-2026': 'coffee-makers-with-grinder',
   // Gaming chairs (2 — main + heavy-people variant; other 5 variants removed as duplicates)
   'best-gaming-chairs-2026': 'gaming-chairs',
-  'best-gaming-chairs-for-heavy-people-2026': 'gaming-chairs-for-heavy-people',
   // Other (3)
   'best-standing-desks-2026': 'standing-desks',
   'best-steak-knife-set-2026': 'steak-knife-set',

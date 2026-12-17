@@ -2361,10 +2361,6 @@ export default {
     "width": 1200,
     "height": 630
   },
-  "/og/best-gaming-chairs-for-heavy-people-2026.png": {
-    "width": 1200,
-    "height": 630
-  },
   "/og/best-housewarming-gifts-2026.png": {
     "width": 1200,
     "height": 630

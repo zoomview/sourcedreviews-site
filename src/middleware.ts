@@ -27,6 +27,9 @@ const LEGACY_REVIEW_REDIRECTS: Record<string, string> = {
   // Merged into the main coffee-maker guide (Dec 2026): two of the six drip
   // picks were already in the main guide and the other four moved into it.
   '/reviews/best-drip-coffee-makers-2026': '/reviews/best-coffee-makers-2026/',
+  // Merged into the main gaming-chair guide (Dec 2026): three unique picks
+  // moved in, two were duplicates.
+  '/reviews/best-gaming-chairs-for-heavy-people-2026': '/reviews/best-gaming-chairs-2026/',
 };
 
 /**
