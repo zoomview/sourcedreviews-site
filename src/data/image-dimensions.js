@@ -2233,6 +2233,10 @@ export default {
     "height": 1454,
     "width": 1500
   },
+  "/images/reviews/vimerson-health-glucosamine-chondroitin-msm-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/vimerson-health-multivitamin-for-men-review/hero.jpg": {
     "height": 900,
     "width": 1600
@@ -2260,6 +2264,10 @@ export default {
   "/images/reviews/vimerson-health-multivitamin-for-men-review/pick-5.jpg": {
     "height": 1450,
     "width": 1500
+  },
+  "/images/reviews/vimerson-health-multivitamin-for-men-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
   },
   "/images/reviews/wolfbox-g840s-mirror-dash-cam/hero.jpg": {
     "height": 1331,
@@ -2610,6 +2618,14 @@ export default {
     "height": 630
   },
   "/og/ulike-reglow-lite-led-mask-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/vimerson-health-glucosamine-chondroitin-msm-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/vimerson-health-multivitamin-for-men-review.png": {
     "width": 1200,
     "height": 630
   },
