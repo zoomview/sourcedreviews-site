@@ -218,13 +218,6 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
-"best-keurig-coffee-makers-2026.md": {
-	id: "best-keurig-coffee-makers-2026.md";
-  slug: "best-keurig-coffee-makers-2026";
-  body: string;
-  collection: "reviews";
-  data: InferEntrySchema<"reviews">
-} & { render(): Render[".md"] };
 "best-mechanical-keyboards-2026.md": {
 	id: "best-mechanical-keyboards-2026.md";
   slug: "best-mechanical-keyboards-2026";

@@ -23,7 +23,6 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   'best-pour-over-coffee-makers-2026': 'pour-over-coffee-makers',
   'best-cold-brew-coffee-makers-2026': 'cold-brew-coffee-makers',
   'best-single-serve-coffee-makers-2026': 'single-serve-coffee-makers',
-  'best-keurig-coffee-makers-2026': 'keurig-coffee-makers',
   'best-coffee-makers-with-grinder-2026': 'coffee-makers-with-grinder',
   // Gaming chairs (2 — main + heavy-people variant; other 5 variants removed as duplicates)
   'best-gaming-chairs-2026': 'gaming-chairs',

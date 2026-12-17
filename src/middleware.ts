@@ -30,6 +30,9 @@ const LEGACY_REVIEW_REDIRECTS: Record<string, string> = {
   // Merged into the main gaming-chair guide (Dec 2026): three unique picks
   // moved in, two were duplicates.
   '/reviews/best-gaming-chairs-for-heavy-people-2026': '/reviews/best-gaming-chairs-2026/',
+  // Merged into the single-serve guide (Dec 2026): four unique Keurig picks
+  // moved in, two were duplicates.
+  '/reviews/best-keurig-coffee-makers-2026': '/reviews/best-single-serve-coffee-makers-2026/',
 };
 
 /**

@@ -2369,10 +2369,6 @@ export default {
     "width": 1200,
     "height": 630
   },
-  "/og/best-keurig-coffee-makers-2026.png": {
-    "width": 1200,
-    "height": 630
-  },
   "/og/best-mechanical-keyboards-2026.png": {
     "width": 1200,
     "height": 630

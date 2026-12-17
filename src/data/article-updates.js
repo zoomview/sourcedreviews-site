@@ -13,7 +13,6 @@ export default {
   "best-electric-kettles-2026": "2026-12-01T00:00:00.000Z",
   "best-gaming-chairs-2026": "2026-12-01T00:00:00.000Z",
   "best-humidifiers-2026": "2026-12-01T00:00:00.000Z",
-  "best-keurig-coffee-makers-2026": "2026-12-01T00:00:00.000Z",
   "best-mechanical-keyboards-2026": "2026-12-01T00:00:00.000Z",
   "best-portable-induction-cooktops-2026": "2026-12-01T00:00:00.000Z",
   "best-pour-over-coffee-makers-2026": "2026-11-30T00:00:00.000Z",
