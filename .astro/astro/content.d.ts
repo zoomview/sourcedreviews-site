@@ -141,6 +141,13 @@ declare module 'astro:content' {
 
 	type ContentEntryMap = {
 		"reviews": {
+"anona-pano-4k-indoor-camera-review.md": {
+	id: "anona-pano-4k-indoor-camera-review.md";
+  slug: "anona-pano-4k-indoor-camera-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "best-housewarming-gifts-2026.md": {
 	id: "best-housewarming-gifts-2026.md";
   slug: "best-housewarming-gifts-2026";

@@ -59,6 +59,7 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   'chef-iq-sense-4-probe-review': 'chef-iq-sense-4-probe',
   // CHEF iQ smart pressure cooker (Dec 2026)
   'chef-iq-smart-pressure-cooker-review': 'chef-iq-smart-pressure-cooker-review',
+  'anona-pano-4k-indoor-camera-review': 'anona-pano-4k-indoor-camera-review',
   // Tineco wet-dry vacuums (2 — Stretch S6 + S6 Master)
   'tineco-floor-one-stretch-s6-review': 'tineco-stretch-s6',
   'tineco-floor-one-s6-master-review': 'tineco-s6-master',

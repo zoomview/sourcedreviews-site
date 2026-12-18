@@ -185,6 +185,50 @@ export default {
     "height": 1500,
     "width": 834
   },
+  "/images/reviews/anona-pano-4k-indoor-camera-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/anona-pano-4k-indoor-camera-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/anona-pano-4k-indoor-camera-review/pick-1.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/anona-pano-4k-indoor-camera-review/pick-2.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/anona-pano-4k-indoor-camera-review/pick-3.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/anona-pano-4k-indoor-camera-review/pick-4.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/anona-pano-4k-indoor-camera-review/pick-5.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/anona-pano-4k-indoor-camera-review/pick-6.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/anona-pano-4k-indoor-camera-review/pick-7.jpg": {
+    "height": 1500,
+    "width": 1200
+  },
+  "/images/reviews/anona-pano-4k-indoor-camera-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/anona-pano-4k-indoor-camera-review/video-2.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/blenders/hero.jpg": {
     "height": 1500,
     "width": 768
@@ -2374,6 +2418,10 @@ export default {
     "height": 630
   },
   "/og/chef-iq-sense-4-probe-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/chef-iq-smart-pressure-cooker-review.png": {
     "width": 1200,
     "height": 630
   },
