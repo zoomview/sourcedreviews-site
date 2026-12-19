@@ -344,6 +344,20 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"revo-genie-facial-massager-review.md": {
+	id: "revo-genie-facial-massager-review.md";
+  slug: "revo-genie-facial-massager-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"revo-original-4-in-1-smart-cup-review.md": {
+	id: "revo-original-4-in-1-smart-cup-review.md";
+  slug: "revo-original-4-in-1-smart-cup-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "seed-ds-01-30-day-jar-review.md": {
 	id: "seed-ds-01-30-day-jar-review.md";
   slug: "seed-ds-01-30-day-jar-review";

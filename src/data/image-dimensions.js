@@ -1377,6 +1377,62 @@ export default {
     "height": 1500,
     "width": 1500
   },
+  "/images/reviews/revo-genie-facial-massager-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/revo-genie-facial-massager-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/revo-genie-facial-massager-review/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/revo-genie-facial-massager-review/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/revo-genie-facial-massager-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/revo-genie-facial-massager-review/video-2.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/revo-original-4-in-1-smart-cup-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/revo-original-4-in-1-smart-cup-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/revo-original-4-in-1-smart-cup-review/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/revo-original-4-in-1-smart-cup-review/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/revo-original-4-in-1-smart-cup-review/pick-3.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/revo-original-4-in-1-smart-cup-review/pick-4.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/revo-original-4-in-1-smart-cup-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/revo-original-4-in-1-smart-cup-review/video-2.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/robot-vacuums/hero.jpg": {
     "height": 1500,
     "width": 1424
@@ -2404,6 +2460,10 @@ export default {
   "/images/reviews/wolfbox-mv24a-jump-starter/video-silver-cymbal.jpg": {
     "height": 720,
     "width": 1280
+  },
+  "/og/anona-pano-4k-indoor-camera-review.png": {
+    "width": 1200,
+    "height": 630
   },
   "/og/best-housewarming-gifts-2026.png": {
     "width": 1200,

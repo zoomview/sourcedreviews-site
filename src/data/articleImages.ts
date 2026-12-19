@@ -60,6 +60,9 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   // CHEF iQ smart pressure cooker (Dec 2026)
   'chef-iq-smart-pressure-cooker-review': 'chef-iq-smart-pressure-cooker-review',
   'anona-pano-4k-indoor-camera-review': 'anona-pano-4k-indoor-camera-review',
+  // REVO (2 — Smart Cup + Genie facial massager)
+  'revo-original-4-in-1-smart-cup-review': 'revo-original-4-in-1-smart-cup-review',
+  'revo-genie-facial-massager-review': 'revo-genie-facial-massager-review',
   // Tineco wet-dry vacuums (2 — Stretch S6 + S6 Master)
   'tineco-floor-one-stretch-s6-review': 'tineco-stretch-s6',
   'tineco-floor-one-s6-master-review': 'tineco-s6-master',
