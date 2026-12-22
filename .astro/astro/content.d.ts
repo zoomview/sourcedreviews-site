@@ -239,6 +239,20 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"dupray-neat-plus-steam-cleaner-review.md": {
+	id: "dupray-neat-plus-steam-cleaner-review.md";
+  slug: "dupray-neat-plus-steam-cleaner-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"dupray-neat-steam-cleaner-review.md": {
+	id: "dupray-neat-steam-cleaner-review.md";
+  slug: "dupray-neat-steam-cleaner-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "goldenmate-1000va-ups-review.md": {
 	id: "goldenmate-1000va-ups-review.md";
   slug: "goldenmate-1000va-ups-review";

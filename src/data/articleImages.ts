@@ -93,6 +93,9 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   // Vimerson Health (2 — glucosamine + men's multivitamin)
   'vimerson-health-glucosamine-chondroitin-msm-review': 'vimerson-health-glucosamine-chondroitin-msm-review',
   'vimerson-health-multivitamin-for-men-review': 'vimerson-health-multivitamin-for-men-review',
+  // Dupray steam cleaners (2 — Neat and Neat Plus, each covering the Essential Pack and the storage-bag bundle)
+  'dupray-neat-steam-cleaner-review': 'dupray-neat-steam-cleaner-review',
+  'dupray-neat-plus-steam-cleaner-review': 'dupray-neat-plus-steam-cleaner-review',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */

@@ -681,6 +681,70 @@ export default {
     "height": 2000,
     "width": 2000
   },
+  "/images/reviews/dupray-neat-plus-steam-cleaner-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/dupray-neat-plus-steam-cleaner-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/dupray-neat-plus-steam-cleaner-review/pick-1.jpg": {
+    "height": 493,
+    "width": 486
+  },
+  "/images/reviews/dupray-neat-plus-steam-cleaner-review/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dupray-neat-plus-steam-cleaner-review/pick-3.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dupray-neat-plus-steam-cleaner-review/pick-4.jpg": {
+    "height": 558,
+    "width": 679
+  },
+  "/images/reviews/dupray-neat-plus-steam-cleaner-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/dupray-neat-plus-steam-cleaner-review/video-2.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/dupray-neat-steam-cleaner-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/dupray-neat-steam-cleaner-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/dupray-neat-steam-cleaner-review/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dupray-neat-steam-cleaner-review/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/dupray-neat-steam-cleaner-review/pick-3.jpg": {
+    "height": 453,
+    "width": 362
+  },
+  "/images/reviews/dupray-neat-steam-cleaner-review/pick-4.jpg": {
+    "height": 668,
+    "width": 679
+  },
+  "/images/reviews/dupray-neat-steam-cleaner-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/dupray-neat-steam-cleaner-review/video-2.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/electric-kettles/hero.jpg": {
     "height": 1500,
     "width": 1055
@@ -2574,6 +2638,14 @@ export default {
     "height": 630
   },
   "/og/resilia-oil-of-oregano-softgels-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/revo-genie-facial-massager-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/revo-original-4-in-1-smart-cup-review.png": {
     "width": 1200,
     "height": 630
   },
