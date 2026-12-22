@@ -145,4 +145,6 @@ generate-og-images.py → 61 张 OG（原 59）+ og-default.png
 
 全局脚本顺带重生成的 6 个无关 OG（3 Resilia + 3 Seed）已回滚，未提交。
 
-上线后验证：两页 HTTP 200，CTA、视频 facade、图片均正常加载。
+提交：`c2dc47d Add Dupray Neat and Neat Plus steam cleaner reviews`（已 push `main`）。
+
+上线后验证（Cloudflare 生效后）：两页 HTTP 200（34,492 / 33,387 bytes）；4 个 CTA 的 href 逐字节一致；`$` / `£` / `amazon.com` / ASIN 均为 0；每篇 2 个 `data-video-id`、0 个 youtube embed iframe；sitemap 线上 `<loc>` 为 79 条（含新增 2 条）。
