@@ -99,6 +99,8 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   // ALL4JIG rotating puzzle boards (2 — 1500-piece Medium and 2000-piece Large)
   'all4jig-1500-piece-rotating-puzzle-board-review': 'all4jig-1500-piece-rotating-puzzle-board-review',
   'all4jig-2000-piece-rotating-puzzle-board-review': 'all4jig-2000-piece-rotating-puzzle-board-review',
+  // MARS MEN testosterone booster (1 combined piece covering both packagings)
+  'mars-men-testosterone-booster-review': 'mars-men-testosterone-booster-review',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */

@@ -1161,6 +1161,38 @@ export default {
     "height": 720,
     "width": 1280
   },
+  "/images/reviews/mars-men-testosterone-booster-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/mars-men-testosterone-booster-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/mars-men-testosterone-booster-review/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/mars-men-testosterone-booster-review/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/mars-men-testosterone-booster-review/pick-3.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/mars-men-testosterone-booster-review/pick-4.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/mars-men-testosterone-booster-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/mars-men-testosterone-booster-review/video-2.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/mechanical-keyboards/hero.jpg": {
     "height": 1045,
     "width": 1500
@@ -2596,6 +2628,14 @@ export default {
   "/images/reviews/wolfbox-mv24a-jump-starter/video-silver-cymbal.jpg": {
     "height": 720,
     "width": 1280
+  },
+  "/og/all4jig-1500-piece-rotating-puzzle-board-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/all4jig-2000-piece-rotating-puzzle-board-review.png": {
+    "width": 1200,
+    "height": 630
   },
   "/og/anona-pano-4k-indoor-camera-review.png": {
     "width": 1200,

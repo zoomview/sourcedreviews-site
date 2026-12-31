@@ -309,6 +309,13 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"mars-men-testosterone-booster-review.md": {
+	id: "mars-men-testosterone-booster-review.md";
+  slug: "mars-men-testosterone-booster-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "merach-q1s-rowing-machine-review.md": {
 	id: "merach-q1s-rowing-machine-review.md";
   slug: "merach-q1s-rowing-machine-review";
