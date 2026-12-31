@@ -512,6 +512,13 @@ declare module 'astro:content' {
   collection: "reviews";
   data: InferEntrySchema<"reviews">
 } & { render(): Render[".md"] };
+"trtl-pillow-review.md": {
+	id: "trtl-pillow-review.md";
+  slug: "trtl-pillow-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "trybello-hair-growth-shampoo-review.md": {
 	id: "trybello-hair-growth-shampoo-review.md";
   slug: "trybello-hair-growth-shampoo-review";

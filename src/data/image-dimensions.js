@@ -2353,6 +2353,38 @@ export default {
     "height": 720,
     "width": 1280
   },
+  "/images/reviews/trtl-pillow-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/trtl-pillow-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/trtl-pillow-review/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/trtl-pillow-review/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/trtl-pillow-review/pick-3.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/trtl-pillow-review/pick-4.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/trtl-pillow-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/trtl-pillow-review/video-2.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/trybello-hair-growth-shampoo-review/hero.jpg": {
     "height": 900,
     "width": 1600
@@ -2722,6 +2754,10 @@ export default {
     "height": 630
   },
   "/og/manspot-groin-body-hair-trimmer-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/mars-men-testosterone-booster-review.png": {
     "width": 1200,
     "height": 630
   },
