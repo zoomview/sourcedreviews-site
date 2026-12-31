@@ -150,3 +150,13 @@ generate-og-images.py → 63 张 OG（原 61）+ og-default.png
 - `public/sitemap.xml`、`src/data/image-dimensions.js`、`.astro/astro/content.d.ts`
 
 全局脚本顺带重生成的无关 OG（3 Resilia + 3 Seed）已回滚，未提交。
+
+---
+
+## 9. 索引提交
+
+- 2026-12-31：用户已在 Google Search Console 的网址检查页，对两篇新文章各提交一次「请求编入索引」：
+  - `https://sourcedreviews.com/reviews/all4jig-1500-piece-rotating-puzzle-board-review/`
+  - `https://sourcedreviews.com/reviews/all4jig-2000-piece-rotating-puzzle-board-review/`
+- 提交前 GSC 状态：两页均为「网址尚未收录到 Google / Google 无法识别此网址」。
+- `public/sitemap.xml` 已包含该两条 URL（`<loc>` 81 条），live 站点与 sitemap 均已核验 200。
