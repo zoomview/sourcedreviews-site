@@ -138,6 +138,18 @@ generate-og-images.py → 65 张 OG（原 64）+ og-default.png；仅保留新�
 
 ---
 
-## 9. 部署复核
+## 9. 部署复核（2026-12-31，commit `18292bc` 推送后）
 
-（推送后追加）
+| 检查项 | 结果 |
+|---|---|
+| 生产页 `https://sourcedreviews.com/reviews/trtl-pillow-review/` | HTTP 200（Cloudflare 传播约 1 分钟；前 4 次轮询 404，第 5 次 200） |
+| 线上 HTML 字节数 | 32,139 bytes |
+| 线上 HTML 内 `pwiz.co/go/` 链接 | 1 条：`g63sr6hs5skvycxm`，与提交的短链逐字节一致 |
+| 线上 HTML `yt-facade` / `data-video-id` | 2 / `gUDzma5BOk0`、`f3mHIytBmZk` |
+| 线上 HTML 零泄漏（`$`、`£`、`amazon.com`、`amzn.to`、ASIN 正则、`Amazon's Choice`、`in stock`） | 全部 0 |
+| 线上 `og:image` | `https://sourcedreviews.com/og/trtl-pillow-review.png`（HTTP 200） |
+| 线上 lead 图 | `https://sourcedreviews.com/images/reviews/trtl-pillow-review/lead.jpg`（HTTP 200） |
+| 线上 `sitemap.xml` | 含本页 `<loc>`，总数 83 条 |
+| 线上 `<h1>` | Trtl Pillow Review: A Wrap-Around Travel Neck Pillow With an Internal Support |
+
+推送：`git push origin main` → `c0a4c17..18292bc`。
