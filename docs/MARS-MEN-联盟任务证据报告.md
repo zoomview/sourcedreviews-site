@@ -148,7 +148,18 @@ generate-og-images.py → 64 张 OG（原 63）+ og-default.png；仅保留新�
 
 ---
 
-## 9. 部署复核
+## 9. 部署复核（2026-12-31，commit `7f2ee99` 推送后）
 
-- 推送 `main` 后复核生产页 `https://sourcedreviews.com/reviews/mars-men-testosterone-booster-review/`：HTTP 200，HTML 内 2 条 pwiz 链接、2 个 yt-facade、零价格/零 ASIN 泄漏。
-- 见下方「部署复核记录」（推送后追加）。
+| 检查项 | 结果 |
+|---|---|
+| 生产页 `https://sourcedreviews.com/reviews/mars-men-testosterone-booster-review/` | HTTP 200（Cloudflare 传播约 1 分钟后生效；前 4 次轮询为 404，第 5 次 200） |
+| 线上 HTML 字节数 | 36,554 bytes |
+| 线上 HTML 内 `pwiz.co/go/` 链接 | 2 条：`5kjpxfwsqtqx521r`、`6wxmdct68hzr88yp`，与提交的短链逐字节一致 |
+| 线上 HTML `yt-facade` / `data-video-id` | 2 / `7tTZJSf6QFI`、`kbwYhUR99DU` |
+| 线上 HTML 零泄漏（`$`、`£`、`amazon.com`、`amzn.to`、ASIN 正则、`Amazon's Choice`、`in stock`） | 全部 0 |
+| 线上 `og:image` | `https://sourcedreviews.com/og/mars-men-testosterone-booster-review.png`（HTTP 200） |
+| 线上 lead 图 | `https://sourcedreviews.com/images/reviews/mars-men-testosterone-booster-review/lead.jpg`（HTTP 200） |
+| 线上 `sitemap.xml` | 含本页 `<loc>`，总数 82 条 |
+| 线上 `<h1>` | MARS MEN Testosterone Booster Review: 8 Ingredients, 150 Capsules and a Travel Tin Version |
+
+推送：`git push origin main` → `fd6c848..7f2ee99`。
