@@ -185,6 +185,78 @@ export default {
     "height": 1500,
     "width": 834
   },
+  "/images/reviews/all4jig-1500-piece-rotating-puzzle-board-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/all4jig-1500-piece-rotating-puzzle-board-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/all4jig-1500-piece-rotating-puzzle-board-review/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/all4jig-1500-piece-rotating-puzzle-board-review/pick-2.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/all4jig-1500-piece-rotating-puzzle-board-review/pick-3.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/all4jig-1500-piece-rotating-puzzle-board-review/pick-4.jpg": {
+    "height": 225,
+    "width": 300
+  },
+  "/images/reviews/all4jig-1500-piece-rotating-puzzle-board-review/pick-5.jpg": {
+    "height": 225,
+    "width": 300
+  },
+  "/images/reviews/all4jig-1500-piece-rotating-puzzle-board-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/all4jig-1500-piece-rotating-puzzle-board-review/video-2.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/all4jig-2000-piece-rotating-puzzle-board-review/hero.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/all4jig-2000-piece-rotating-puzzle-board-review/lead.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/reviews/all4jig-2000-piece-rotating-puzzle-board-review/pick-1.jpg": {
+    "height": 600,
+    "width": 1464
+  },
+  "/images/reviews/all4jig-2000-piece-rotating-puzzle-board-review/pick-2.jpg": {
+    "height": 487,
+    "width": 500
+  },
+  "/images/reviews/all4jig-2000-piece-rotating-puzzle-board-review/pick-4.jpg": {
+    "height": 193,
+    "width": 342
+  },
+  "/images/reviews/all4jig-2000-piece-rotating-puzzle-board-review/pick-5.jpg": {
+    "height": 193,
+    "width": 342
+  },
+  "/images/reviews/all4jig-2000-piece-rotating-puzzle-board-review/pick-6.jpg": {
+    "height": 193,
+    "width": 342
+  },
+  "/images/reviews/all4jig-2000-piece-rotating-puzzle-board-review/video-1.jpg": {
+    "height": 720,
+    "width": 1280
+  },
+  "/images/reviews/all4jig-2000-piece-rotating-puzzle-board-review/video-2.jpg": {
+    "height": 720,
+    "width": 1280
+  },
   "/images/reviews/anona-pano-4k-indoor-camera-review/hero.jpg": {
     "height": 900,
     "width": 1600
@@ -2578,6 +2650,14 @@ export default {
     "height": 630
   },
   "/og/dreo-hm311-humidifier-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/dupray-neat-plus-steam-cleaner-review.png": {
+    "width": 1200,
+    "height": 630
+  },
+  "/og/dupray-neat-steam-cleaner-review.png": {
     "width": 1200,
     "height": 630
   },

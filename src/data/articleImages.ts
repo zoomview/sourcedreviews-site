@@ -96,6 +96,9 @@ export const ARTICLE_TO_IMAGE_DIR: Record<string, string> = {
   // Dupray steam cleaners (2 — Neat and Neat Plus, each covering the Essential Pack and the storage-bag bundle)
   'dupray-neat-steam-cleaner-review': 'dupray-neat-steam-cleaner-review',
   'dupray-neat-plus-steam-cleaner-review': 'dupray-neat-plus-steam-cleaner-review',
+  // ALL4JIG rotating puzzle boards (2 — 1500-piece Medium and 2000-piece Large)
+  'all4jig-1500-piece-rotating-puzzle-board-review': 'all4jig-1500-piece-rotating-puzzle-board-review',
+  'all4jig-2000-piece-rotating-puzzle-board-review': 'all4jig-2000-piece-rotating-puzzle-board-review',
 };
 
 /** Lead image (1600x900 composite) for an article, or null when unmapped. */

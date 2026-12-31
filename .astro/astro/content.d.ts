@@ -141,6 +141,20 @@ declare module 'astro:content' {
 
 	type ContentEntryMap = {
 		"reviews": {
+"all4jig-1500-piece-rotating-puzzle-board-review.md": {
+	id: "all4jig-1500-piece-rotating-puzzle-board-review.md";
+  slug: "all4jig-1500-piece-rotating-puzzle-board-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
+"all4jig-2000-piece-rotating-puzzle-board-review.md": {
+	id: "all4jig-2000-piece-rotating-puzzle-board-review.md";
+  slug: "all4jig-2000-piece-rotating-puzzle-board-review";
+  body: string;
+  collection: "reviews";
+  data: InferEntrySchema<"reviews">
+} & { render(): Render[".md"] };
 "anona-pano-4k-indoor-camera-review.md": {
 	id: "anona-pano-4k-indoor-camera-review.md";
   slug: "anona-pano-4k-indoor-camera-review";
